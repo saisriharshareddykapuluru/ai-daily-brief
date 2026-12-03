@@ -17,7 +17,8 @@ import config
 
 # Length targets. edge-tts reads roughly 2.6 words/sec (episode) and 2.9 words/sec (Short, faster rate).
 EPISODE_MIN_WORDS = 700     # ~4.5 min of speech + graphics pauses -> 4.5-5.5 min video
-SHORT_MIN_WORDS = 185       # ~62-70 s Short
+SHORT_MIN_WORDS = 95        # Short 35-45 s: short enough that most viewers watch to the end
+SHORT_MAX_WORDS = 125
 
 Kind = Literal["person", "company", "product", "place", "scene"]
 
@@ -82,7 +83,7 @@ class Episode(BaseModel):
         "a name or number, or a bold true claim. Never 'Welcome', 'Today in AI' or 'Here are'"))
     short_hook_visual: str
     short_hook_visual_kind: Kind
-    short_beats: list[ShortBeat] = Field(description="8-12 beats covering the 4 most shareable stories, in order")
+    short_beats: list[ShortBeat] = Field(description="4-6 beats covering the 2-3 most shareable stories, in order")
     short_cta: str = Field(description=(
         "10-18 words: ask a quick question to answer in the comments, then 'follow for the next update'. "
         "Word it so it flows naturally back into the hook when the Short loops"))
@@ -151,8 +152,8 @@ def _prompt(items, today, n):
         f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes, so each story's beats total "
         f"{per_story}-{per_story + 25} words: what happened, the key details, context, and why it matters. "
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
-        f"The vertical Short must run at least 60 seconds: hook + short_beats + cta together "
-        f"{SHORT_MIN_WORDS}-220 words, covering the 4 most shareable stories.\n"
+        f"The vertical Short runs 35-45 seconds: hook + short_beats + cta together "
+        f"{SHORT_MIN_WORDS + 5}-{SHORT_MAX_WORDS - 5} words, covering the 2-3 most shareable stories.\n"
         f"Set each story's link to its article URL exactly as given. youtube_description is only the 3-4 "
         f"sentence summary (the links, chapters and hashtags are added automatically)."
     )
@@ -337,7 +338,7 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
                        "4-6 beats of 20-35 words each with real detail and context from its article.")
         if sw < SHORT_MIN_WORDS:
             fix.append(f"The Short (short_hook + short_beats + short_cta) has {sw} words but needs at least "
-                       f"{SHORT_MIN_WORDS + 20}: use 7-8 short_beats of 22-30 words each.")
+                       f"{SHORT_MIN_WORDS + 10} (and at most {SHORT_MAX_WORDS}): use 5-6 short_beats of 16-22 words each.")
         contents.append({"role": "user", "parts": [{"text": "Too short. " + " ".join(fix) + (
             " Send the whole JSON again, everything else unchanged, with no filler and no invented facts.")}]})
         best = ep if best is None or episode_words(ep) + short_words(ep) > episode_words(best) + short_words(best) else best
@@ -351,7 +352,18 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
 
 
 
+def trim_short(ep: Episode) -> Episode:
+    """Keep the Short within 35-45 seconds: drop beats from the end (the call to action stays)."""
+    while short_words(ep) > SHORT_MAX_WORDS and len(ep.short_beats) > 3:
+        ep.short_beats.pop()
+    return ep
+
+
 def make_episode(items: list[dict], today: date, edition: str = "", avoid: list[str] | None = None) -> Episode:
+    return trim_short(_make_episode(items, today, edition, avoid))
+
+
+def _make_episode(items: list[dict], today: date, edition: str = "", avoid: list[str] | None = None) -> Episode:
     global EDITION, AVOID, EPISODE_MIN_WORDS
     EDITION, AVOID = edition, list(avoid or [])
     EPISODE_MIN_WORDS = episode_target(min(config.MAX_STORIES, len(items)))
