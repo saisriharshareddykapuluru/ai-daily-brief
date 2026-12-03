@@ -5,7 +5,8 @@ ROOT = Path(__file__).resolve().parent
 OUTPUT_DIR = ROOT / "output"          # one sub-folder per day
 SECRETS_DIR = ROOT / "secrets"        # client_secret.json + token.json (never commit)
 
-CHANNEL_NAME = "AI Daily Brief"       # shown on the intro slide + thumbnail
+CHANNEL_NAME = "Daily Token(AI) Updates"      # shown on screen, thumbnail and descriptions
+CHANNEL_SPOKEN = "Daily Token A.I. Updates"    # how the voice says it (the script uses this)
 LOOKBACK_HOURS = 24                   # only stories published in this window
 MAX_STORIES = 8                       # stories per episode (~5-7 min video)
 

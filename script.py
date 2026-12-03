@@ -79,7 +79,8 @@ def short_words(ep: Episode) -> int:
     return len((ep.short_hook + " " + " ".join(b.text for b in ep.short_beats) + " " + ep.short_cta).split())
 
 
-SYSTEM = f"""You write the script for "{config.CHANNEL_NAME}", a faceless daily YouTube news show
+SYSTEM = f"""You write the script for "{config.CHANNEL_NAME}", a faceless YouTube news show
+(in spoken lines always write the name as "{config.CHANNEL_SPOKEN}"),
 covering the most important AI news of the last 24 hours. A text-to-speech voice reads it, so
 write for the ear: short sentences, no URLs, no emojis, no markdown, spell out abbreviations
 the first time. The first 5 seconds decide retention, so open with the most surprising fact.
@@ -184,9 +185,9 @@ def fallback_episode(items: list[dict], today: date) -> Episode:
         youtube_description="Today's biggest AI stories.\n\n" + "\n".join(f"- {it['title']} ({it['link']})" for it in picks),
         tags=["AI news", "artificial intelligence", "OpenAI", "Anthropic", "Google Gemini", "tech news"],
         thumbnail_text="Today in AI", thumbnail_visual=top_v, thumbnail_visual_kind=top_k,
-        intro=f"Welcome to {config.CHANNEL_NAME} for {today:%B %d}. Here's what happened in AI in the last 24 hours.",
+        intro=f"Welcome to {config.CHANNEL_SPOKEN} for {today:%B %d}. Here's what happened in AI in the last 24 hours.",
         stories=stories,
-        outro=f"That's it for today. Subscribe to {config.CHANNEL_NAME} and see you tomorrow.",
+        outro=f"That's it for today. Subscribe to {config.CHANNEL_SPOKEN} and see you tomorrow.",
         short_title="Today's biggest AI news #Shorts",
         short_hook="Four AI stories you missed today.", short_hook_visual=top_v, short_hook_visual_kind=top_k,
         short_beats=[ShortBeat(story_index=i + 1, text=s.beats[0].text, visual=s.beats[0].visual,
