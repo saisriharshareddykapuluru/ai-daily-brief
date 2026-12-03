@@ -52,6 +52,12 @@ def fresh(items: list[dict], day: date, exclude: str = "") -> tuple[list[dict], 
     return keep, [c["headline"] for c in done]
 
 
+def repeats(ep, day: date, exclude: str = "") -> list[int]:
+    """Indexes of the written stories that were already covered in the last 24 hours."""
+    done = covered(day, exclude)
+    return [i for i, s in enumerate(ep.stories) if is_repeat({"title": s.headline, "link": s.link}, done)]
+
+
 def drop_repeats(ep, day: date, exclude: str = "", items: list[dict] | None = None):
     """Last check on the written script: remove any story already covered in the last 24 hours
     (the writer sometimes brings one back), plus its Short beats. Keeps at least 3 stories."""

@@ -65,6 +65,17 @@ def main():
             return
         print(f"2/5 Writing script from {len(items)} stories ({edition or 'single'} edition)")
         episode = make_episode(items, today, edition, avoid)
+        for _ in range(2):  # the writer picked a story from an earlier edition: write it again without it
+            rep = history.repeats(episode, today, exclude=name)
+            if not rep:
+                break
+            heads = [episode.stories[i].headline for i in rep]
+            print(f"  writer repeated {heads} - rewriting without them")
+            done = [{"headline": h, "link": episode.stories[i].link, "words": history._words(h)}
+                    for i, h in zip(rep, heads)]
+            avoid = avoid + heads
+            items = [it for it in items if not history.is_repeat(it, done)] or items
+            episode = make_episode(items, today, edition, avoid)
         episode, dropped = history.drop_repeats(episode, today, exclude=name)
         for h in dropped:
             print(f"  removed a repeated story: {h}")
