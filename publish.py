@@ -69,13 +69,34 @@ def main():
     def when(at):
         return "private, waiting for your review" if private else ("goes public at " + at if at else "public now")
 
-    print(f"Uploading episode ({when(ep_at)})")
-    url = upload(Path(ep["file"]), Path(ep["thumbnail"]), ep["title"], ep["description"], ep["tags"], ep_at, private)
-    print(f"  {url}")
-    print(f"Uploading Short ({when(sh_at)})")
-    short_url = upload(Path(sh["file"]), None, sh["title"], sh["description"].replace("{EPISODE_URL}", url),
-                       sh["tags"], sh_at, private)
-    print(f"  {short_url}")
+    # --state FILE: remembers what's already uploaded, so a retry after a failure uploads only
+    # what's missing (no duplicates, and no wasted daily YouTube quota)
+    state_file = Path(sys.argv[sys.argv.index("--state") + 1]) if "--state" in sys.argv else None
+    state = json.loads(state_file.read_text()) if state_file and state_file.exists() else {}
+
+    def save():
+        if state_file:
+            state_file.write_text(json.dumps(state, indent=1))
+
+    if state.get("episode_url"):
+        url = state["episode_url"]
+        print(f"Episode already uploaded: {url}")
+    else:
+        print(f"Uploading episode ({when(ep_at)})")
+        url = upload(Path(ep["file"]), Path(ep["thumbnail"]), ep["title"], ep["description"], ep["tags"], ep_at, private)
+        state["episode_url"] = url
+        save()
+        print(f"  {url}")
+    if state.get("short_url"):
+        short_url = state["short_url"]
+        print(f"Short already uploaded: {short_url}")
+    else:
+        print(f"Uploading Short ({when(sh_at)})")
+        short_url = upload(Path(sh["file"]), None, sh["title"], sh["description"].replace("{EPISODE_URL}", url),
+                           sh["tags"], sh_at, private)
+        state["short_url"] = short_url
+        save()
+        print(f"  {short_url}")
     post.update(status="uploaded_private" if private else "published", episode_url=url, short_url=short_url,
                 episode_public_at="you decide in YouTube Studio" if private else ep_at or "now",
                 short_public_at="you decide in YouTube Studio" if private else sh_at or "now")
