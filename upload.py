@@ -43,7 +43,7 @@ def upload(video: Path, thumb: Path | None, title: str, description: str, tags: 
         "snippet": {
             "title": title[:100],
             "description": description[:4900],
-            "tags": tags[:15],
+            "tags": tags,  # describe.tags keeps them under YouTube's 500-character limit
             "categoryId": config.YOUTUBE_CATEGORY_ID,
             "defaultLanguage": "en",       # helps YouTube recommend it to English-speaking viewers
             "defaultAudioLanguage": "en",
