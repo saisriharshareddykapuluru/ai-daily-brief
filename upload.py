@@ -56,13 +56,13 @@ def upload(video: Path, thumb: Path | None, title: str, description: str, tags: 
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(str(video), chunksize=-1, resumable=True))
     resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
+    while resp is None:  # retries dropped connections and YouTube server errors (5xx) with backoff
+        _, resp = req.next_chunk(num_retries=8)
     vid = resp["id"]
     if thumb is None:  # Shorts use a frame from the video
         return f"https://youtu.be/{vid}"
     try:  # custom thumbnails need a phone-verified channel
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute(num_retries=5)
     except Exception as e:
         print(f"  ! thumbnail not set ({e}). Verify your channel at youtube.com/verify")
     return f"https://youtu.be/{vid}"
