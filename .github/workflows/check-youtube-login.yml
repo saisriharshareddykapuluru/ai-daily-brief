@@ -1,0 +1,37 @@
+# Quick check (about a minute, uploads nothing): is the saved YouTube login still valid?
+name: Check YouTube login
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Refresh the login
+        env:
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          mkdir -p secrets
+          printf '%s' "$YOUTUBE_CLIENT_SECRET" > secrets/client_secret.json
+          printf '%s' "$YOUTUBE_TOKEN" > secrets/token.json
+          python - <<'PY'
+          import json
+          from google.auth.transport.requests import Request
+          from upload import credentials
+          c = credentials(interactive=False)
+          c.refresh(Request())
+          print("OK: login valid, refresh token works; scopes:", c.scopes)
+          PY
+          rm -rf secrets
