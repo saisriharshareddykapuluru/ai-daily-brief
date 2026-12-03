@@ -53,22 +53,39 @@ class ShortBeat(BaseModel):
 
 
 class Episode(BaseModel):
-    youtube_title: str = Field(description="Curiosity-driving YouTube title, max 90 characters, no clickbait lies")
+    youtube_title: str = Field(description=(
+        "Title that makes people click, max 60 characters so it isn't cut off. Lead with the biggest "
+        "name or number from the top story, then the stakes or a curiosity gap the video answers "
+        "(e.g. 'Nvidia Just Lost Its Biggest Customer. Here's Why'). Must be true to the video; no "
+        "generic 'AI News Today', no all-caps sentences, no emojis."))
     youtube_description: str = Field(description="3-4 sentence summary of today's biggest stories for the top of the "
                                      "YouTube description: specific names and facts, no links, no hashtags, no emojis")
     tags: list[str] = Field(description="10-15 YouTube tags")
-    thumbnail_text: str = Field(description="3-5 word thumbnail hook")
+    thumbnail_text: str = Field(description=(
+        "2-4 word thumbnail hook with emotion or stakes (e.g. 'OPENAI BACKS DOWN', '$40B GONE'); "
+        "adds to the title instead of repeating it; true to the story"))
     thumbnail_visual: str = Field(description="Exact proper name of the person/company the thumbnail should show")
     thumbnail_visual_kind: Kind
-    intro: str = Field(description="Spoken cold open, 35-50 words, opens with the single most surprising fact of the day")
+    intro: str = Field(description=(
+        "Spoken cold open, 30-45 words. First sentence (max 12 words): the single most surprising "
+        "fact of the day, with a name or number, the same story as the title and thumbnail. Then "
+        "tease two more stories in one sentence ('Plus...'). Only then say the show's name. Never "
+        "start with 'Welcome' or 'Hello'."))
     stories: list[Story]
-    outro: str = Field(description="Spoken sign-off, 25-35 words, asks viewers to subscribe for tomorrow's update")
-    short_title: str = Field(description="YouTube Shorts title, max 70 characters, ends with #Shorts")
-    short_hook: str = Field(description="Scroll-stopping first line of the Short, 8-14 words")
+    outro: str = Field(description=(
+        "Spoken sign-off, 25-40 words: ask ONE specific opinion question about the top story for "
+        "viewers to answer in the comments, then ask them to like the video and subscribe for the next update"))
+    short_title: str = Field(description="YouTube Shorts title, max 55 characters plus ' #Shorts': the most "
+                             "surprising fact or a curiosity gap, true to the video")
+    short_hook: str = Field(description=(
+        "Scroll-stopping first line, 6-12 words, said in the first 3 seconds: a surprising fact with "
+        "a name or number, or a bold true claim. Never 'Welcome', 'Today in AI' or 'Here are'"))
     short_hook_visual: str
     short_hook_visual_kind: Kind
     short_beats: list[ShortBeat] = Field(description="8-12 beats covering the 4 most shareable stories, in order")
-    short_cta: str = Field(description="8-14 words: follow for daily AI news")
+    short_cta: str = Field(description=(
+        "10-18 words: ask a quick question to answer in the comments, then 'follow for the next update'. "
+        "Word it so it flows naturally back into the hook when the Short loops"))
 
 
 def episode_words(ep: Episode) -> int:
@@ -93,7 +110,14 @@ in names and numbers with the narration.
 Visuals: the video cuts to a new picture at every beat, showing that beat's `visual`. When a
 beat talks about a person, the visual is that person; when it talks about a company, the visual
 is that company. Split narration so each beat is about one subject. Tone: sharp, energetic,
-explains why each story matters to builders and everyday users."""
+explains why each story matters to builders and everyday users.
+
+Keep people watching: every story's first beat opens with its most striking fact, not
+background. At the end of the second story add one sentence teasing the most surprising story
+still to come, without naming its punchline. No filler phrases ("in other news", "moving on").
+
+The Short: viewers swipe away within 2 seconds unless the hook grabs them. Fast, punchy,
+one idea per beat, every sentence a new fact."""
 
 
 def _compact(items, limit=28):

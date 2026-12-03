@@ -45,6 +45,8 @@ def upload(video: Path, thumb: Path | None, title: str, description: str, tags: 
             "description": description[:4900],
             "tags": tags[:15],
             "categoryId": config.YOUTUBE_CATEGORY_ID,
+            "defaultLanguage": "en",       # helps YouTube recommend it to English-speaking viewers
+            "defaultAudioLanguage": "en",
         },
         "status": {
             "privacyStatus": "private" if (publish_at or private) else config.UPLOAD_PRIVACY,

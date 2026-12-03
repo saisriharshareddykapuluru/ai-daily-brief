@@ -38,7 +38,8 @@ jobs:
               if history.is_repeat({"title": s.headline, "link": s.link}, old):
                   print("   REPEAT:", s.headline)
           open("check_script.json", "w").write(ep.model_dump_json(indent=1))
-          print(f"\nOK: {ep.youtube_title}\n  Short: {ep.short_title}")
+          print(f"\nOK: {ep.youtube_title} ({len(ep.youtube_title)} chars)\n  Short: {ep.short_title}")
+          print(f"  Thumbnail: {ep.thumbnail_text}\n  Intro: {ep.intro}\n  Short hook: {ep.short_hook}\n  Short end: {ep.short_cta}\n  Outro: {ep.outro}")
           print(f"  episode {episode_words(ep)} words, Short {short_words(ep)} words, {len(ep.stories)} stories")
           links = {it["link"] for it in items}
           for s in ep.stories:

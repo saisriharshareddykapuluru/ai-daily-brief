@@ -481,6 +481,21 @@ def _card_times(bullets: list[str], beats: list[str], beat_times: list[float]) -
     return out
 
 
+def _like_badge() -> Image.Image:
+    f = font(34)
+    text = "LIKE  ·  SUBSCRIBE"
+    w = int(f.getlength(text)) + 130
+    img = Image.new("RGBA", (w, 72), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([0, 0, w, 72], 36, fill=HOT + (245,))
+    # simple thumbs-up icon
+    d.rounded_rectangle([30, 32, 44, 58], 3, fill=WHITE)
+    d.rounded_rectangle([48, 30, 76, 58], 6, fill=WHITE)
+    d.polygon([(52, 32), (58, 12), (66, 14), (64, 32)], fill=WHITE)
+    d.text((96, 36), text, font=f, fill=WHITE, anchor="lm")
+    return img
+
+
 def render_long_scene(spec: dict) -> str:
     W, H = 1920, 1080
     today = date.fromisoformat(spec["date"])
@@ -503,9 +518,11 @@ def render_long_scene(spec: dict) -> str:
     elif kind == "intro":
         title = Image.new("RGBA", (1700, 420), (0, 0, 0, 0))
         d = ImageDraw.Draw(title)
-        d.text((850, 120), "TODAY IN AI", font=font(170, "black"), fill=WHITE, anchor="mm")
+        hook = (spec.get("hook") or "TODAY IN AI").upper()
+        fh = fit_font(hook, "black", 170, 96, 1640, 1)
+        d.text((850, 120), hook, font=fh, fill=WHITE, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
         d.text((850, 265), today.strftime("%A, %B %d").upper(), font=font(54), fill=ACCENT, anchor="mm")
-        d.text((850, 345), f"THE {spec['count']} STORIES THAT MATTER", font=font(40, False), fill=(210, 215, 230), anchor="mm")
+        d.text((850, 345), f"THE {spec['count']} AI STORIES THAT MATTER", font=font(40, False), fill=(210, 215, 230), anchor="mm")
     else:
         title = Image.new("RGBA", (1400, 420), (0, 0, 0, 0))
         d = ImageDraw.Draw(title)
@@ -513,6 +530,7 @@ def render_long_scene(spec: dict) -> str:
         d.text((700, 125), "SUBSCRIBE", font=font(84, "black"), fill=WHITE, anchor="mm")
         d.text((700, 270), "AI news. Every single day.", font=font(56), fill=WHITE, anchor="mm")
 
+    like = _like_badge() if spec.get("like_prompt") else None
     pipe = Pipe(Path(spec["out"]), W, H)
     for i in range(n):
         t = i / FPS
@@ -538,6 +556,9 @@ def render_long_scene(spec: dict) -> str:
                     alpha = tt.getchannel("A").point(lambda v: int(v * a))
                     tt.putalpha(alpha)
                 frame.paste(tt, ((W - tt.width) // 2, (H - tt.height) // 2 - 20), tt)
+        if like is not None and 3.0 <= t <= 8.0:  # pops in, holds 5 s, slides away
+            a = ease_out((t - 3.0) / 0.35) * (1 - ease_out((t - 7.6) / 0.4))
+            frame.paste(like, (int(-like.width + (60 + like.width) * a), 130), like)  # top-left, clear of other graphics
         off = int((spec["t0"] + t) * 110) % tick_w
         strip = ticker.crop((off, 0, off + W - 230, ticker.height))
         frame.paste(strip, (230, H - 64), strip)
@@ -873,11 +894,13 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
                           beats=[b.text for b in s.beats], beat_times=[LEAD + a for a in starts],
                           bullets=s.bullets[:3], tag=f"{i:02d}/{n:02d}  ·  {s.category.upper()[:18]}"))
     _, _, d = voice_track([episode.intro], work / "intro.wav")
-    specs.insert(0, dict(kind="intro", name="intro", dur_audio=d, photos=story_first, count=n))
+    specs.insert(0, dict(kind="intro", name="intro", dur_audio=d, photos=story_first, count=n, hook=episode.thumbnail_text))
+    if len(specs) > 2:
+        specs[2]["like_prompt"] = True  # a like/subscribe nudge early in the second story
     _, _, d = voice_track([episode.outro], work / "outro.wav")
     specs.append(dict(kind="outro", name="outro", dur_audio=d, photos=story_first[:3]))
     for k, sp in enumerate(specs):
-        frames = round((LEAD + sp["dur_audio"] + TAIL) * FPS) + (FPS if sp["kind"] == "intro" else 0)
+        frames = round((LEAD + sp["dur_audio"] + TAIL) * FPS)
         sp.update(frames=frames, t0=t, date=today.isoformat(), ticker=ticker, seed=k,
                   out=str(work / f"{sp['name']}.mp4"), audio=str(work / f"{sp['name']}.wav"))
         t += frames / FPS
