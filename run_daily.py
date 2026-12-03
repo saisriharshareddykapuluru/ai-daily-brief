@@ -65,6 +65,9 @@ def main():
             return
         print(f"2/5 Writing script from {len(items)} stories ({edition or 'single'} edition)")
         episode = make_episode(items, today, edition, avoid)
+        episode, dropped = history.drop_repeats(episode, today, exclude=name)
+        for h in dropped:
+            print(f"  removed a repeated story: {h}")
     (day_dir / "episode.json").write_text(episode.model_dump_json(indent=1))
 
     print("3/5 Finding the right picture for every beat")
