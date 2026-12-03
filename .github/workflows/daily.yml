@@ -1,7 +1,7 @@
 # Three editions a day (08:00, 14:00, 20:00 UTC), entirely on GitHub (your Mac can be off):
 #   gather the last 24h of AI news, leave out every story covered in the last 24 hours
 #   -> free Gemini writes the script -> render the episode + Short -> upload both to YouTube as
-#   PRIVATE. You review them in the YouTube Studio app and make them public (or schedule them).
+#   PUBLIC, live right away. (To go back to reviewing first, change "--now" to "--private" below.)
 #   Each edition's script is saved to scripts/YYYY-MM-DD-HH.json; that is the no-repeat memory.
 #   An edition with fewer than 3 new stories is skipped instead of repeating news.
 #   6 uploads a day fits YouTube's free daily API quota (about 6 videos).
@@ -98,10 +98,10 @@ jobs:
             python run_daily.py --day "$DAY" --slot "$SLOT"
           fi
 
-      - name: Upload both to YouTube as Private
+      - name: Upload both to YouTube as Public
         run: |
           if [ -f "output/$NAME/post.json" ]; then
-            python publish.py "$NAME" --private
+            python publish.py "$NAME" --now
           else
             echo "Nothing to upload: $(cat output/$NAME/skipped.txt 2>/dev/null || echo 'no build')"
           fi
