@@ -37,7 +37,8 @@ class Story(BaseModel):
     headline: str = Field(description="On-screen headline, max 65 characters, names spelled exactly as in the source")
     source: str = Field(description="Publication the story came from")
     link: str = Field("", description="URL of the article this story is based on, copied exactly from the input")
-    beats: list[Beat] = Field(description="3-5 beats that together tell the story and why it matters")
+    beats: list[Beat] = Field(description="3-5 beats that together tell the story and why it matters "
+                              "(a deep-dive story: 8-12 beats; a quick hit: 2-3)")
     bullets: list[str] = Field(description="2-3 on-screen key facts, max 55 characters each, each a fact stated in the narration")
     category: str = Field(description="1-2 word tag in caps, e.g. BIG TECH, POLICY, RESEARCH, LAUNCH, FUNDING, SECURITY, CHIPS")
 
@@ -113,6 +114,13 @@ beat talks about a person, the visual is that person; when it talks about a comp
 is that company. Split narration so each beat is about one subject. Tone: sharp, energetic,
 explains why each story matters to builders and everyday users.
 
+Have a point of view - this is what makes the show worth watching instead of reading the
+headlines: end each main story with one "take" beat in the show's own voice - why it really
+matters, who wins and who loses, what it signals for the next few months, or how it compares
+with something viewers already know. Frame it as analysis ("Our read:", "The bigger picture:",
+"Here's what most coverage misses:") and vary the phrasing. A take is opinion and reasoning
+only: it must never add facts, numbers or events that are not in the articles.
+
 Keep people watching: every story's first beat opens with its most striking fact, not
 background. At the end of the second story add one sentence teasing the most surprising story
 still to come, without naming its punchline. No filler phrases ("in other news", "moving on").
@@ -137,10 +145,33 @@ def episode_target(n: int) -> int:
     return 700 if n >= 6 else max(420, 120 * n + 80)
 
 
+def _format(n: int, per_story: int) -> str:
+    """Each edition is its own show with its own structure."""
+    if EDITION == "afternoon":
+        return (f"FORMAT - DEEP DIVE: story 1 is a deep dive on the single most important story: 8-12 beats, "
+                f"{max(300, EPISODE_MIN_WORDS // 2)}-{max(300, EPISODE_MIN_WORDS // 2) + 120} words - what happened, the "
+                f"background, how it works, who is affected, what supporters and critics say (only from the "
+                f"articles), what to watch next, and the take. Then {max(n - 1, 2)} QUICK HITS, each 2-3 beats and "
+                f"60-90 words (a quick hit may skip the take). Pick stories and order them by importance. The intro "
+                f"says it's the deep dive on <topic>. The title is about the deep-dive story.\n")
+    if EDITION == "evening":
+        return (f"FORMAT - THE COUNTDOWN: the day's {n} biggest stories ranked as a countdown. List the stories in "
+                f"PLAY order: the smallest first (#{n}) and the biggest LAST (#1). Each story's first beat says its "
+                f"rank ('Number {n}:', ... 'And number one:'), and each story ends with a one-line verdict on who "
+                f"wins or loses today. The intro teases what's at number one without giving it away; build "
+                f"suspense toward it. Each story's beats total {per_story}-{per_story + 25} words. The title and "
+                f"thumbnail are about the number-one story.\n")
+    return (f"FORMAT - MORNING BRIEFING: a fast, energetic rundown of the {n} biggest stories, biggest first. "
+            f"Each story's beats total {per_story}-{per_story + 25} words: what happened, the key details, "
+            f"context, and the take.\n")
+
+
 def _prompt(items, today, n):
     per_story = max(85, EPISODE_MIN_WORDS // max(n, 1))
-    edition = (f"This is the {EDITION} edition. End the outro by inviting viewers to the next update "
-               f"(don't say 'see you tomorrow' unless this is the evening edition).\n") if EDITION else ""
+    show = config.SHOWS.get(EDITION, ("", None))[0].title()
+    edition = (f"This is the {EDITION} edition, a show called '{show}'. Say the show name in the intro "
+               f"after the hook. End the outro by inviting viewers to the next update (don't say "
+               f"'see you tomorrow' unless this is the evening edition).\n") if EDITION else ""
     avoid = ("ALREADY COVERED in today's earlier editions - do NOT cover these stories again, even if "
              "another outlet reports them differently:\n" + "\n".join(f"- {h}" for h in AVOID[:40]) + "\n\n") if AVOID else ""
     return (
@@ -148,9 +179,8 @@ def _prompt(items, today, n):
         f"Today is {today:%A, %B %d, %Y}. Here are AI news articles published in the last "
         f"{config.LOOKBACK_HOURS} hours:\n\n{json.dumps(_compact(items), ensure_ascii=False)}\n\n"
         f"Pick the {n} most significant, distinct stories (merge duplicates, skip opinion pieces and "
-        f"minor items) and order them from biggest to smallest.\n\n"
-        f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes, so each story's beats total "
-        f"{per_story}-{per_story + 25} words: what happened, the key details, context, and why it matters. "
+        f"minor items).\n\n{_format(n, per_story)}"
+        f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes. "
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
         f"The vertical Short runs 35-45 seconds: hook + short_beats + cta together "
         f"{SHORT_MIN_WORDS + 5}-{SHORT_MAX_WORDS - 5} words, covering the 2-3 most shareable stories.\n"
@@ -334,8 +364,8 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
             return ep
         fix = []
         if ew < EPISODE_MIN_WORDS:
-            fix.append(f"The episode has {ew} words but needs at least {EPISODE_MIN_WORDS + 60}: give every story "
-                       "4-6 beats of 20-35 words each with real detail and context from its article.")
+            fix.append(f"The episode has {ew} words but needs at least {EPISODE_MIN_WORDS + 60}: keep the same "
+                       "format, and add real detail and context from the articles to the stories.")
         if sw < SHORT_MIN_WORDS:
             fix.append(f"The Short (short_hook + short_beats + short_cta) has {sw} words but needs at least "
                        f"{SHORT_MIN_WORDS + 10} (and at most {SHORT_MAX_WORDS}): use 5-6 short_beats of 16-22 words each.")

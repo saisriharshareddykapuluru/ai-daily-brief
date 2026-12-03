@@ -5,6 +5,10 @@ name: Check script writer
 
 on:
   workflow_dispatch:
+    inputs:
+      edition:
+        description: "morning, afternoon or evening"
+        default: "evening"
 
 permissions:
   contents: read
@@ -32,7 +36,7 @@ jobs:
           from script import make_episode, episode_words, short_words
           items, avoid = history.fresh(gather(), date.today())
           print(f"{len(items)} new stories, {len(avoid)} already covered today/yesterday are left out")
-          ep = make_episode(items, date.today(), "evening", avoid)
+          ep = make_episode(items, date.today(), "${{ inputs.edition }}", avoid)
           old = history.covered(date.today())
           for s in ep.stories:
               if history.is_repeat({"title": s.headline, "link": s.link}, old):
@@ -44,7 +48,9 @@ jobs:
           links = {it["link"] for it in items}
           for s in ep.stories:
               ok = "link OK" if s.link in links else ("link NOT in today's news" if s.link else "no link")
-              print("   -", s.headline, "|", ok)
+              print("   -", s.headline, "|", ok, f"| {len(s.beats)} beats, {len(s.narration.split())} words")
+              print("       first:", s.beats[0].text[:110])
+              print("       last: ", s.beats[-1].text[:160])
           print("\nSummary:", ep.youtube_description)
           EOF
       - uses: actions/upload-artifact@v4

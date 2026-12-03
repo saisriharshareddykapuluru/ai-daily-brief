@@ -97,7 +97,7 @@ def main():
         return found[key]
 
     print("4/5 Building video + Short")
-    out = build_all(episode, find_visual, today, day_dir)
+    out = build_all(episode, find_visual, today, day_dir, edition)
     print(f"  video: {out['video']} ({out['long_seconds'] / 60:.1f} min)\n  short: {out['short']} ({out['short_seconds']:.0f}s)")
     import describe
     news_file = day_dir / "news.json"
