@@ -1,0 +1,42 @@
+# Step 1 of the daily chain: collect the last 24h of AI news and commit it to news/YYYY-MM-DD.json.
+# Step 2 is a Claude cloud scheduled task that reads that file and commits scripts/YYYY-MM-DD.json.
+# Step 3 (daily.yml) renders the videos from that script and uploads them to YouTube as Private.
+name: Daily news
+
+on:
+  schedule:
+    - cron: "15 8 * * *"   # 08:15 UTC (GitHub may start it a little late)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Gather news
+        run: |
+          python - <<'EOF'
+          import json
+          from datetime import date
+          from news import gather
+          items = gather()
+          out = f"news/{date.today().isoformat()}.json"
+          open(out, "w").write(json.dumps(items, indent=1, ensure_ascii=False))
+          print(f"{len(items)} stories -> {out}")
+          EOF
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add news/
+          git commit -m "News for $(date -u +%F)" || echo "nothing new"
+          git push

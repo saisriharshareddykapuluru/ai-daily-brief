@@ -34,7 +34,8 @@ def main():
     from news import gather
     from script import make_episode
 
-    today = date.today()
+    # --day YYYY-MM-DD: build for that date (the cloud render uses the script's date)
+    today = date.fromisoformat(sys.argv[sys.argv.index("--day") + 1]) if "--day" in sys.argv else date.today()
     day_dir = config.OUTPUT_DIR / today.isoformat()
     day_dir.mkdir(parents=True, exist_ok=True)
     done = day_dir / "uploaded.txt"
