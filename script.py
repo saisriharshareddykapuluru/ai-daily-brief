@@ -198,29 +198,31 @@ _GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 
 
 def _gemini_models(key: str) -> list[str]:
-    """GEMINI_MODEL if set, else Google's "latest flash" alias, then the API's current flash models
-    (newest first, stable before preview), then pro."""
+    """GEMINI_MODEL if set, else every Gemini text model the key can use, best first: full flash
+    models (newest first, the "latest" alias first), then flash-lite, then pro. Which ones answer on
+    the free tier changes minute to minute, so the writer walks this whole list."""
     if os.environ.get("GEMINI_MODEL"):
         return [os.environ["GEMINI_MODEL"]]
     import httpx
     r = httpx.get(f"{_GEMINI}/models", params={"pageSize": 1000}, headers={"x-goog-api-key": key}, timeout=30)
     r.raise_for_status()
-    names, found = set(), []
+    ranked = []
     for m in r.json().get("models", []):
         name = m["name"].removeprefix("models/")
-        if "generateContent" not in m.get("supportedGenerationMethods", []):
+        if ("generateContent" not in m.get("supportedGenerationMethods", []) or not name.startswith("gemini")
+                or re.search(r"image|tts|live|audio|embed|omni|customtools|robotics|computer", name)):
             continue
-        names.add(name)
-        hit = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(flash|pro)((?:-(?:preview|latest|exp|\d[\d-]*))*)", name)
-        if hit:
-            found.append((hit.group(2) == "flash", float(hit.group(1)), not hit.group(3), name))
-    ordered = [n for *_, n in sorted(found, reverse=True)]
-    aliases = [a for a in ("gemini-flash-latest",) if a in names]
-    print(f"  Gemini models to try: {', '.join(aliases + ordered[:6]) or '(none listed)'}")
-    return aliases + ordered or ["gemini-flash-latest"]
+        kind = 0 if re.search(r"flash(?!-lite)", name) else 1 if "flash-lite" in name else 2 if "pro" in name else 9
+        if kind == 9:
+            continue
+        ver = re.search(r"gemini-(\d+(?:\.\d+)?)", name)
+        ranked.append((kind, -(float(ver.group(1)) if ver else 99.0), "preview" in name, name))
+    models = [n for *_, n in sorted(ranked)]
+    print(f"  Gemini models to try: {', '.join(models)}")
+    return models or ["gemini-flash-latest"]
 
 
-def _gemini_ask(key: str, models: list[str], contents: list, rounds: int = 3) -> tuple[str, str]:
+def _gemini_ask(key: str, models: list[str], contents: list, rounds: int = 6) -> tuple[str, str]:
     """Ask the first model that answers. The free tier is often busy (503) or rate-limited (429), so
     when every model is busy, wait and go round again. Models that are
     gone or not on the free tier (400/403/404) are dropped for good."""
@@ -256,7 +258,7 @@ def _gemini_ask(key: str, models: list[str], contents: list, rounds: int = 3) ->
             break
         if rnd == rounds - 1:
             break
-        wait = min(60 * (rnd + 1), 300)
+        wait = 60 * (rnd + 1)
         print(f"  all Gemini models busy, waiting {wait}s (round {rnd + 1}/{rounds})")
         time.sleep(wait)
     raise RuntimeError("No Gemini model answered:\n" + "\n".join(errors[-8:]))
@@ -295,80 +297,12 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
     return ep
 
 
-# ---------------------------------------------------------------- free GitHub Models writer (backup)
-# Free with any GitHub account. Inside GitHub Actions it uses the job's own GITHUB_TOKEN (the
-# workflow needs `permissions: models: read`), so there's no extra key. Free limits: ~8k tokens in,
-# ~4k out per request, and a daily request cap, which is plenty for one script a day.
-
-_GH_MODELS = "https://models.github.ai/inference/chat/completions"
-
-
-def write_episode_github(items: list[dict], today: date) -> Episode:
-    import httpx
-    from pydantic import ValidationError
-
-    token = os.environ["GITHUB_TOKEN"]
-    models = [m for m in os.environ.get("GITHUB_MODELS", "openai/gpt-4.1,openai/gpt-4o,openai/gpt-4.1-mini").split(",") if m]
-    n = min(config.MAX_STORIES, len(items))
-    schema = json.dumps(Episode.model_json_schema(), separators=(",", ":"))
-    base = (_prompt(items, today, n) + "\n\nReply with ONE JSON object that matches this JSON schema exactly:\n" + schema)
-    note, best = "", None
-    for attempt in range(6):
-        if not models:
-            break
-        model = models[0]
-        try:
-            r = httpx.post(_GH_MODELS, timeout=300, headers={
-                "Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
-                "X-GitHub-Api-Version": "2022-11-28"}, json={
-                "model": model, "temperature": 0.7, "max_tokens": 4000,
-                "response_format": {"type": "json_object"},
-                "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": base + note}]})
-        except httpx.HTTPError as e:
-            print(f"  ! {model}: {e!r}")
-            models.pop(0)
-            continue
-        if r.status_code != 200:
-            print(f"  ! {model}: HTTP {r.status_code} {r.text[:200]}")
-            models.pop(0)  # rate-limited, too large or unavailable: next model
-            continue
-        text = r.json()["choices"][0]["message"]["content"] or ""
-        try:
-            ep = Episode.model_validate_json(text.strip().removeprefix("```json").removesuffix("```").strip())
-        except ValidationError as e:
-            print(f"  ! {model}: script didn't match the format, asking again")
-            note = f"\n\nIMPORTANT: your last answer was invalid ({str(e)[:300]}). Follow the schema exactly."
-            continue
-        ew, sw = episode_words(ep), short_words(ep)
-        print(f"  script written by GitHub Models {model}: episode {ew} words, short {sw} words")
-        if best is None or ew + sw > episode_words(best) + short_words(best):
-            best = ep
-        if ew >= EPISODE_MIN_WORDS and sw >= SHORT_MIN_WORDS:
-            return ep
-        note = (f"\n\nIMPORTANT: your last script was too short (episode {ew} words, Short {sw} words). "
-                f"The episode MUST be at least {EPISODE_MIN_WORDS} words and the Short at least {SHORT_MIN_WORDS} words. "
-                "Write every story's beats in full, with real detail and context from the articles.")
-    if best is None:
-        raise RuntimeError("GitHub Models did not return a valid script")
-    return best
 
 
 def make_episode(items: list[dict], today: date) -> Episode:
     if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"):
         return write_episode(items, today)
-    # Free writers: Gemini first, then GitHub Models if Gemini is busy or over its free limit
-    tries = []
     if os.environ.get("GEMINI_API_KEY"):
-        tries.append(("Gemini", write_episode_gemini))
-    if os.environ.get("GITHUB_TOKEN"):
-        tries.append(("GitHub Models", write_episode_github))
-    for name, writer in tries:
-        try:
-            print(f"  writing the script with {name}")
-            return writer(items, today)
-        except Exception as e:  # busy / over the free limit: try the next free writer
-            print(f"  ! {name} failed: {str(e)[:300]}")
-    if tries:
-        raise RuntimeError("No free AI writer could write today's script - try 'Run workflow' again later")
+        return write_episode_gemini(items, today)
     print("  ! No AI key set - using the basic template script (testing only)")
     return fallback_episode(items, today)

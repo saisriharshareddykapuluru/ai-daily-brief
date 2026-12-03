@@ -4,8 +4,7 @@
 #   public (or schedule them) yourself.
 #
 # Repository secrets needed (Settings > Secrets and variables > Actions):
-#   GEMINI_API_KEY          free key from aistudio.google.com (writes the script; if Gemini is
-#                           busy, free GitHub Models writes it instead, no key needed)
+#   GEMINI_API_KEY          free key from aistudio.google.com (writes the script)
 #   YOUTUBE_CLIENT_SECRET   contents of secrets/client_secret.json
 #   YOUTUBE_TOKEN           contents of secrets/token.json (made by `upload.py --login` on the Mac)
 #   PEXELS_API_KEY          optional, more scene photos (free key from pexels.com/api)
@@ -29,7 +28,6 @@ concurrency:
 
 permissions:
   contents: write   # to save the day's script in scripts/
-  models: read      # free GitHub Models, the backup script writer
 
 jobs:
   build-and-upload:
@@ -61,7 +59,6 @@ jobs:
       - name: News, script and videos
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GITHUB_TOKEN: ${{ github.token }}   # for GitHub Models (free backup writer)
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           DAY: ${{ inputs.day }}
         run: |
