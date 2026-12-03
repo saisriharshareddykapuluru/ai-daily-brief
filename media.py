@@ -529,8 +529,8 @@ def render_long_scene(spec: dict) -> str:
         hook = (spec.get("hook") or "TODAY IN AI").upper()
         fh = fit_font(hook, "black", 170, 96, 1640, 1)
         d.text((850, 120), hook, font=fh, fill=WHITE, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
-        show = spec.get("show") or "TODAY IN AI"
-        d.text((850, 265), show, font=font(58, "black"), fill=ACCENT, anchor="mm")
+        show_name = spec.get("show") or "TODAY IN AI"
+        d.text((850, 265), show_name, font=font(58, "black"), fill=ACCENT, anchor="mm")
         d.text((850, 345), today.strftime("%A, %B %d").upper() + f"  ·  {spec['count']} AI STORIES",
                font=font(40, False), fill=(210, 215, 230), anchor="mm")
     else:
