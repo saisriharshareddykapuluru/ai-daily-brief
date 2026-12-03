@@ -1,6 +1,6 @@
 # AI Daily Brief: automated faceless AI-news channel
 
-Every day the job makes **one full episode (16:9, 4.5–5.5 min) and one Short (9:16, 60–75 s)** and uploads both:
+Every day the job makes **one full episode (16:9, 4.5–6 min) and one Short (9:16, 60–80 s)** and uploads both:
 
 1. **Gathers news.** It pulls AI stories published in the last 24 hours from 12 RSS feeds (TechCrunch, The Verge, Wired, OpenAI, Google, DeepMind, Hugging Face, NVIDIA, Hacker News and others). It drops off-topic items and merges duplicate stories.
 2. **Writes the script.** Claude (`claude-opus-5-5`) picks the 8 biggest stories. It writes each story's narration as **beats** of 1–2 sentences, and each beat names exactly what should be on screen while it's spoken (for example "Jensen Huang", "Nvidia" or "United States Capitol"). Claude also writes the bullets, title, description with source links, tags and the thumbnail. If the script comes in under the length target (700+ words for the episode, 185+ for the Short), it's sent back to Claude to expand with more detail from the articles.
@@ -11,6 +11,31 @@ Every day the job makes **one full episode (16:9, 4.5–5.5 min) and one Short (
 7. **Uploads both to YouTube.** The episode gets a photo thumbnail. The Short links to the full episode. Both are marked as containing synthetic media.
 
 Each day's files go into `output/YYYY-MM-DD/`: `news.json`, `episode.json`, `photos/`, `video.mp4`, `short.mp4` and `thumbnail.jpg`.
+
+## How it runs now (free, in the cloud)
+
+The daily job runs on **GitHub Actions** in the private repo `saisriharshareddykapuluru/ai-daily-brief`, so the Mac can be off:
+
+- **When:** every day at 08:00 UTC (`.github/workflows/daily.yml`), plus a manual **Run workflow** button on the Actions tab. A run takes about 30 minutes.
+- **Script:** written by Google **Gemini** on the free tier (`GEMINI_API_KEY` secret). The code tries every Gemini model the key can use, best first, and waits and retries when the free models are busy. If an Anthropic key is set instead, Claude writes it.
+- **Voice:** Microsoft's free voice, retried up to 8 times. If it keeps failing, the whole track switches to the **Piper** voice, which runs on GitHub's machine.
+- **Upload:** both videos go to YouTube as **Private** (`publish.py --private`). You review them in the YouTube Studio app and set them Public or Scheduled yourself. The day's script is saved to `scripts/YYYY-MM-DD.json`.
+- **Secrets** (repo Settings → Secrets → Actions): `GEMINI_API_KEY`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, optional `PEXELS_API_KEY`.
+- **Google app:** "AI Daily Brief Uploader" is In production, so the YouTube login doesn't expire weekly. Its homepage and privacy policy live at https://saisriharshareddykapuluru.github.io/ai-daily-brief-site/.
+
+**Quick checks** (Actions tab → Run workflow, about 1–3 minutes each, nothing is uploaded):
+- **Check script writer:** gathers today's news and has Gemini write a script.
+- **Check voice:** tests Microsoft's voice and the Piper backup.
+- **Check YouTube login:** confirms the saved login still works.
+
+**If a day fails:** GitHub emails you. Run the matching quick check to see which step broke, then press **Run workflow** on "Daily AI news". To fix a script by hand, put the edited JSON at `scripts/YYYY-MM-DD.json` and run the workflow with that date.
+
+**If the YouTube login stops working** (for example after a Google password change), run this on the Mac:
+```bash
+rm -f secrets/token.json && .venv/bin/python upload.py --login && ../tools/gh secret set YOUTUBE_TOKEN < secrets/token.json
+```
+
+The sections below describe the original Mac setup, which still works for local runs.
 
 ## One-time setup
 
