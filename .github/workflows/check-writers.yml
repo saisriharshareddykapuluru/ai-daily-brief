@@ -1,0 +1,51 @@
+# Quick check (about 1 minute): can the free script writers answer right now?
+# Run it from the Actions tab with "Run workflow" when the daily job fails at the script step.
+name: Check script writers
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  models: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install -q httpx
+      - name: Ask each writer for one word
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'EOF'
+          import os, re, httpx
+          G = "https://generativelanguage.googleapis.com/v1beta"
+          key = os.environ.get("GEMINI_API_KEY", "")
+          if key:
+              r = httpx.get(f"{G}/models", params={"pageSize": 1000}, headers={"x-goog-api-key": key}, timeout=30)
+              names = [m["name"][7:] for m in r.json().get("models", [])
+                       if "generateContent" in m.get("supportedGenerationMethods", [])
+                       and re.fullmatch(r"gemini-[\w.-]*(flash|pro)[\w.-]*", m["name"][7:])
+                       and not re.search(r"image|tts|live|audio|embed", m["name"])]
+              print("Gemini models listed:", ", ".join(names))
+              for n in names[:12]:
+                  r = httpx.post(f"{G}/models/{n}:generateContent", headers={"x-goog-api-key": key}, timeout=60,
+                                 json={"contents": [{"role": "user", "parts": [{"text": "Reply with the word OK"}]}]})
+                  print(f"  Gemini {n}: HTTP {r.status_code} {r.text[:120]!r}")
+          else:
+              print("No GEMINI_API_KEY secret")
+          for m in ["openai/gpt-4.1", "openai/gpt-4o", "openai/gpt-4.1-mini"]:
+              r = httpx.post("https://models.github.ai/inference/chat/completions", timeout=60,
+                             headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                                      "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
+                             json={"model": m, "max_tokens": 10,
+                                   "messages": [{"role": "user", "content": "Reply with the word OK"}]})
+              print(f"  GitHub Models {m}: HTTP {r.status_code} {r.text[:160]!r}")
+          EOF
