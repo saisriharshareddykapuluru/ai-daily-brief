@@ -2,7 +2,7 @@
 
     .venv/bin/python publish.py              # today's build
     .venv/bin/python publish.py 2026-12-03   # a specific day
-    .venv/bin/python publish.py 2026-12-03-14 --private   # one edition (08 / 14 / 20 UTC)
+    .venv/bin/python publish.py 2026-12-03-18 --private   # one edition (13 / 18 / 23 Irish time)
     .venv/bin/python publish.py --status     # show what's waiting / published
     .venv/bin/python publish.py --now        # post both right away, ignoring the schedule
     .venv/bin/python publish.py --private    # upload both as Private for review; you make them public

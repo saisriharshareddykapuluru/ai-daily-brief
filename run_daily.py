@@ -36,9 +36,11 @@ def main():
 
     # --day YYYY-MM-DD: build for that date (the cloud render uses the script's date)
     today = date.fromisoformat(sys.argv[sys.argv.index("--day") + 1]) if "--day" in sys.argv else date.today()
-    # --slot HH: one of the day's editions (08 / 14 / 20 UTC); its files go in output/YYYY-MM-DD-HH/
+    # --slot HH: one of the day's editions (13 / 18 / 23 Irish time = 8 AM / 1 PM / 6 PM New York);
+    # its files go in output/YYYY-MM-DD-HH/. Old slots 08/14/20 are kept for re-rendering old editions.
     slot = sys.argv[sys.argv.index("--slot") + 1] if "--slot" in sys.argv else ""
-    edition = {"08": "morning", "14": "afternoon", "20": "evening"}.get(slot, "")
+    edition = {"13": "morning", "18": "afternoon", "23": "evening",
+               "08": "morning", "14": "afternoon", "20": "evening"}.get(slot, "")
     name = f"{today.isoformat()}-{slot}" if slot else today.isoformat()
     day_dir = config.OUTPUT_DIR / name
     day_dir.mkdir(parents=True, exist_ok=True)
