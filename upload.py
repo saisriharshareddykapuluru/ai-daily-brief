@@ -72,6 +72,12 @@ def upload(video: Path, thumb: Path | None, title: str, description: str, tags: 
 
 if __name__ == "__main__":
     import sys
+    if "--thumbnail" in sys.argv:  # upload.py --thumbnail VIDEO_ID picture.jpg : fix an already-uploaded video
+        i = sys.argv.index("--thumbnail")
+        vid, pic = sys.argv[i + 1].rsplit("/", 1)[-1], sys.argv[i + 2]
+        yt = build("youtube", "v3", credentials=credentials(interactive=False))
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(pic)).execute(num_retries=5)
+        print(f"Thumbnail set on https://youtu.be/{vid}")
     if "--login" in sys.argv:
         config.SECRETS_DIR.mkdir(exist_ok=True)
         credentials(interactive=True)
