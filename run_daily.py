@@ -110,9 +110,9 @@ def main():
     post = {
         "status": "awaiting_approval",
         "episode": {"file": str(out["video"]), "thumbnail": str(out["thumbnail"]), "title": episode.youtube_title,
-                    "description": description, "tags": episode.tags, "minutes": round(out["long_seconds"] / 60, 1)},
+                    "description": description, "tags": describe.tags(episode), "minutes": round(out["long_seconds"] / 60, 1)},
         "short": {"file": str(out["short"]), "title": short_title, "description": short_desc,
-                  "tags": episode.tags, "seconds": round(out["short_seconds"])},
+                  "tags": describe.tags(episode), "seconds": round(out["short_seconds"])},
         "headlines": [s.headline for s in episode.stories],
     }
     (day_dir / "post.json").write_text(json.dumps(post, indent=1, ensure_ascii=False))
