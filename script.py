@@ -192,19 +192,26 @@ _GEMINI = "https://generativelanguage.googleapis.com/v1beta"
 
 
 def _gemini_models(key: str) -> list[str]:
-    """GEMINI_MODEL if set, else the API's current stable flash models (newest first), then pro."""
+    """GEMINI_MODEL if set, else Google's "latest flash" alias, then the API's current flash models
+    (newest first, stable before preview), then pro."""
     if os.environ.get("GEMINI_MODEL"):
         return [os.environ["GEMINI_MODEL"]]
     import httpx
-    r = httpx.get(f"{_GEMINI}/models", params={"pageSize": 200}, headers={"x-goog-api-key": key}, timeout=30)
+    r = httpx.get(f"{_GEMINI}/models", params={"pageSize": 1000}, headers={"x-goog-api-key": key}, timeout=30)
     r.raise_for_status()
-    found = []
+    names, found = set(), []
     for m in r.json().get("models", []):
         name = m["name"].removeprefix("models/")
-        hit = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(flash|pro)", name)
-        if hit and "generateContent" in m.get("supportedGenerationMethods", []):
-            found.append((hit.group(2) == "flash", float(hit.group(1)), name))
-    return [n for *_, n in sorted(found, reverse=True)] or ["gemini-2.5-flash"]
+        if "generateContent" not in m.get("supportedGenerationMethods", []):
+            continue
+        names.add(name)
+        hit = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(flash|pro)((?:-(?:preview|latest|exp|\d[\d-]*))*)", name)
+        if hit:
+            found.append((hit.group(2) == "flash", float(hit.group(1)), not hit.group(3), name))
+    ordered = [n for *_, n in sorted(found, reverse=True)]
+    aliases = [a for a in ("gemini-flash-latest",) if a in names]
+    print(f"  Gemini models to try: {', '.join(aliases + ordered[:6]) or '(none listed)'}")
+    return aliases + ordered or ["gemini-flash-latest"]
 
 
 def write_episode_gemini(items: list[dict], today: date) -> Episode:
@@ -216,7 +223,7 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
     prompt = (_prompt(items, today, n) + "\n\nReply with ONE JSON object (no markdown fences) that matches this "
               "JSON schema exactly:\n" + json.dumps(Episode.model_json_schema()))
     contents = [{"role": "user", "parts": [{"text": prompt}]}]
-    models, ep, last_err = _gemini_models(key), None, None
+    models, ep, errors = _gemini_models(key), None, []
     for attempt in range(4):
         text = None
         for model in models:
@@ -224,8 +231,9 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
                            json={"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents,
                                  "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7,
                                                       "maxOutputTokens": 16000}})
-            if r.status_code in (404, 429, 500, 503):  # model gone, free quota used up, or busy: try the next one
-                last_err = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+            if r.status_code in (400, 403, 404, 429, 500, 503):  # model gone, not on the free tier, quota used up or busy: try the next
+                errors.append(f"{model}: HTTP {r.status_code} {r.text[:160]}")
+                print(f"  ! {errors[-1]}")
                 continue
             r.raise_for_status()
             parts = r.json()["candidates"][0]["content"]["parts"]
@@ -234,7 +242,7 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
             models = [model]  # stick with the model that worked
             break
         if text is None:
-            raise RuntimeError(f"No Gemini model answered ({last_err})")
+            raise RuntimeError("No Gemini model answered:\n" + "\n".join(errors))
         contents.append({"role": "model", "parts": [{"text": text}]})
         try:
             ep = Episode.model_validate_json(text.strip().removeprefix("```json").removesuffix("```").strip())
