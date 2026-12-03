@@ -20,7 +20,7 @@ The daily job runs on **GitHub Actions** in the private repo `saisriharshareddyk
 - **No repeats:** each edition's script is saved to `scripts/YYYY-MM-DD-HH.json`, and `history.py` leaves out any story covered in the last 24 hours. An edition with fewer than 3 new stories is skipped.
 - **Script:** written by Google **Gemini** on the free tier (`GEMINI_API_KEY` secret). The code tries every Gemini model the key can use, best first, and waits and retries when the free models are busy. If an Anthropic key is set instead, Claude writes it.
 - **Voice:** Microsoft's free voice, retried up to 8 times. If it keeps failing, the whole track switches to the **Piper** voice, which runs on GitHub's machine.
-- **Upload:** both videos go to YouTube as **Private** (`publish.py --private`). You review them in the YouTube Studio app and set them Public or Scheduled yourself. The day's script is saved to `scripts/YYYY-MM-DD.json`.
+- **Upload:** both videos are uploaded as **Public** right away (`publish.py --now`). Until Google audits the API project (see the note below), YouTube still keeps them Private and you make them Public in YouTube Studio. To go back to reviewing first, change `--now` to `--private` in `daily.yml`.
 - **Secrets** (repo Settings → Secrets → Actions): `GEMINI_API_KEY`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_TOKEN`, optional `PEXELS_API_KEY`.
 - **Google app:** "AI Daily Brief Uploader" is In production, so the YouTube login doesn't expire weekly. Its homepage and privacy policy live at https://saisriharshareddykapuluru.github.io/ai-daily-brief-site/.
 
