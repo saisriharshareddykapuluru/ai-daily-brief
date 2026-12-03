@@ -50,3 +50,24 @@ def fresh(items: list[dict], day: date, exclude: str = "") -> tuple[list[dict], 
     done = covered(day, exclude)
     keep = [it for it in items if not is_repeat(it, done)]
     return keep, [c["headline"] for c in done]
+
+
+def drop_repeats(ep, day: date, exclude: str = "", items: list[dict] | None = None):
+    """Last check on the written script: remove any story already covered in the last 24 hours
+    (the writer sometimes brings one back), plus its Short beats. Keeps at least 3 stories."""
+    done = covered(day, exclude)
+    keep = [i for i, s in enumerate(ep.stories)
+            if not is_repeat({"title": s.headline,
+                              "link": s.link}, done)]
+    if len(keep) == len(ep.stories) or len(keep) < 3:
+        return ep, []
+    dropped = [s.headline for i, s in enumerate(ep.stories) if i not in keep]
+    remap = {old + 1: new + 1 for new, old in enumerate(keep)}
+    ep.stories = [ep.stories[i] for i in keep]
+    beats = []
+    for b in ep.short_beats:
+        if b.story_index in remap:
+            b.story_index = remap[b.story_index]
+            beats.append(b)
+    ep.short_beats = beats
+    return ep, dropped
