@@ -214,6 +214,46 @@ def _gemini_models(key: str) -> list[str]:
     return aliases + ordered or ["gemini-flash-latest"]
 
 
+def _gemini_ask(key: str, models: list[str], contents: list) -> tuple[str, str]:
+    """Ask the first model that answers. The free tier is often busy (503) or rate-limited (429), so
+    when every model is busy, wait and go round again (about 25 minutes in all). Models that are
+    gone or not on the free tier (400/403/404) are dropped for good."""
+    import time
+    import httpx
+    errors = []
+    for rnd in range(8):
+        for model in list(models):
+            try:
+                r = httpx.post(f"{_GEMINI}/models/{model}:generateContent", headers={"x-goog-api-key": key},
+                               timeout=300, json={
+                                   "systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents,
+                                   "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7,
+                                                        "maxOutputTokens": 16000}})
+            except httpx.HTTPError as e:
+                errors.append(f"{model}: {e!r}")
+                print(f"  ! {errors[-1]}")
+                continue
+            if r.status_code in (400, 403, 404):
+                models.remove(model)
+                print(f"  ! {model}: HTTP {r.status_code} (not available, skipping it)")
+                continue
+            if r.status_code in (429, 500, 503):
+                errors.append(f"{model}: HTTP {r.status_code} {r.text[:160]}")
+                print(f"  ! {model}: HTTP {r.status_code} (busy or over the free limit)")
+                continue
+            r.raise_for_status()
+            cand = r.json()["candidates"][0]
+            text = "".join(p.get("text", "") for p in cand["content"]["parts"] if not p.get("thought"))
+            print(f"  script written by {model}")
+            return model, text
+        if not models:
+            break
+        wait = min(60 * (rnd + 1), 300)
+        print(f"  all Gemini models busy, waiting {wait}s (round {rnd + 1}/8)")
+        time.sleep(wait)
+    raise RuntimeError("No Gemini model answered:\n" + "\n".join(errors[-8:]))
+
+
 def write_episode_gemini(items: list[dict], today: date) -> Episode:
     import httpx
     from pydantic import ValidationError
@@ -223,26 +263,10 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
     prompt = (_prompt(items, today, n) + "\n\nReply with ONE JSON object (no markdown fences) that matches this "
               "JSON schema exactly:\n" + json.dumps(Episode.model_json_schema()))
     contents = [{"role": "user", "parts": [{"text": prompt}]}]
-    models, ep, errors = _gemini_models(key), None, []
+    models, ep = _gemini_models(key), None
     for attempt in range(4):
-        text = None
-        for model in models:
-            r = httpx.post(f"{_GEMINI}/models/{model}:generateContent", headers={"x-goog-api-key": key}, timeout=300,
-                           json={"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents,
-                                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7,
-                                                      "maxOutputTokens": 16000}})
-            if r.status_code in (400, 403, 404, 429, 500, 503):  # model gone, not on the free tier, quota used up or busy: try the next
-                errors.append(f"{model}: HTTP {r.status_code} {r.text[:160]}")
-                print(f"  ! {errors[-1]}")
-                continue
-            r.raise_for_status()
-            parts = r.json()["candidates"][0]["content"]["parts"]
-            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
-            print(f"  script written by {model}")
-            models = [model]  # stick with the model that worked
-            break
-        if text is None:
-            raise RuntimeError("No Gemini model answered:\n" + "\n".join(errors))
+        model, text = _gemini_ask(key, models, contents)
+        models = [model] + [m for m in models if m != model]  # stick with the model that worked
         contents.append({"role": "model", "parts": [{"text": text}]})
         try:
             ep = Episode.model_validate_json(text.strip().removeprefix("```json").removesuffix("```").strip())
