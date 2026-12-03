@@ -10,6 +10,7 @@ import os
 import random
 import re
 import subprocess
+import sys
 import textwrap
 import wave
 from concurrent.futures import ProcessPoolExecutor
@@ -96,13 +97,41 @@ async def _tts(text: str, path: Path, rate: str):
     return words
 
 
+class VoiceUnavailable(RuntimeError):
+    pass
+
+
 def speak(text: str, path: Path, rate: str = config.VOICE_RATE):
-    for attempt in range(3):
+    """Microsoft's free voice drops some requests from cloud servers (about 1 in 3 on GitHub), so
+    retry with growing pauses before giving up."""
+    import time
+    err = None
+    for attempt in range(8):
         try:
-            return asyncio.run(_tts(text, path, rate))
-        except Exception:
-            if attempt == 2:
-                raise
+            words = asyncio.run(_tts(text, path, rate))
+            if path.exists() and path.stat().st_size > 0:
+                return words
+        except Exception as e:
+            err = e
+        time.sleep(2 + 3 * attempt)
+    raise VoiceUnavailable(f"Edge voice failed 8 times: {err!r}")
+
+
+def _piper(text: str, path: Path):
+    """Backup voice: Piper runs on this machine (no outside service). Needs `pip install piper-tts`
+    and PIPER_VOICE=/path/to/voice.onnx. Piper gives no word timings, so spread the clip's length
+    over the words by their length (good enough for captions)."""
+    subprocess.run([sys.executable, "-m", "piper", "-m", os.environ["PIPER_VOICE"], "-f", str(path)],
+                   input=text.encode(), capture_output=True, check=True)
+    dur = len(decode(path)) / SR
+    toks = text.split()
+    weights = [len(w) + 2 for w in toks]
+    total, t, words = sum(weights) or 1, 0.0, []
+    for w, wt in zip(toks, weights):
+        d = dur * wt / total
+        words.append((t, t + d, w.strip(".,!?;:\"'")))
+        t += d
+    return words
 
 
 def decode(path: Path) -> np.ndarray:
@@ -113,17 +142,26 @@ def decode(path: Path) -> np.ndarray:
 
 def voice_track(parts: list[str], out: Path, rate: str = config.VOICE_RATE, gap: float = 0.12):
     """Speak each beat separately and join them, so we know exactly when each beat starts.
-    Returns (beat_start_times, words_with_absolute_times, duration)."""
-    audio, starts, words, t = [], [], [], 0.0
-    for k, text in enumerate(parts):
-        mp3 = out.with_name(f"{out.stem}_{k}.mp3")
-        w = speak(text, mp3, rate)
-        a = decode(mp3)
-        starts.append(t)
-        words += [(a0 + t, a1 + t, txt) for a0, a1, txt in w]
-        audio += [a, np.zeros(int(gap * SR), np.float32)]
-        t += len(a) / SR + gap
-        mp3.unlink()
+    Returns (beat_start_times, words_with_absolute_times, duration). If Microsoft's voice keeps
+    failing, the whole track is redone with the Piper backup voice so one video never mixes voices."""
+    engines = ["edge"] + (["piper"] if os.environ.get("PIPER_VOICE") else [])
+    for engine in engines:
+        audio, starts, words, t = [], [], [], 0.0
+        try:
+            for k, text in enumerate(parts):
+                clip = out.with_name(f"{out.stem}_{k}.{'mp3' if engine == 'edge' else 'wav'}")
+                w = speak(text, clip, rate) if engine == "edge" else _piper(text, clip)
+                a = decode(clip)
+                starts.append(t)
+                words += [(a0 + t, a1 + t, txt) for a0, a1, txt in w]
+                audio += [a, np.zeros(int(gap * SR), np.float32)]
+                t += len(a) / SR + gap
+                clip.unlink()
+            break
+        except VoiceUnavailable as e:
+            if engine == engines[-1]:
+                raise
+            print(f"  ! {e} - switching this track to the backup voice")
     track = np.concatenate(audio[:-1]) if audio else np.zeros(SR, np.float32)
     with wave.open(str(out), "wb") as wf:
         wf.setnchannels(1)

@@ -1,4 +1,5 @@
-# Quick check (a minute or two): does the voice-over work on GitHub's machines?
+# Quick check (a couple of minutes): does the voice-over work on GitHub's machines?
+# Runs the real voice code twice: normally (Microsoft voice) and with Microsoft forced off (Piper backup).
 name: Check voice
 
 on:
@@ -10,40 +11,38 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.14"
-      - run: pip install -q edge-tts==7.4.2
-      - name: Microsoft Edge voice, 6 tries
-        continue-on-error: true
+          cache: pip
+      - run: pip install -q -r requirements.txt piper-tts
+      - name: Backup voice
         run: |
-          python - <<'EOF'
-          import asyncio, time, edge_tts
-          async def one(i):
-              n = 0
-              async for ch in edge_tts.Communicate(f"Test number {i}. Hello from AI Daily Brief.",
-                                                    "en-US-AndrewMultilingualNeural").stream():
-                  if ch["type"] == "audio":
-                      n += len(ch["data"])
-              return n
-          for i in range(6):
-              try:
-                  print(f"try {i}: {asyncio.run(one(i))} bytes of audio")
-              except Exception as e:
-                  print(f"try {i}: FAILED {type(e).__name__}: {str(e)[:150]}")
-              time.sleep(5)
-          EOF
-      - name: Piper (runs locally, no network service)
-        continue-on-error: true
-        run: |
-          pip install -q piper-tts && pip show piper-tts | head -2
-          mkdir -p voices && cd voices
+          mkdir -p voices
           base=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high
-          curl -sSLO $base/en_US-ryan-high.onnx && curl -sSLO $base/en_US-ryan-high.onnx.json
-          ls -la
-          echo "Hello from AI Daily Brief. This is a test of the backup voice." | python -m piper -m en_US-ryan-high.onnx -f test.wav
-          ls -la test.wav
-          python -c "import wave;w=wave.open('test.wav');print('seconds', w.getnframes()/w.getframerate())"
+          curl -sSfL -o voices/en_US-ryan-high.onnx $base/en_US-ryan-high.onnx
+          curl -sSfL -o voices/en_US-ryan-high.onnx.json $base/en_US-ryan-high.onnx.json
+          echo "PIPER_VOICE=$PWD/voices/en_US-ryan-high.onnx" >> "$GITHUB_ENV"
+      - name: Voice track, Microsoft voice (12 beats)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import media
+          parts = [f"This is beat number {i} of the voice test for AI Daily Brief." for i in range(12)]
+          st, w, d = media.voice_track(parts, Path("edge.wav"))
+          print(f"OK: {len(st)} beats, {len(w)} words, {d:.1f} seconds")
+          PY
+      - name: Voice track, Microsoft forced off (Piper backup)
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import media
+          def broken(*a, **k):
+              raise media.VoiceUnavailable("forced off for the test")
+          media.speak = broken
+          st, w, d = media.voice_track(["Hello from the backup voice.", "Second beat, still working."], Path("piper.wav"))
+          print(f"OK: {len(st)} beats, {len(w)} words, {d:.1f} seconds, starts {st}")
+          PY

@@ -45,7 +45,21 @@ jobs:
         run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation fonts-dejavu-core
 
       - name: Install
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt piper-tts
+
+      - name: Backup voice (Piper, used only if Microsoft's voice keeps failing)
+        uses: actions/cache@v4
+        with:
+          path: voices
+          key: piper-en_US-ryan-high
+
+      - name: Download backup voice if not cached
+        run: |
+          mkdir -p voices
+          base=https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high
+          [ -f voices/en_US-ryan-high.onnx ] || curl -sSfL -o voices/en_US-ryan-high.onnx $base/en_US-ryan-high.onnx
+          [ -f voices/en_US-ryan-high.onnx.json ] || curl -sSfL -o voices/en_US-ryan-high.onnx.json $base/en_US-ryan-high.onnx.json
+          echo "PIPER_VOICE=$PWD/voices/en_US-ryan-high.onnx" >> "$GITHUB_ENV"
 
       - name: YouTube login
         env:
