@@ -496,7 +496,15 @@ def _like_badge() -> Image.Image:
     return img
 
 
+def _theme(spec: dict):
+    """Each edition (show) has its own accent colour; scenes render in separate processes."""
+    global ACCENT
+    if spec.get("accent"):
+        ACCENT = tuple(spec["accent"])
+
+
 def render_long_scene(spec: dict) -> str:
+    _theme(spec)
     W, H = 1920, 1080
     today = date.fromisoformat(spec["date"])
     n = spec["frames"]
@@ -521,8 +529,10 @@ def render_long_scene(spec: dict) -> str:
         hook = (spec.get("hook") or "TODAY IN AI").upper()
         fh = fit_font(hook, "black", 170, 96, 1640, 1)
         d.text((850, 120), hook, font=fh, fill=WHITE, anchor="mm", stroke_width=5, stroke_fill=(0, 0, 0))
-        d.text((850, 265), today.strftime("%A, %B %d").upper(), font=font(54), fill=ACCENT, anchor="mm")
-        d.text((850, 345), f"THE {spec['count']} AI STORIES THAT MATTER", font=font(40, False), fill=(210, 215, 230), anchor="mm")
+        show = spec.get("show") or "TODAY IN AI"
+        d.text((850, 265), show, font=font(58, "black"), fill=ACCENT, anchor="mm")
+        d.text((850, 345), today.strftime("%A, %B %d").upper() + f"  ·  {spec['count']} AI STORIES",
+               font=font(40, False), fill=(210, 215, 230), anchor="mm")
     else:
         title = Image.new("RGBA", (1400, 420), (0, 0, 0, 0))
         d = ImageDraw.Draw(title)
@@ -639,6 +649,7 @@ def _short_headline(text: str) -> Image.Image:
 
 
 def render_short_scene(spec: dict) -> str:
+    _theme(spec)
     W, H = 1080, 1920
     today = date.fromisoformat(spec["date"])
     n = spec["frames"]
@@ -834,7 +845,7 @@ def thumbnail(text: str, tag: str, photo, today: date, path: Path) -> Path:
     ovi = Image.fromarray(ov, "RGBA")
     img.paste(ovi, (0, 0), ovi)
     d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, 18, H], fill=HOT)
+    d.rectangle([0, 0, 18, H], fill=ACCENT)  # the show's colour
     tw = int(font(40).getlength(tag)) + 36
     d.rectangle([60, 56, 60 + tw, 110], fill=HOT)
     d.text((78, 83), tag, font=font(40), fill=WHITE, anchor="lm")
@@ -866,11 +877,16 @@ def _beat_shots(starts, dur_audio, visuals, lead):
     return shots
 
 
-def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
+def build_all(episode, find_visual, today: date, workdir: Path, edition: str = "") -> dict:
     """find_visual(subject, kind) -> list of picture sources for that subject (photo paths,
     logo paths, or 'card:<name>'). Returns paths of the episode, the Short and the thumbnail."""
     work = workdir / "parts"
     work.mkdir(parents=True, exist_ok=True)
+    show, accent = config.SHOWS.get(edition, ("", None))
+    global ACCENT
+    if accent:
+        ACCENT = accent  # for the thumbnail, made in this process
+    countdown = edition == "evening"
     stories = episode.stories
     n = len(stories)
     ticker = [s.headline for s in stories]
@@ -892,21 +908,22 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
         story_first.append(shots[0][1])
         specs.append(dict(kind="story", name=f"s{i:02d}", dur_audio=d, photos=shots, headline=s.headline,
                           beats=[b.text for b in s.beats], beat_times=[LEAD + a for a in starts],
-                          bullets=s.bullets[:3], tag=f"{i:02d}/{n:02d}  ·  {s.category.upper()[:18]}"))
+                          bullets=s.bullets[:3], tag=(f"#{n - i + 1}" if countdown else f"{i:02d}/{n:02d}") + f"  ·  {s.category.upper()[:18]}"))
     _, _, d = voice_track([episode.intro], work / "intro.wav")
-    specs.insert(0, dict(kind="intro", name="intro", dur_audio=d, photos=story_first, count=n, hook=episode.thumbnail_text))
+    specs.insert(0, dict(kind="intro", name="intro", dur_audio=d, photos=story_first, count=n, hook=episode.thumbnail_text,
+                         show=show))
     if len(specs) > 2:
         specs[2]["like_prompt"] = True  # a like/subscribe nudge early in the second story
     _, _, d = voice_track([episode.outro], work / "outro.wav")
     specs.append(dict(kind="outro", name="outro", dur_audio=d, photos=story_first[:3]))
     for k, sp in enumerate(specs):
         frames = round((LEAD + sp["dur_audio"] + TAIL) * FPS)
-        sp.update(frames=frames, t0=t, date=today.isoformat(), ticker=ticker, seed=k,
+        sp.update(frames=frames, t0=t, date=today.isoformat(), ticker=ticker, seed=k, accent=accent,
                   out=str(work / f"{sp['name']}.mp4"), audio=str(work / f"{sp['name']}.wav"))
         t += frames / FPS
     long_total = t
-    chapters = [(sp["t0"], "Intro" if sp["kind"] == "intro" else "Wrap-up" if sp["kind"] == "outro" else sp["headline"])
-                for sp in specs]
+    chapters = [(sp["t0"], "Intro" if sp["kind"] == "intro" else "Wrap-up" if sp["kind"] == "outro" else
+                 (sp["tag"].split()[0] + " " if countdown else "") + sp["headline"]) for sp in specs]
 
     # ---- Short: hook, beats grouped by story (one scene per story), cta
     groups = [("sh_hook", None, [(episode.short_hook, episode.short_hook_visual, episode.short_hook_visual_kind)])]
@@ -924,7 +941,7 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
         vis = [pics(v, k) if v else story_first[:2] for _, v, k in parts]
         shots = _beat_shots(starts, d, vis, LEAD_SHORT)
         frames = round((LEAD_SHORT + d + 0.35) * FPS)
-        sspecs.append(dict(frames=frames, t0=t, date=today.isoformat(), photos=shots,
+        sspecs.append(dict(frames=frames, t0=t, date=today.isoformat(), photos=shots, accent=accent,
                            headline=stories[si - 1].headline if si else None, words=words,
                            out=str(work / f"{name}.mp4"), audio=str(work / f"{name}.wav"), seed=100 + len(sspecs)))
         t += frames / FPS
@@ -948,7 +965,7 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
     short = _concat_and_mux(short_files, work / "short_mix.wav", workdir / "short.mp4")
     thumb_pics = [p for p in find_visual(episode.thumbnail_visual, episode.thumbnail_visual_kind)
                   if isinstance(p, str) and not p.startswith("card:") and not Path(p).name.startswith("logo_")]
-    thumb = thumbnail(episode.thumbnail_text, stories[0].category.upper()[:18],
+    thumb = thumbnail(episode.thumbnail_text, show or stories[0].category.upper()[:18],
                       thumb_pics[0] if thumb_pics else None, today, workdir / "thumbnail.jpg")
     return {"video": video, "short": short, "thumbnail": thumb, "long_seconds": long_total, "short_seconds": short_total,
             "chapters": chapters}

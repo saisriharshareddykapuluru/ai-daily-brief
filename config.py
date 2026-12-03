@@ -50,3 +50,12 @@ AI_KEYWORDS = [
     "gemini", "deepmind", "llama", "mistral", "chatbot", "machine learning", "neural",
     "generative", "agent", "copilot", "nvidia", "model", "robot", "xai", "grok", "perplexity",
 ]
+
+
+# Three different shows a day, so the channel isn't one template repeated:
+# edition -> (show name on screen and in the title area, accent colour)
+SHOWS = {
+    "morning": ("MORNING BRIEFING", (0, 214, 255)),    # fast rundown, cyan
+    "afternoon": ("DEEP DIVE", (255, 176, 0)),         # one big story explained + quick hits, amber
+    "evening": ("THE COUNTDOWN", (186, 104, 255)),     # the day's stories ranked to #1, violet
+}
