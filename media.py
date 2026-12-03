@@ -325,7 +325,7 @@ class Slideshow:
         x = min(self.xfade, (b - a) / 3)
         img = self.kb[i].frame(min(max((t - a) / (b - a + x), 0), 1))
         # crossfade centred on the cut so the new subject lands right as it's spoken
-        if i + 1 < len(self.kb) and t > b - x / 2:
+        if x > 0 and i + 1 < len(self.kb) and t > b - x / 2:
             nxt = self.kb[i + 1].frame(0)
             img = Image.blend(img, nxt, min((t - (b - x / 2)) / x, 1))
         return img
@@ -617,7 +617,11 @@ def _caption_img(chunk, hi: int, size=92) -> Image.Image:
         lw = sum(widths[i] for i in idxs) + space * (len(idxs) - 1)
         x = (1080 - lw) / 2
         for i in idxs:
-            d.text((x, 15 + li * (size + 30)), words[i], font=f, fill=(255, 225, 0) if i == hi else WHITE,
+            y = 15 + li * (size + 30)
+            if re.search(r"[0-9$%]", words[i]):  # numbers are the facts people remember: circle them
+                d.rounded_rectangle([x - 14, y - 8, x + widths[i] - 4, y + size + 14], radius=(size + 22) // 2,
+                                    outline=ACCENT, width=7)
+            d.text((x, y), words[i], font=f, fill=(255, 225, 0) if i == hi else WHITE,
                    stroke_width=9, stroke_fill=(0, 0, 0))
             x += widths[i] + space
     return img
@@ -655,7 +659,7 @@ def render_short_scene(spec: dict) -> str:
     n = spec["frames"]
     dur = n / FPS
     overlay = _short_overlay(today)
-    show = Slideshow(spec["photos"], W, H, dur, spec["seed"], xfade=0.4)
+    show = Slideshow(spec["photos"], W, H, dur, spec["seed"], xfade=0)  # hard cuts
     head = _short_headline(spec["headline"]) if spec.get("headline") else None
     words = [(a + LEAD_SHORT, b + LEAD_SHORT, w) for a, b, w in spec["words"]]
     chunks = _caption_chunks(words)
@@ -664,6 +668,11 @@ def render_short_scene(spec: dict) -> str:
     for i in range(n):
         t = i / FPS
         frame = _punch(show.frame(t), t, dur, length=0.3, end=0.15)
+        since = t - max([c for c in show.cuts if c <= t], default=-9)
+        if since < 0.22:  # every cut lands with a quick zoom
+            z = 1.06 - 0.06 * ease_out(since / 0.22)
+            cw, ch = W / z, H / z
+            frame = frame.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
         frame.paste(overlay, (0, 0), overlay)
         if head:
             y = int(230 - 40 * (1 - ease_out(t / 0.35)))
@@ -774,6 +783,18 @@ def _whoosh() -> np.ndarray:
 
 
 @lru_cache(maxsize=1)
+def _riser() -> np.ndarray:
+    """Rising sweep under the Short's first second: energy from frame one."""
+    n = int(1.0 * SR)
+    t = np.arange(n) / SR
+    f = 180 + 900 * (t / t[-1]) ** 2
+    tone = np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.5 + np.sin(4 * np.pi * np.cumsum(f) / SR) * 0.2
+    noise = np.random.default_rng(5).standard_normal(n) * 0.25
+    env = (t / t[-1]) ** 1.5 * np.clip((t[-1] - t) / 0.08, 0, 1)
+    return ((tone + noise) * env).astype(np.float32)
+
+
+@lru_cache(maxsize=1)
 def _impact() -> np.ndarray:
     t = np.arange(int(1.6 * SR)) / SR
     boom = np.sin(2 * np.pi * (40 + 30 * np.exp(-t * 6)) * t) * np.exp(-t * 2.5)
@@ -796,6 +817,8 @@ def mix(scenes: list[dict], total: float, lead: float, music_level: float, busy:
     music[: len(gain) * blk] *= np.repeat(gain, blk)
     fx = np.zeros(n, np.float32)
     _add(fx, 0, _impact() * 0.55)
+    if busy:  # the Short
+        _add(fx, 0, _riser() * 0.3)
     for s in scenes[1:]:
         _add(fx, (s["t0"] - 0.45) * SR, _whoosh() * 0.35)
     track = voice + music * music_level + fx
@@ -877,6 +900,21 @@ def _beat_shots(starts, dur_audio, visuals, lead):
     return shots
 
 
+def _short_shots(starts, dur_audio, visuals, lead, every=2.2):
+    """Shorts cut every ~2 seconds (what keeps people watching on the Shorts feed). The pictures
+    stay on the beat's subject: its other photos, or the same photo framed differently."""
+    shots = []
+    ends = starts[1:] + [dur_audio]
+    for k, (a, b) in enumerate(zip(starts, ends)):
+        pics = visuals[k]
+        t0 = 0.0 if k == 0 else lead + a
+        t1 = lead + b
+        n = max(1, round((t1 - t0) / every))
+        for j in range(n):
+            shots.append((t0 + (t1 - t0) * j / n, pics[j % len(pics)]))
+    return shots
+
+
 def build_all(episode, find_visual, today: date, workdir: Path, edition: str = "") -> dict:
     """find_visual(subject, kind) -> list of picture sources for that subject (photo paths,
     logo paths, or 'card:<name>'). Returns paths of the episode, the Short and the thumbnail."""
@@ -939,7 +977,7 @@ def build_all(episode, find_visual, today: date, workdir: Path, edition: str = "
     for name, si, parts in groups:
         starts, words, d = voice_track([p[0] for p in parts], work / f"{name}.wav", rate="+10%")
         vis = [pics(v, k) if v else story_first[:2] for _, v, k in parts]
-        shots = _beat_shots(starts, d, vis, LEAD_SHORT)
+        shots = _short_shots(starts, d, vis, LEAD_SHORT)
         frames = round((LEAD_SHORT + d + 0.35) * FPS)
         sspecs.append(dict(frames=frames, t0=t, date=today.isoformat(), photos=shots, accent=accent,
                            headline=stories[si - 1].headline if si else None, words=words,
