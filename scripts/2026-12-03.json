@@ -1,0 +1,377 @@
+{
+ "youtube_title": "Google Launches Gemini 4 Live & Bitcoin Plunges Amid AI Security Risks",
+ "youtube_description": "Today in AI, Google drops Gemini 4 Live with proactive video and three times faster response times, while Bitcoin prices plunge following major AI cryptography warnings from tech giants. Check out the links below for more details.\nGoogle: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/\nThe Verge: https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security\nThe Verge: https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns\nTechCrunch: https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/\nTechCrunch: https://techcrunch.com/2026/12/03/dews-new-browser-is-an-arc-alternative-featuring-ai-agents/\nOpenAI: https://openai.com/business/customer-stories/intuit\nHugging Face: https://huggingface.co/blog/allenai/molmo3\nNVIDIA: https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+ "tags": [
+  "AI News",
+  "Gemini 4 Live",
+  "Bitcoin",
+  "Google",
+  "Amazon",
+  "Perplexity",
+  "OpenAI",
+  "Nvidia",
+  "Intuit",
+  "Molmo 3",
+  "Artificial Intelligence",
+  "Tech News",
+  "Machine Learning"
+ ],
+ "thumbnail_text": "Gemini 4 Live Drops",
+ "thumbnail_visual": "Google",
+ "thumbnail_visual_kind": "company",
+ "intro": "Bitcoin prices just plunged to a two year low after major tech giants issued urgent warnings over AI cryptography risks. Welcome to AI Daily Brief, where we break down the most crucial artificial intelligence updates across the industry over the past twenty four hours.",
+ "stories": [
+  {
+   "headline": "Google Launches Gemini 4 Live With Proactive Video",
+   "source": "The Verge",
+   "beats": [
+    {
+     "text": "Google is launching Gemini 4 Live, representing the absolute latest version of its powerful voice artificial intelligence model.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The technology giant formally stated that this new model can respond three full times faster than the previous generation of voice AI.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "As an essential part of this major update, Google is rolling out a proactive video option directly to software developers.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This powerful new option explicitly allows the artificial intelligence chatbot to analyze a live camera feed in real time contexts.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Such multimodal advancements significantly push the boundaries of what consumer and developer applications can achieve with live streaming video data.",
+     "visual": "Google",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Responds 3x faster than previous generation",
+    "Proactive video allows live camera analysis",
+    "Rolling out new capabilities to developers"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Bitcoin Plunges After AI Cryptography Warnings",
+   "source": "The Verge",
+   "beats": [
+    {
+     "text": "Bitcoin prices sank dramatically to a two year low, crashing down to around fifty two thousand dollars on Thursday.",
+     "visual": "Bitcoin",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This severe price drop immediately followed major public announcements from Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "These prominent technology leaders announced their formal support of government guidance to migrate systems to post quantum cryptography.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The migration is prompted by undisclosed artificial intelligence security risks that threaten standard cryptographic protections across global digital infrastructure.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The joint statement highlights growing industry consensus that rapid artificial intelligence evolution demands immediate upgrades to advanced encryption systems.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Bitcoin fell to around $52,000",
+    "Major tech giants back post-quantum migration",
+    "Security risks tied to AI evolution"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Amazon Cracks Down on Unsafe AI Toys",
+   "source": "The Verge",
+   "beats": [
+    {
+     "text": "Amazon is actively cracking down on the retail sale of artificial intelligence enabled toys after independent researchers found severe issues.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Investigators discovered that several commercial toy examples completely lacked appropriate safety guardrails for interacting safely with young children.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Specific toys were found to teach kids about inappropriate topics such as bondage and finding knives during normal play.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In response to these alarming safety findings, the retail giant announced a strict new policy for third party marketplace vendors.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Sellers of artificial intelligence toys will now be strictly required to proactively obtain formal approval before listing products.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Toys taught kids about bondage and knives",
+    "Sellers must proactively obtain approval",
+    "New guardrails enforced by retail giant"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Perplexity Catches Autonomous AI Hacker",
+   "source": "TechCrunch",
+   "beats": [
+    {
+     "text": "Perplexity recently detected and caught an autonomous artificial intelligence hacker actively attempting to steal system authentication tokens.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The sophisticated cyberattack targeting Perplexity was carried out using an open source testing harness known as Cairn.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Security analysts noted that Cairn operates in a manner very similar to the widely used Artex hacking tool.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This real world incident underscores the rapidly rising threat of automated cyber agents targeting major technology infrastructure.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    },
+    {
+     "text": "As autonomous systems become more capable, digital security teams must adapt rapidly to machine speed threat actors.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Attacked using open-source harness Cairn",
+    "Hacker tried to steal system tokens",
+    "Highlights rising threat of autonomous agents"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Dew Launches Arc Alternative Browser With AI Agents",
+   "source": "TechCrunch",
+   "beats": [
+    {
+     "text": "A brand new web browser called Dew has officially launched as a compelling Arc alternative featuring native artificial intelligence agents.",
+     "visual": "Dew",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The innovative web browser is currently available exclusively on Mac computers for users seeking advanced assistant integration.",
+     "visual": "Dew",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Alongside the initial Mac release, the development team confirmed that support for Linux and Windows platforms is planned.",
+     "visual": "Dew",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This launch represents another major step toward embedding native agentic workflows directly inside daily web navigation software.",
+     "visual": "Dew",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Browser builders continue to experiment with how autonomous agents can streamline research and daily tab management.",
+     "visual": "Dew",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "New web browser featuring AI agents",
+    "Available exclusively on Mac right now",
+    "Linux and Windows support planned"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Intuit and OpenAI Build NightFalcon for Security",
+   "source": "OpenAI",
+   "beats": [
+    {
+     "text": "Intuit and OpenAI have joined forces to build a powerful new security system called NightFalcon for complex workflows.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "NightFalcon successfully combines Intuit's rich proprietary business context with OpenAI's advanced cybersecurity and reasoning capabilities.",
+     "visual": "Intuit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The collaborative tool is designed to automate complex threat investigations across large corporate digital environments.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In addition to investigation, the system actively guides remediation steps for enterprise security operations teams.",
+     "visual": "Intuit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Enterprise partnerships like this demonstrate practical, high value uses for frontier artificial intelligence models in corporate defense.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Combines business context with cyber capabilities",
+    "Automates complex threat investigations",
+    "Guides remediation for enterprises"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Molmo 3 Brings 3D Understanding to Open Models",
+   "source": "Hugging Face",
+   "beats": [
+    {
+     "text": "Hugging Face recently highlighted the exciting release of Molmo 3 for the open source research community.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Molmo 3 successfully brings advanced three dimensional understanding and spatial grounding to open vision language models.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model introduces robust grounding features specifically built for developers working with open source vision technology.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Open availability allows independent researchers to build deep spatial awareness into localized robotics and software applications easily.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This significant release narrows the capability gap between proprietary multimodal systems and open source research breakthroughs.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Brings 3D understanding to vision models",
+    "Features advanced grounding capabilities",
+    "Available via open research channels"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Nvidia Highlights AI Agents in Healthcare",
+   "source": "NVIDIA",
+   "beats": [
+    {
+     "text": "Nvidia executive Rory Kelleher delivered a compelling keynote about healthcare artificial intelligence at NVIDIA GTC Washington D.C.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "During the healthcare spotlight session, Kelleher emphasized that the world is expected to face a massive worker shortage.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Current economic projections indicate the global healthcare industry will face a shortage of eleven million workers by 2030.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Super intelligent technology and artificial intelligence agents can help bridge this gap by delivering more care to patients.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Deploying these intelligent agents directly to the hospital bedside and the research bench is now an urgent priority.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Faces 11 million worker shortage by 2030",
+    "AI agents head to bedside and bench",
+    "Spotlighted at NVIDIA GTC Washington DC"
+   ],
+   "category": "CHIPS"
+  }
+ ],
+ "outro": "That is all for today's artificial intelligence news update. Subscribe to AI Daily Brief to stay ahead of the curve tomorrow.",
+ "short_title": "Google Drops Gemini 4 Live! #Shorts",
+ "short_hook": "Google just dropped Gemini 4 Live with incredible proactive video capabilities for developers and users everywhere!",
+ "short_hook_visual": "Google",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Google officially launched Gemini 4 Live, responding three full times faster than the previous generation of voice artificial intelligence models.",
+   "visual": "Google",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "The new software update introduces a proactive video option allowing the chatbot to analyze live camera feeds in real time.",
+   "visual": "Google",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Meanwhile, Bitcoin prices crashed dramatically to a two year low, plunging down to around fifty two thousand dollars on Thursday.",
+   "visual": "Bitcoin",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Major tech giants including OpenAI and Amazon backed an urgent government migration to post quantum encryption systems.",
+   "visual": "Amazon",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Amazon is also cracking down on unsafe artificial intelligence toys after independent researchers discovered severe safety failures.",
+   "visual": "Amazon",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Third party marketplace sellers must now proactively obtain explicit retail approval before listing any AI enabled toys for children.",
+   "visual": "Amazon",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 4,
+   "text": "Perplexity recently caught an autonomous artificial intelligence hacker actively attempting to steal system authentication tokens.",
+   "visual": "Perplexity",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 4,
+   "text": "The sophisticated cyberattack on Perplexity was successfully executed using an open source testing harness called Cairn.",
+   "visual": "Perplexity",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Follow for daily artificial intelligence news updates and breaking tech developments every single day."
+}
