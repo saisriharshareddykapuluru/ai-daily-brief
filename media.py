@@ -83,6 +83,12 @@ def ease_out(x: float) -> float:
     return 1 - (1 - x) ** 3
 
 
+def ease_io(x: float) -> float:
+    """Slow start, slow finish: camera moves that feel like a real dolly, not a linear slide."""
+    x = min(max(x, 0.0), 1.0)
+    return x * x * (3 - 2 * x)
+
+
 # =====================================================================  VOICE
 
 async def _tts(text: str, path: Path, rate: str):
@@ -235,6 +241,16 @@ def _framed(img: Image.Image, w=2400, h=1350) -> Image.Image:
     return bg
 
 
+def _teal_orange(img: Image.Image, amount: float = 0.10) -> Image.Image:
+    """Film-style split tone: cool shadows, warm highlights."""
+    a = np.asarray(img, np.float32) / 255
+    lum = (a @ np.array([0.299, 0.587, 0.114], np.float32))[..., None]
+    shadow = np.clip(1 - lum * 2, 0, 1) * np.array([-0.6, 0.15, 0.55], np.float32)
+    high = np.clip(lum * 2 - 1, 0, 1) * np.array([0.6, 0.2, -0.45], np.float32)
+    a = np.clip(a + (shadow + high) * amount, 0, 1)
+    return Image.fromarray((a * 255).astype(np.uint8))
+
+
 def _load(src, grade=True, aspect=16 / 9) -> Image.Image:
     """src: a photo path, 'card:<name>' for a name card, or an int seed for an abstract background."""
     w, h = (2400, 1350) if aspect > 1 else (1350, 2400)
@@ -247,8 +263,9 @@ def _load(src, grade=True, aspect=16 / 9) -> Image.Image:
     img = Image.open(src).convert("RGB")
     if grade:  # light cinematic grade: a touch less saturation, a touch more contrast
         from PIL import ImageEnhance
-        img = ImageEnhance.Color(img).enhance(0.88)
-        img = ImageEnhance.Contrast(img).enhance(1.06)
+        img = ImageEnhance.Color(img).enhance(0.9)
+        img = ImageEnhance.Contrast(img).enhance(1.08)
+        img = _teal_orange(img)
     if aspect > 1 and (img.width / img.height < 1.3 or img.width < 1500):
         return _framed(img, w, h)
     return img
@@ -268,12 +285,13 @@ class KenBurns:
         self.base = cover(img, int(W * self.OVER), int(H * self.OVER))
         rnd = random.Random(seed)
         zin = rnd.random() < 0.6
-        self.z0, self.z1 = (1.0, 1.18) if zin else (1.18, 1.0)
+        self.z0, self.z1 = (1.0, 1.22) if zin else (1.22, 1.02)
         portrait_bias = -0.5 if img.height > img.width * 0.9 else 0.0  # keep faces in frame
         self.p0 = (rnd.uniform(-0.8, 0.8), rnd.uniform(-0.5, 0.3) + portrait_bias)
         self.p1 = (rnd.uniform(-0.8, 0.8), rnd.uniform(-0.5, 0.3) + portrait_bias)
 
     def frame(self, u: float) -> Image.Image:
+        u = ease_io(u)
         z = self.z0 + (self.z1 - self.z0) * u
         ww, wh = self.W * self.OVER / z, self.H * self.OVER / z
         bw, bh = self.base.size
@@ -408,7 +426,7 @@ def _fact_card(text: str, k: int) -> Image.Image:
 class Pipe:
     def __init__(self, out: Path, W: int, H: int):
         self.p = subprocess.Popen([FFMPEG, "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-                                   "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264",
+                                   "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-vf", "noise=alls=5:allf=t", "-c:v", "libx264",
                                    "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p", str(out)],
                                   stdin=subprocess.PIPE)
 
@@ -427,6 +445,42 @@ def _flash(img: Image.Image, t: float, color=WHITE, length=0.22) -> Image.Image:
     return img
 
 
+def _punch(img: Image.Image, t: float, dur: float, length=0.45, end=0.22) -> Image.Image:
+    """Scene changes: the shot lands with a quick push (1.07x -> 1x) out of a dip, and the last
+    moments ease forward into the next whoosh, like a cut in a trailer."""
+    W, H = img.size
+    if t < length:
+        a = ease_out(t / length)
+        z, dark = 1.07 - 0.07 * a, 0.55 * (1 - a)
+    elif t > dur - end:
+        a = ease_io((t - (dur - end)) / end)
+        z, dark = 1 + 0.035 * a, 0.35 * a
+    else:
+        return img
+    if z > 1.001:
+        cw, ch = W / z, H / z
+        img = img.resize((W, H), Image.BILINEAR, box=((W - cw) / 2, (H - ch) / 2, (W + cw) / 2, (H + ch) / 2))
+    if dark > 0.01:
+        img = Image.blend(img, Image.new("RGB", (W, H)), dark)
+    return img
+
+
+def _card_times(bullets: list[str], beats: list[str], beat_times: list[float]) -> list[float]:
+    """When each fact card appears: at the beat that says the same thing (most shared words),
+    so the card pops up as the voice reaches that point."""
+    def words(x):
+        return set(re.findall(r"[a-z0-9$%]{3,}", x.lower()))
+    out, used = [], set()
+    for k, b in enumerate(bullets):
+        scores = [(len(words(b) & words(bt)), -j) for j, bt in enumerate(beats) if j not in used and j > 0]
+        j = -max(scores)[1] if scores and max(scores)[0] >= 2 else min(k + 1, len(beats) - 1)
+        used.add(j)
+        out.append(beat_times[j])
+    for k in range(1, len(out)):  # keep them in order, at least 2.5 s apart
+        out[k] = max(out[k], out[k - 1] + 2.5)
+    return out
+
+
 def render_long_scene(spec: dict) -> str:
     W, H = 1920, 1080
     today = date.fromisoformat(spec["date"])
@@ -443,6 +497,9 @@ def render_long_scene(spec: dict) -> str:
     if kind == "story":
         lt = _lower_third(spec["headline"], spec["tag"])
         cards = [_fact_card(b, k) for k, b in enumerate(spec["bullets"])]
+        card_t = _card_times(spec["bullets"], spec.get("beats", []), spec.get("beat_times", [])) \
+            if spec.get("beat_times") and len(spec["beat_times"]) > 1 else \
+            [1.2 + k * max(dur - 1.6, 1) / max(len(cards), 1) for k in range(len(cards))]
     elif kind == "intro":
         title = Image.new("RGBA", (1700, 420), (0, 0, 0, 0))
         d = ImageDraw.Draw(title)
@@ -460,17 +517,18 @@ def render_long_scene(spec: dict) -> str:
     for i in range(n):
         t = i / FPS
         frame = show.frame(t)
+        if kind != "intro":
+            frame = _punch(frame, t, dur)
         frame.paste(overlay, (0, 0), overlay)
         if kind == "story":
             x = int(-lt.width + (80 + lt.width) * ease_out((t - 0.35) / 0.45))
             frame.paste(lt, (x, H - 64 - 40 - lt.height), lt)
-            if cards:
-                span = max(dur - 1.6, 1) / len(cards)
-                k = min(int(max(t - 1.2, 0) / span), len(cards) - 1)
-                if t >= 1.2:
-                    c = cards[k]
-                    cx = int(W - 70 - c.width + (c.width + 80) * (1 - ease_out((t - 1.2 - k * span) / 0.35)))
-                    frame.paste(c, (cx, 140), c)
+            shown = [k for k, ct in enumerate(card_t) if ct <= t]
+            if shown and t < dur - 0.3:
+                k = shown[-1]
+                c = cards[k]
+                cx = int(W - 70 - c.width + (c.width + 80) * (1 - ease_out((t - card_t[k]) / 0.35)))
+                frame.paste(c, (cx, 140), c)
         else:
             a = ease_out((t - 0.15) / 0.6)
             if a > 0:
@@ -486,8 +544,6 @@ def render_long_scene(spec: dict) -> str:
         if kind == "intro":
             cut_t = t - max([0.0] + [c for c in show.cuts if c <= t])
             frame = _flash(frame, cut_t, length=0.12) if t > 0.1 else Image.blend(frame, Image.new("RGB", (W, H)), 1 - t / 0.1)
-        else:
-            frame = _flash(frame, t)
         pipe.write(frame)
     pipe.close()
     return spec["out"]
@@ -508,12 +564,22 @@ def _caption_chunks(words, max_words=3):
 
 
 def _caption_img(chunk, hi: int, size=92) -> Image.Image:
-    f = font(size, "black")
     words = [w[2].upper() for w in chunk]
-    space = f.getlength(" ")
-    widths = [f.getlength(w) for w in words]
-    total = sum(widths) + space * (len(words) - 1)
-    lines = [list(range(len(words)))] if total < 980 else [list(range(len(words) - 1)), [len(words) - 1]]
+    while True:  # wrap word by word; shrink the font until every line fits inside the frame
+        f = font(size, "black")
+        space = f.getlength(" ")
+        widths = [f.getlength(w) + 18 for w in words]  # + outline
+        lines, cur, cw = [], [], 0.0
+        for i, wd in enumerate(widths):
+            if cur and cw + space + wd > 960:
+                lines.append(cur)
+                cur, cw = [], 0.0
+            cw += (space if cur else 0) + wd
+            cur.append(i)
+        lines.append(cur)
+        if (len(lines) <= 2 and max(widths) <= 960) or size <= 52:
+            break
+        size -= 6
     img = Image.new("RGBA", (1080, (size + 30) * len(lines) + 30), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     for li, idxs in enumerate(lines):
@@ -565,7 +631,7 @@ def render_short_scene(spec: dict) -> str:
     pipe = Pipe(Path(spec["out"]), W, H)
     for i in range(n):
         t = i / FPS
-        frame = show.frame(t)
+        frame = _punch(show.frame(t), t, dur, length=0.3, end=0.15)
         frame.paste(overlay, (0, 0), overlay)
         if head:
             y = int(230 - 40 * (1 - ease_out(t / 0.35)))
@@ -589,7 +655,6 @@ def render_short_scene(spec: dict) -> str:
             frame.paste(cap, ((W - cap.width) // 2, 1180 - cap.height // 2), cap)
         prog = (spec["t0"] + t) / spec["total"]
         ImageDraw.Draw(frame).rectangle([0, H - 14, int(W * prog), H], fill=ACCENT)
-        frame = _flash(frame, t)
         pipe.write(frame)
     pipe.close()
     return spec["out"]
@@ -805,6 +870,7 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
         shots = _beat_shots(starts, d, [pics(b.visual, b.visual_kind) for b in s.beats], LEAD)
         story_first.append(shots[0][1])
         specs.append(dict(kind="story", name=f"s{i:02d}", dur_audio=d, photos=shots, headline=s.headline,
+                          beats=[b.text for b in s.beats], beat_times=[LEAD + a for a in starts],
                           bullets=s.bullets[:3], tag=f"{i:02d}/{n:02d}  ·  {s.category.upper()[:18]}"))
     _, _, d = voice_track([episode.intro], work / "intro.wav")
     specs.insert(0, dict(kind="intro", name="intro", dur_audio=d, photos=story_first, count=n))
