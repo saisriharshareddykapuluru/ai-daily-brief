@@ -1,44 +1,40 @@
-# Step 3 of the daily chain: when a script lands in scripts/YYYY-MM-DD.json (pushed by the Claude
-# cloud scheduled task, on any branch), render the episode + Short and upload both to YouTube as
-# PRIVATE. You review them in the YouTube Studio app and make them public yourself.
+# Every morning, entirely on GitHub (your Mac can be off):
+#   gather the last 24h of AI news -> free Gemini writes the script -> render the episode + Short
+#   -> upload both to YouTube as PRIVATE. You review them in the YouTube Studio app and make them
+#   public (or schedule them) yourself.
 #
 # Repository secrets needed (Settings > Secrets and variables > Actions):
+#   GEMINI_API_KEY          free key from aistudio.google.com (writes the script)
 #   YOUTUBE_CLIENT_SECRET   contents of secrets/client_secret.json
 #   YOUTUBE_TOKEN           contents of secrets/token.json (made by `upload.py --login` on the Mac)
 #   PEXELS_API_KEY          optional, more scene photos (free key from pexels.com/api)
-name: Render and upload
+#
+# To fix a script by hand: put the edited JSON at scripts/YYYY-MM-DD.json, then use
+# "Run workflow" with that date; it renders that script instead of writing a new one.
+name: Daily AI news
 
 on:
-  push:
-    paths: ["scripts/*.json"]
+  schedule:
+    - cron: "0 8 * * *"   # 08:00 UTC = 8 AM Ireland/UK in winter (GitHub may start it a little late)
   workflow_dispatch:
     inputs:
       day:
-        description: "Date of the script to render (YYYY-MM-DD)"
-        required: true
+        description: "Date (YYYY-MM-DD). Leave empty for today."
+        required: false
 
 concurrency:
-  group: render
+  group: daily
   cancel-in-progress: false
 
+permissions:
+  contents: write   # to save the day's script in scripts/
+
 jobs:
-  render:
+  build-and-upload:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
-
-      - name: Which script
-        id: pick
-        run: |
-          DAY="${{ inputs.day }}"
-          if [ -z "$DAY" ]; then
-            DAY=$(git diff --name-only ${{ github.event.before }} ${{ github.sha }} -- 'scripts/*.json' 2>/dev/null | sed -n 's#scripts/\(.*\)\.json#\1#p' | sort | tail -1)
-          fi
-          [ -z "$DAY" ] && DAY=$(ls scripts/*.json | sed 's#scripts/\(.*\)\.json#\1#' | sort | tail -1)
-          echo "day=$DAY" >> "$GITHUB_OUTPUT"
-          echo "Rendering scripts/$DAY.json"
-          test -f "scripts/$DAY.json"
 
       - uses: actions/setup-python@v5
         with:
@@ -60,24 +56,43 @@ jobs:
           printf '%s' "$YOUTUBE_CLIENT_SECRET" > secrets/client_secret.json
           printf '%s' "$YOUTUBE_TOKEN" > secrets/token.json
 
-      - name: Build episode + Short
+      - name: News, script and videos
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          DAY: ${{ steps.pick.outputs.day }}
-        run: python run_daily.py --day "$DAY" --episode "scripts/$DAY.json"
+          DAY: ${{ inputs.day }}
+        run: |
+          DAY="${DAY:-$(date -u +%F)}"
+          echo "DAY=$DAY" >> "$GITHUB_ENV"
+          if [ -f "scripts/$DAY.json" ]; then
+            python run_daily.py --day "$DAY" --episode "scripts/$DAY.json"
+          else
+            python run_daily.py --day "$DAY"
+          fi
 
       - name: Upload both to YouTube as Private
-        run: python publish.py "${{ steps.pick.outputs.day }}" --private
+        run: python publish.py "$DAY" --private
+
+      - name: Save the day's script
+        if: success()
+        run: |
+          [ -f "scripts/$DAY.json" ] || cp "output/$DAY/episode.json" "scripts/$DAY.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/
+          git commit -m "Script for $DAY" || echo "nothing new"
+          git push || echo "could not save the script (not fatal)"
 
       - name: Keep the result summary and thumbnail
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: day-${{ steps.pick.outputs.day }}-${{ github.run_number }}
+          name: day-${{ env.DAY }}-${{ github.run_number }}
           path: |
             output/*/post.json
+            output/*/episode.json
+            output/*/news.json
             output/*/thumbnail.jpg
-            output/*/build.log
           retention-days: 14
           if-no-files-found: ignore
 

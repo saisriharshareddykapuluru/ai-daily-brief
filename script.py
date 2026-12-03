@@ -186,8 +186,79 @@ def fallback_episode(items: list[dict], today: date) -> Episode:
     )
 
 
+# ---------------------------------------------------------------- free Gemini writer (Google AI Studio key)
+
+_GEMINI = "https://generativelanguage.googleapis.com/v1beta"
+
+
+def _gemini_models(key: str) -> list[str]:
+    """GEMINI_MODEL if set, else the API's current stable flash models (newest first), then pro."""
+    if os.environ.get("GEMINI_MODEL"):
+        return [os.environ["GEMINI_MODEL"]]
+    import httpx
+    r = httpx.get(f"{_GEMINI}/models", params={"pageSize": 200}, headers={"x-goog-api-key": key}, timeout=30)
+    r.raise_for_status()
+    found = []
+    for m in r.json().get("models", []):
+        name = m["name"].removeprefix("models/")
+        hit = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(flash|pro)", name)
+        if hit and "generateContent" in m.get("supportedGenerationMethods", []):
+            found.append((hit.group(2) == "flash", float(hit.group(1)), name))
+    return [n for *_, n in sorted(found, reverse=True)] or ["gemini-2.5-flash"]
+
+
+def write_episode_gemini(items: list[dict], today: date) -> Episode:
+    import httpx
+    from pydantic import ValidationError
+
+    key = os.environ["GEMINI_API_KEY"]
+    n = min(config.MAX_STORIES, len(items))
+    prompt = (_prompt(items, today, n) + "\n\nReply with ONE JSON object (no markdown fences) that matches this "
+              "JSON schema exactly:\n" + json.dumps(Episode.model_json_schema()))
+    contents = [{"role": "user", "parts": [{"text": prompt}]}]
+    models, ep, last_err = _gemini_models(key), None, None
+    for attempt in range(4):
+        text = None
+        for model in models:
+            r = httpx.post(f"{_GEMINI}/models/{model}:generateContent", headers={"x-goog-api-key": key}, timeout=300,
+                           json={"systemInstruction": {"parts": [{"text": SYSTEM}]}, "contents": contents,
+                                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.7,
+                                                      "maxOutputTokens": 16000}})
+            if r.status_code in (404, 429, 500, 503):  # model gone, free quota used up, or busy: try the next one
+                last_err = f"{model}: HTTP {r.status_code} {r.text[:200]}"
+                continue
+            r.raise_for_status()
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+            print(f"  script written by {model}")
+            models = [model]  # stick with the model that worked
+            break
+        if text is None:
+            raise RuntimeError(f"No Gemini model answered ({last_err})")
+        contents.append({"role": "model", "parts": [{"text": text}]})
+        try:
+            ep = Episode.model_validate_json(text.strip().removeprefix("```json").removesuffix("```").strip())
+        except ValidationError as e:
+            contents.append({"role": "user", "parts": [{"text": f"That JSON doesn't match the schema: {e}. "
+                                                                 "Send the whole corrected JSON object."}]})
+            continue
+        ew, sw = episode_words(ep), short_words(ep)
+        print(f"  script: episode {ew} words, short {sw} words")
+        if ew >= EPISODE_MIN_WORDS and sw >= SHORT_MIN_WORDS:
+            return ep
+        contents.append({"role": "user", "parts": [{"text": (
+            f"Too short. The episode has {ew} words (needs {EPISODE_MIN_WORDS}+) and the Short has {sw} words "
+            f"(needs {SHORT_MIN_WORDS}+). Send the whole JSON again at full length, adding real detail and "
+            "context from the articles (no filler, no invented facts).")}]})
+    if ep is None:
+        raise RuntimeError("Gemini never returned a valid script")
+    return ep
+
+
 def make_episode(items: list[dict], today: date) -> Episode:
     if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"):
         return write_episode(items, today)
-    print("  ! No ANTHROPIC_API_KEY set - using the basic template script (testing only; it can't hit the length targets)")
+    if os.environ.get("GEMINI_API_KEY"):
+        return write_episode_gemini(items, today)
+    print("  ! No ANTHROPIC_API_KEY or GEMINI_API_KEY set - using the basic template script (testing only)")
     return fallback_episode(items, today)
