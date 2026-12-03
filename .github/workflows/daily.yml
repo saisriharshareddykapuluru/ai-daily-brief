@@ -1,0 +1,71 @@
+# Every morning: gather the last 24h of AI news, build the episode + Short, and upload both to
+# YouTube as PRIVATE. You review them in the YouTube Studio app and make them public yourself.
+#
+# Repository secrets needed (Settings > Secrets and variables > Actions):
+#   ANTHROPIC_API_KEY       writes the script and checks the photos
+#   YOUTUBE_CLIENT_SECRET   contents of secrets/client_secret.json
+#   YOUTUBE_TOKEN           contents of secrets/token.json (made by `upload.py --login` on the Mac)
+#   PEXELS_API_KEY          optional, more scene photos
+name: Daily AI news
+
+on:
+  schedule:
+    - cron: "0 10 * * *"   # 10:00 UTC = 5 AM US Eastern (GitHub may start it a little late)
+  workflow_dispatch:         # "Run workflow" button for a manual run
+
+concurrency:
+  group: daily
+  cancel-in-progress: false
+
+jobs:
+  build-and-upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+
+      - name: Fonts
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-liberation fonts-dejavu-core
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: YouTube login
+        env:
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_TOKEN: ${{ secrets.YOUTUBE_TOKEN }}
+        run: |
+          mkdir -p secrets
+          printf '%s' "$YOUTUBE_CLIENT_SECRET" > secrets/client_secret.json
+          printf '%s' "$YOUTUBE_TOKEN" > secrets/token.json
+
+      - name: Build episode + Short
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python run_daily.py
+
+      - name: Upload both to YouTube as Private
+        run: python publish.py --private
+
+      - name: Keep the script and thumbnail
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: day-${{ github.run_number }}
+          path: |
+            output/*/post.json
+            output/*/episode.json
+            output/*/news.json
+            output/*/thumbnail.jpg
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Remove login files
+        if: always()
+        run: rm -rf secrets

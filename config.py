@@ -1,0 +1,51 @@
+"""All the knobs for the channel live here."""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+OUTPUT_DIR = ROOT / "output"          # one sub-folder per day
+SECRETS_DIR = ROOT / "secrets"        # client_secret.json + token.json (never commit)
+
+CHANNEL_NAME = "AI Daily Brief"       # shown on the intro slide + thumbnail
+LOOKBACK_HOURS = 24                   # only stories published in this window
+MAX_STORIES = 8                       # stories per episode (~5-7 min video)
+
+# Claude writes the script. Needs ANTHROPIC_API_KEY in the environment (or .env).
+CLAUDE_MODEL = "claude-opus-5-5"
+
+# Free Microsoft neural voice via edge-tts. Run `.venv/bin/edge-tts --list-voices` for others.
+VOICE = "en-US-AndrewMultilingualNeural"
+VOICE_RATE = "+5%"
+
+# YouTube upload settings
+UPLOAD_PRIVACY = "public"             # what viewers see once the scheduled time arrives
+# Daily posting schedule (US Eastern time, because most English-language tech viewers are in the
+# US). 8:00 AM ET catches the US morning, UK lunchtime and India's evening (6:30 PM IST).
+# The Short goes out at noon ET for a second spike, and its description links the full episode.
+POST_TIMEZONE = "America/New_York"
+EPISODE_TIME = "08:00"
+SHORT_TIME = "12:00"
+YOUTUBE_CATEGORY_ID = "28"            # Science & Technology
+MADE_FOR_KIDS = False
+
+# RSS / Atom feeds that cover AI news. Add or remove freely.
+FEEDS = {
+    "TechCrunch": "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "The Verge": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "VentureBeat": "https://venturebeat.com/category/ai/feed/",
+    "MIT Technology Review": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+    "Ars Technica": "https://feeds.arstechnica.com/arstechnica/technology-lab",
+    "Wired": "https://www.wired.com/feed/tag/ai/latest/rss",
+    "OpenAI": "https://openai.com/news/rss.xml",
+    "Google AI": "https://blog.google/technology/ai/rss/",
+    "Google DeepMind": "https://deepmind.google/blog/rss.xml",
+    "Hugging Face": "https://huggingface.co/blog/feed.xml",
+    "NVIDIA": "https://blogs.nvidia.com/feed/",
+    "Hacker News": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+Gemini&points=100",
+}
+
+# Used to drop off-topic items from general tech feeds.
+AI_KEYWORDS = [
+    " ai ", "a.i.", "artificial intelligence", "llm", "gpt", "openai", "anthropic", "claude",
+    "gemini", "deepmind", "llama", "mistral", "chatbot", "machine learning", "neural",
+    "generative", "agent", "copilot", "nvidia", "model", "robot", "xai", "grok", "perplexity",
+]
