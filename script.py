@@ -35,6 +35,7 @@ class Beat(BaseModel):
 class Story(BaseModel):
     headline: str = Field(description="On-screen headline, max 65 characters, names spelled exactly as in the source")
     source: str = Field(description="Publication the story came from")
+    link: str = Field("", description="URL of the article this story is based on, copied exactly from the input")
     beats: list[Beat] = Field(description="3-5 beats that together tell the story and why it matters")
     bullets: list[str] = Field(description="2-3 on-screen key facts, max 55 characters each, each a fact stated in the narration")
     category: str = Field(description="1-2 word tag in caps, e.g. BIG TECH, POLICY, RESEARCH, LAUNCH, FUNDING, SECURITY, CHIPS")
@@ -53,7 +54,8 @@ class ShortBeat(BaseModel):
 
 class Episode(BaseModel):
     youtube_title: str = Field(description="Curiosity-driving YouTube title, max 90 characters, no clickbait lies")
-    youtube_description: str = Field(description="2-3 sentence summary plus a line per story with its source link")
+    youtube_description: str = Field(description="3-4 sentence summary of today's biggest stories for the top of the "
+                                     "YouTube description: specific names and facts, no links, no hashtags, no emojis")
     tags: list[str] = Field(description="10-15 YouTube tags")
     thumbnail_text: str = Field(description="3-5 word thumbnail hook")
     thumbnail_visual: str = Field(description="Exact proper name of the person/company the thumbnail should show")
@@ -111,7 +113,8 @@ def _prompt(items, today, n):
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
         f"The vertical Short must run at least 60 seconds: hook + short_beats + cta together "
         f"{SHORT_MIN_WORDS}-220 words, covering the 4 most shareable stories.\n"
-        f"In youtube_description, include each chosen story's link."
+        f"Set each story's link to its article URL exactly as given. youtube_description is only the 3-4 "
+        f"sentence summary (the links, chapters and hashtags are added automatically)."
     )
 
 

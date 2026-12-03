@@ -816,6 +816,8 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
                   out=str(work / f"{sp['name']}.mp4"), audio=str(work / f"{sp['name']}.wav"))
         t += frames / FPS
     long_total = t
+    chapters = [(sp["t0"], "Intro" if sp["kind"] == "intro" else "Wrap-up" if sp["kind"] == "outro" else sp["headline"])
+                for sp in specs]
 
     # ---- Short: hook, beats grouped by story (one scene per story), cta
     groups = [("sh_hook", None, [(episode.short_hook, episode.short_hook_visual, episode.short_hook_visual_kind)])]
@@ -859,4 +861,5 @@ def build_all(episode, find_visual, today: date, workdir: Path) -> dict:
                   if isinstance(p, str) and not p.startswith("card:") and not Path(p).name.startswith("logo_")]
     thumb = thumbnail(episode.thumbnail_text, stories[0].category.upper()[:18],
                       thumb_pics[0] if thumb_pics else None, today, workdir / "thumbnail.jpg")
-    return {"video": video, "short": short, "thumbnail": thumb, "long_seconds": long_total, "short_seconds": short_total}
+    return {"video": video, "short": short, "thumbnail": thumb, "long_seconds": long_total, "short_seconds": short_total,
+            "chapters": chapters}

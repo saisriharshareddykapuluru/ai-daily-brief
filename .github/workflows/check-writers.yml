@@ -34,8 +34,11 @@ jobs:
           open("check_script.json", "w").write(ep.model_dump_json(indent=1))
           print(f"\nOK: {ep.youtube_title}\n  Short: {ep.short_title}")
           print(f"  episode {episode_words(ep)} words, Short {short_words(ep)} words, {len(ep.stories)} stories")
+          links = {it["link"] for it in items}
           for s in ep.stories:
-              print("   -", s.headline)
+              ok = "link OK" if s.link in links else ("link NOT in today's news" if s.link else "no link")
+              print("   -", s.headline, "|", ok)
+          print("\nSummary:", ep.youtube_description)
           EOF
       - uses: actions/upload-artifact@v4
         if: always()

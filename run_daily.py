@@ -76,12 +76,12 @@ def main():
     print("4/5 Building video + Short")
     out = build_all(episode, find_visual, today, day_dir)
     print(f"  video: {out['video']} ({out['long_seconds'] / 60:.1f} min)\n  short: {out['short']} ({out['short_seconds']:.0f}s)")
-    description = episode.youtube_description
-    if credits:
-        description += "\n\nImage credits:\n" + "\n".join(f"- {c}" for c in credits)
+    import describe
+    news_file = day_dir / "news.json"
+    items = json.loads(news_file.read_text()) if news_file.exists() else []
+    description = describe.episode(episode, out["chapters"], items, credits, today)
     short_title = episode.short_title if "#shorts" in episode.short_title.lower() else episode.short_title + " #Shorts"
-    short_desc = f"{episode.short_hook}\n\nFull episode: {{EPISODE_URL}}\n\n#Shorts #AI #AINews" + (
-        "\n\nImage credits:\n" + "\n".join(f"- {c}" for c in credits) if credits else "")
+    short_desc = describe.short(episode, "{EPISODE_URL}", credits)
     post = {
         "status": "awaiting_approval",
         "episode": {"file": str(out["video"]), "thumbnail": str(out["thumbnail"]), "title": episode.youtube_title,
