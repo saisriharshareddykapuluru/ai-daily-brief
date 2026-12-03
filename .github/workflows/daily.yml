@@ -1,7 +1,10 @@
-# Every morning, entirely on GitHub (your Mac can be off):
-#   gather the last 24h of AI news -> free Gemini writes the script -> render the episode + Short
-#   -> upload both to YouTube as PRIVATE. You review them in the YouTube Studio app and make them
-#   public (or schedule them) yourself.
+# Three editions a day (08:00, 14:00, 20:00 UTC), entirely on GitHub (your Mac can be off):
+#   gather the last 24h of AI news, leave out every story covered in the last 24 hours
+#   -> free Gemini writes the script -> render the episode + Short -> upload both to YouTube as
+#   PRIVATE. You review them in the YouTube Studio app and make them public (or schedule them).
+#   Each edition's script is saved to scripts/YYYY-MM-DD-HH.json; that is the no-repeat memory.
+#   An edition with fewer than 3 new stories is skipped instead of repeating news.
+#   6 uploads a day fits YouTube's free daily API quota (about 6 videos).
 #
 # Repository secrets needed (Settings > Secrets and variables > Actions):
 #   GEMINI_API_KEY          free key from aistudio.google.com (writes the script)
@@ -9,17 +12,22 @@
 #   YOUTUBE_TOKEN           contents of secrets/token.json (made by `upload.py --login` on the Mac)
 #   PEXELS_API_KEY          optional, more scene photos (free key from pexels.com/api)
 #
-# To fix a script by hand: put the edited JSON at scripts/YYYY-MM-DD.json, then use
-# "Run workflow" with that date; it renders that script instead of writing a new one.
+# To fix a script by hand: put the edited JSON at scripts/YYYY-MM-DD-HH.json, then use
+# "Run workflow" with that date and slot; it renders that script instead of writing a new one.
 name: Daily AI news
 
 on:
   schedule:
-    - cron: "0 8 * * *"   # 08:00 UTC = 8 AM Ireland/UK in winter (GitHub may start it a little late)
+    - cron: "0 8 * * *"    # morning edition   (GitHub may start these a little late)
+    - cron: "0 14 * * *"   # afternoon edition
+    - cron: "0 20 * * *"   # evening edition
   workflow_dispatch:
     inputs:
       day:
         description: "Date (YYYY-MM-DD). Leave empty for today."
+        required: false
+      slot:
+        description: "Edition: 08, 14 or 20. Leave empty to pick by the current time."
         required: false
 
 concurrency:
@@ -75,33 +83,50 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           DAY: ${{ inputs.day }}
+          SLOT: ${{ inputs.slot }}
         run: |
           DAY="${DAY:-$(date -u +%F)}"
-          echo "DAY=$DAY" >> "$GITHUB_ENV"
-          if [ -f "scripts/$DAY.json" ]; then
-            python run_daily.py --day "$DAY" --episode "scripts/$DAY.json"
+          if [ -z "$SLOT" ]; then
+            H=$(date -u +%-H); if [ $H -lt 11 ]; then SLOT=08; elif [ $H -lt 17 ]; then SLOT=14; else SLOT=20; fi
+          fi
+          NAME="$DAY-$SLOT"
+          echo "NAME=$NAME" >> "$GITHUB_ENV"
+          echo "Edition $NAME"
+          if [ -f "scripts/$NAME.json" ]; then
+            python run_daily.py --day "$DAY" --slot "$SLOT" --episode "scripts/$NAME.json"
           else
-            python run_daily.py --day "$DAY"
+            python run_daily.py --day "$DAY" --slot "$SLOT"
           fi
 
       - name: Upload both to YouTube as Private
-        run: python publish.py "$DAY" --private
+        run: |
+          if [ -f "output/$NAME/post.json" ]; then
+            python publish.py "$NAME" --private
+          else
+            echo "Nothing to upload: $(cat output/$NAME/skipped.txt 2>/dev/null || echo 'no build')"
+          fi
 
-      - name: Save the day's script
+      - name: Save the edition's script (the no-repeat memory)
         if: success()
         run: |
-          [ -f "scripts/$DAY.json" ] || cp "output/$DAY/episode.json" "scripts/$DAY.json"
+          [ -f "output/$NAME/post.json" ] || exit 0
+          [ -f "scripts/$NAME.json" ] || cp "output/$NAME/episode.json" "scripts/$NAME.json"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add scripts/
-          git commit -m "Script for $DAY" || echo "nothing new"
-          git push || echo "could not save the script (not fatal)"
+          git commit -m "Script for $NAME" || exit 0
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep 10
+          done
+          echo "::error::could not save scripts/$NAME.json - the next edition might repeat these stories"
+          exit 1
 
       - name: Keep the result summary and thumbnail
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: day-${{ env.DAY }}-${{ github.run_number }}
+          name: edition-${{ env.NAME }}-${{ github.run_number }}
           path: |
             output/*/post.json
             output/*/episode.json

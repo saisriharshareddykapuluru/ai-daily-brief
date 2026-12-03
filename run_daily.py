@@ -36,7 +36,11 @@ def main():
 
     # --day YYYY-MM-DD: build for that date (the cloud render uses the script's date)
     today = date.fromisoformat(sys.argv[sys.argv.index("--day") + 1]) if "--day" in sys.argv else date.today()
-    day_dir = config.OUTPUT_DIR / today.isoformat()
+    # --slot HH: one of the day's editions (08 / 14 / 20 UTC); its files go in output/YYYY-MM-DD-HH/
+    slot = sys.argv[sys.argv.index("--slot") + 1] if "--slot" in sys.argv else ""
+    edition = {"08": "morning", "14": "afternoon", "20": "evening"}.get(slot, "")
+    name = f"{today.isoformat()}-{slot}" if slot else today.isoformat()
+    day_dir = config.OUTPUT_DIR / name
     day_dir.mkdir(parents=True, exist_ok=True)
     done = day_dir / "uploaded.txt"
     if done.exists() and "--force" not in sys.argv:
@@ -49,13 +53,18 @@ def main():
         print(f"1-2/5 Using script {src}")
         episode = Episode.model_validate_json(src.read_text())
     else:
+        import history
         print("1/5 Gathering news")
         items = gather()
+        items, avoid = history.fresh(items, today, exclude=name)
+        print(f"  {len(items)} new stories ({len(avoid)} already covered in the last 24 hours are left out)")
         (day_dir / "news.json").write_text(json.dumps(items, indent=1, ensure_ascii=False))
         if len(items) < 3:
-            raise SystemExit(f"Only {len(items)} stories found - skipping today.")
-        print(f"2/5 Writing script from {len(items)} stories")
-        episode = make_episode(items, today)
+            (day_dir / "skipped.txt").write_text(f"only {len(items)} new stories\n")
+            print(f"Only {len(items)} new stories - skipping this edition rather than repeating news.")
+            return
+        print(f"2/5 Writing script from {len(items)} stories ({edition or 'single'} edition)")
+        episode = make_episode(items, today, edition, avoid)
     (day_dir / "episode.json").write_text(episode.model_dump_json(indent=1))
 
     print("3/5 Finding the right picture for every beat")

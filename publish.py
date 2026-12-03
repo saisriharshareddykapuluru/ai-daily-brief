@@ -2,6 +2,7 @@
 
     .venv/bin/python publish.py              # today's build
     .venv/bin/python publish.py 2026-12-03   # a specific day
+    .venv/bin/python publish.py 2026-12-03-14 --private   # one edition (08 / 14 / 20 UTC)
     .venv/bin/python publish.py --status     # show what's waiting / published
     .venv/bin/python publish.py --now        # post both right away, ignoring the schedule
     .venv/bin/python publish.py --private    # upload both as Private for review; you make them public
@@ -45,8 +46,9 @@ def main():
     if "--status" in sys.argv:
         return status()
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
-    day = date.fromisoformat(args[0]) if args else date.today()
-    path = config.OUTPUT_DIR / day.isoformat() / "post.json"
+    name = args[0] if args else date.today().isoformat()  # YYYY-MM-DD or YYYY-MM-DD-HH (an edition)
+    day = date.fromisoformat(name[:10])
+    path = config.OUTPUT_DIR / name / "post.json"
     if not path.exists():
         raise SystemExit(f"Nothing built for {day} yet ({path} missing). Run run_daily.py first.")
     post = json.loads(path.read_text())

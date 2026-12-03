@@ -28,9 +28,15 @@ jobs:
           import json
           from datetime import date
           from news import gather
+          import history
           from script import make_episode, episode_words, short_words
-          items = gather()
-          ep = make_episode(items, date.today())
+          items, avoid = history.fresh(gather(), date.today())
+          print(f"{len(items)} new stories, {len(avoid)} already covered today/yesterday are left out")
+          ep = make_episode(items, date.today(), "evening", avoid)
+          old = history.covered(date.today())
+          for s in ep.stories:
+              if history.is_repeat({"title": s.headline, "link": s.link}, old):
+                  print("   REPEAT:", s.headline)
           open("check_script.json", "w").write(ep.model_dump_json(indent=1))
           print(f"\nOK: {ep.youtube_title}\n  Short: {ep.short_title}")
           print(f"  episode {episode_words(ep)} words, Short {short_words(ep)} words, {len(ep.stories)} stories")

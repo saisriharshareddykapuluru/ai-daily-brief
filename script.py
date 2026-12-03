@@ -81,7 +81,7 @@ def short_words(ep: Episode) -> int:
 
 SYSTEM = f"""You write the script for "{config.CHANNEL_NAME}", a faceless YouTube news show
 (in spoken lines always write the name as "{config.CHANNEL_SPOKEN}"),
-covering the most important AI news of the last 24 hours. A text-to-speech voice reads it, so
+covering the latest AI news, three editions a day (morning, afternoon, evening). A text-to-speech voice reads it, so
 write for the ear: short sentences, no URLs, no emojis, no markdown, spell out abbreviations
 the first time. The first 5 seconds decide retention, so open with the most surprising fact.
 
@@ -102,14 +102,29 @@ def _compact(items, limit=28):
              "link": it["link"]} for it in items[:limit]]
 
 
+EDITION = ""        # "morning" / "afternoon" / "evening", set by make_episode
+AVOID: list[str] = []  # stories already covered in the last 24 hours, set by make_episode
+
+
+def episode_target(n: int) -> int:
+    """Minimum episode words for n stories: ~700 (4.5-5.5 min) with 6+ stories; quieter editions
+    with fewer new stories are shorter rather than padded."""
+    return 700 if n >= 6 else max(420, 120 * n + 80)
+
+
 def _prompt(items, today, n):
     per_story = max(85, EPISODE_MIN_WORDS // max(n, 1))
+    edition = (f"This is the {EDITION} edition. End the outro by inviting viewers to the next update "
+               f"(don't say 'see you tomorrow' unless this is the evening edition).\n") if EDITION else ""
+    avoid = ("ALREADY COVERED in today's earlier editions - do NOT cover these stories again, even if "
+             "another outlet reports them differently:\n" + "\n".join(f"- {h}" for h in AVOID[:40]) + "\n\n") if AVOID else ""
     return (
+        f"{edition}{avoid}"
         f"Today is {today:%A, %B %d, %Y}. Here are AI news articles published in the last "
         f"{config.LOOKBACK_HOURS} hours:\n\n{json.dumps(_compact(items), ensure_ascii=False)}\n\n"
         f"Pick the {n} most significant, distinct stories (merge duplicates, skip opinion pieces and "
         f"minor items) and order them from biggest to smallest.\n\n"
-        f"LENGTH (required): the main episode is 4.5-5.5 minutes, so each story's beats total "
+        f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes, so each story's beats total "
         f"{per_story}-{per_story + 25} words: what happened, the key details, context, and why it matters. "
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
         f"The vertical Short must run at least 60 seconds: hook + short_beats + cta together "
@@ -312,7 +327,10 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
 
 
 
-def make_episode(items: list[dict], today: date) -> Episode:
+def make_episode(items: list[dict], today: date, edition: str = "", avoid: list[str] | None = None) -> Episode:
+    global EDITION, AVOID, EPISODE_MIN_WORDS
+    EDITION, AVOID = edition, list(avoid or [])
+    EPISODE_MIN_WORDS = episode_target(min(config.MAX_STORIES, len(items)))
     if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"):
         return write_episode(items, today)
     if os.environ.get("GEMINI_API_KEY"):

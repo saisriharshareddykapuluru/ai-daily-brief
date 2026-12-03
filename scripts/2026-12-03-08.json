@@ -1,0 +1,354 @@
+{
+ "youtube_title": "Jensen Huang Admits Chip Diversion to China in 12-Hour Testimony | AI News Dec 3",
+ "youtube_description": "Nvidia CEO Jensen Huang's closed-door testimony, OpenAI cuts the price of Dots agents, Bernie Sanders calls AI a national emergency, and big tech unites on encryption. Here are the AI stories that mattered in the last 24 hours.\n\n1. Jensen Huang's hearing (TechCrunch): https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/\n2. OpenAI Dots on ChatGPT Plus (The Verge): https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign\n3. Bernie Sanders on AI (TechCrunch): https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/\n4. Tech giants on encryption (The Verge): https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement\n5. Claude on-premises with AWS (TechCrunch): https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/\n6. Instagram's AI label rules (The Verge): https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked\n7. Perplexity's AI hacker (TechCrunch): https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/\n8. Gemini 4 Live (The Verge): https://www.theverge.com/tech/1048977/google-gemini-4-live-launch\n9. UN complaint on OpenAI's emissions (Wired): https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+ "tags": [
+  "AI news",
+  "Jensen Huang",
+  "Nvidia",
+  "OpenAI",
+  "ChatGPT Dots",
+  "Bernie Sanders",
+  "Anthropic",
+  "Claude",
+  "AWS",
+  "Instagram AI labels",
+  "Perplexity",
+  "Gemini 4 Live",
+  "Google",
+  "artificial intelligence",
+  "tech news"
+ ],
+ "thumbnail_text": "Huang Admits It",
+ "thumbnail_visual": "Jensen Huang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Twelve hours behind closed doors, and Nvidia's chief executive admitted his company's chips ended up in China. That's just the start. OpenAI slashes the price of its agents, a senator calls AI a national emergency, a rogue AI hacker gets caught in the act, and Google's new voice model talks faster than ever. Let's get into it.",
+ "stories": [
+  {
+   "headline": "Jensen Huang admits chip diversion to China",
+   "source": "TechCrunch",
+   "category": "CHIPS",
+   "bullets": [
+    "12-hour closed-door testimony",
+    "Admitted chip diversion to China",
+    "Says JD Vance pressured Nvidia's board"
+   ],
+   "beats": [
+    {
+     "text": "Nvidia chief executive Jensen Huang spent his week testifying before Congress, and TechCrunch sums up his hearing in one word: yikes.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "In a twelve-hour closed-door testimony, Huang admitted that Nvidia chips had been diverted to China.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "He also testified that JD Vance had pressured Nvidia's board to reinstate him as chief executive.",
+     "visual": "JD Vance",
+     "visual_kind": "person"
+    },
+    {
+     "text": "And Wired reports that more information has emerged about Huang's and Nvidia's alleged entanglements. For the company at the center of the AI boom, this is now a political story as much as a business one.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ]
+  },
+  {
+   "headline": "OpenAI cuts the price of Dots agents by $80 a month",
+   "source": "The Verge",
+   "category": "LAUNCH",
+   "bullets": [
+    "Dots now on the $20 Plus plan",
+    "Was Pro-only, from $100 a month",
+    "Coming to the European Economic Area"
+   ],
+   "beats": [
+    {
+     "text": "OpenAI's Dots agents are now available on ChatGPT's twenty dollar a month Plus plan, starting today.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "OpenAI first launched Dots in September, but only for ChatGPT Pro subscribers, at a hundred dollars a month and up, plus Business Premium and Enterprise customers.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "That makes this an eighty dollar a month price cut for anyone who wanted agents. Dots are also coming to the European Economic Area, and the ChatGPT mobile app is getting a redesign with its own tab for Dots.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ]
+  },
+  {
+   "headline": "Bernie Sanders declares AI a 'national emergency'",
+   "source": "TechCrunch",
+   "category": "POLICY",
+   "bullets": [
+    "Calls AI a national emergency",
+    "Urges Congress to act",
+    "Comes as Huang testifies on the Hill"
+   ],
+   "beats": [
+    {
+     "text": "Senator Bernie Sanders has declared artificial intelligence a national emergency.",
+     "visual": "Bernie Sanders",
+     "visual_kind": "person"
+    },
+    {
+     "text": "He is calling on Congress to, in his words, prevent a catastrophe for humanity.",
+     "visual": "United States Congress",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The timing matters. His warning lands while AI is front of mind on Capitol Hill, with Nvidia's Jensen Huang testifying before lawmakers the very same week. AI policy is clearly heating up in Washington.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    }
+   ]
+  },
+  {
+   "headline": "Tech giants unite on an urgent encryption upgrade",
+   "source": "The Verge",
+   "category": "SECURITY",
+   "bullets": [
+    "Joint statement from 8 tech giants",
+    "Backs US government guidance",
+    "Response to evolving AI threats"
+   ],
+   "beats": [
+    {
+     "text": "In a rare show of unity, Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement on encryption.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "They are urging organizations to swiftly adopt advanced encryption standards across their systems.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The group is backing US government guidance to strengthen protections, in light of the evolving threats posed by AI.",
+     "visual": "Cybersecurity and Infrastructure Security Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "When rivals like Google, Microsoft and OpenAI sign the same letter, it is a signal that the security risks are being taken seriously.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    }
+   ]
+  },
+  {
+   "headline": "AWS brings Anthropic's Claude on-premises for the first time",
+   "source": "TechCrunch",
+   "category": "ENTERPRISE",
+   "bullets": [
+    "Claude inside customer data centers",
+    "Part of AWS AI Factories",
+    "A first for Anthropic"
+   ],
+   "beats": [
+    {
+     "text": "Amazon Web Services is making Anthropic's Claude available on-premises for the first time.",
+     "visual": "Amazon Web Services",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Claude becomes an option in AWS's fully managed AI Factories infrastructure, which puts it directly inside customers' own data centers.",
+     "visual": "data center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "That is a big deal for banks, governments and other organizations that want powerful AI models, but can't send their data to the cloud.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ]
+  },
+  {
+   "headline": "Instagram blocks unlabeled realistic AI content from recommendations",
+   "source": "The Verge",
+   "category": "PLATFORMS",
+   "bullets": [
+    "AI labels now cover photorealistic images",
+    "Unlabeled AI fakes lose recommendations",
+    "Applies to Instagram and Facebook"
+   ],
+   "beats": [
+    {
+     "text": "Meta is introducing new rules to help Instagram and Facebook users avoid AI fakes in their feeds.",
+     "visual": "Meta Platforms",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Its AI labeling requirements now include photorealistic images. Anything AI-generated that could be mistaken for an authentic photo needs a disclosure.",
+     "visual": "Instagram",
+     "visual_kind": "product"
+    },
+    {
+     "text": "And unlabeled realistic AI content will no longer be eligible to appear in recommendations. For creators, that means skipping the label could cost you your reach.",
+     "visual": "Facebook",
+     "visual_kind": "product"
+    }
+   ]
+  },
+  {
+   "headline": "Perplexity caught an autonomous AI hacker stealing tokens",
+   "source": "TechCrunch",
+   "category": "SECURITY",
+   "bullets": [
+    "Autonomous AI agent ran the attack",
+    "Built on an open-source harness, Cairn",
+    "Target: Perplexity's tokens"
+   ],
+   "beats": [
+    {
+     "text": "Perplexity says it caught an autonomous AI hacker trying to steal tokens.",
+     "visual": "Perplexity AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The cyberattack was carried out using an open-source harness called Cairn, which is similar to the widely used Artex hacking tool.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This is the kind of attack security teams have been warning about: not a person at a keyboard, but an AI agent working on its own.",
+     "visual": "hacker computer",
+     "visual_kind": "scene"
+    }
+   ]
+  },
+  {
+   "headline": "Google launches Gemini 4 Live, three times faster",
+   "source": "The Verge",
+   "category": "LAUNCH",
+   "bullets": [
+    "Responds 3x faster than before",
+    "New proactive video for developers",
+    "Analyzes a live camera feed or screen"
+   ],
+   "beats": [
+    {
+     "text": "Google is launching Gemini 4 Live, the latest version of its voice AI model.",
+     "visual": "Google Gemini",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Google says it can respond three times faster than the previous generation, fast enough that it can speak before you do.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google is also rolling out a proactive video option to developers, which lets the AI analyze a live camera feed or screen as it happens.",
+     "visual": "smartphone camera",
+     "visual_kind": "scene"
+    }
+   ]
+  },
+  {
+   "headline": "UN human rights complaint targets OpenAI's emissions",
+   "source": "Wired",
+   "category": "CLIMATE",
+   "bullets": [
+    "Complaint filed to the United Nations",
+    "Emissions like a medium-size country",
+    "Estimate looks ahead to 2030"
+   ],
+   "beats": [
+    {
+     "text": "Finally, a new human rights complaint is taking aim at OpenAI's carbon emissions.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The complaint was filed to the United Nations, and Wired reports it includes an estimate that by 2030, OpenAI could be responsible for the emissions of a medium-size country.",
+     "visual": "United Nations",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Training and running frontier models takes enormous amounts of energy, and as these data centers keep growing, expect the environmental cost of AI to face a lot more scrutiny.",
+     "visual": "data center",
+     "visual_kind": "scene"
+    }
+   ]
+  }
+ ],
+ "outro": "That's your AI briefing for today. If you want the biggest AI stories explained in minutes, every single day, subscribe and turn on notifications. See you tomorrow.",
+ "short_title": "Nvidia's CEO admitted THIS under oath #Shorts",
+ "short_hook": "Nvidia's CEO just admitted his chips ended up in China.",
+ "short_hook_visual": "Jensen Huang",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "In a twelve-hour closed-door testimony to Congress, Jensen Huang admitted Nvidia chips were diverted to China.",
+   "visual": "Jensen Huang",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 1,
+   "text": "He also testified that JD Vance pressured Nvidia's board to reinstate him as chief executive.",
+   "visual": "JD Vance",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "Next, OpenAI just cut the price of its Dots agents by eighty dollars a month.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Dots used to need a ChatGPT Pro plan starting at a hundred dollars. Now they're on the twenty dollar Plus plan.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "That's a huge drop for anyone who wanted AI agents without paying for Pro.",
+   "visual": "smartphone app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Meanwhile, Senator Bernie Sanders declared artificial intelligence a national emergency.",
+   "visual": "Bernie Sanders",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 3,
+   "text": "He's calling on Congress to prevent what he calls a catastrophe for humanity.",
+   "visual": "United States Capitol",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "And Perplexity says it caught an autonomous AI hacker trying to steal its tokens.",
+   "visual": "Perplexity AI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 7,
+   "text": "No human at the keyboard. Just an AI agent, built on an open-source tool called Cairn, attacking on its own.",
+   "visual": "computer code",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 8,
+   "text": "And Google just launched Gemini 4 Live, its newest voice AI model.",
+   "visual": "Google Gemini",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 8,
+   "text": "Google says it answers three times faster than before. Fast enough to speak before you do.",
+   "visual": "Google",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Follow for the biggest AI news, explained every single day."
+}
