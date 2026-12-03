@@ -273,8 +273,8 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
     prompt = (_prompt(items, today, n) + "\n\nReply with ONE JSON object (no markdown fences) that matches this "
               "JSON schema exactly:\n" + json.dumps(Episode.model_json_schema()))
     contents = [{"role": "user", "parts": [{"text": prompt}]}]
-    models, ep = _gemini_models(key), None
-    for attempt in range(4):
+    models, ep, best = _gemini_models(key), None, None
+    for attempt in range(6):
         model, text = _gemini_ask(key, models, contents)
         models = [model] + [m for m in models if m != model]  # stick with the model that worked
         contents.append({"role": "model", "parts": [{"text": text}]})
@@ -288,10 +288,19 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
         print(f"  script: episode {ew} words, short {sw} words")
         if ew >= EPISODE_MIN_WORDS and sw >= SHORT_MIN_WORDS:
             return ep
-        contents.append({"role": "user", "parts": [{"text": (
-            f"Too short. The episode has {ew} words (needs {EPISODE_MIN_WORDS}+) and the Short has {sw} words "
-            f"(needs {SHORT_MIN_WORDS}+). Send the whole JSON again at full length, adding real detail and "
-            "context from the articles (no filler, no invented facts).")}]})
+        fix = []
+        if ew < EPISODE_MIN_WORDS:
+            fix.append(f"The episode has {ew} words but needs at least {EPISODE_MIN_WORDS + 60}: give every story "
+                       "4-6 beats of 20-35 words each with real detail and context from its article.")
+        if sw < SHORT_MIN_WORDS:
+            fix.append(f"The Short (short_hook + short_beats + short_cta) has {sw} words but needs at least "
+                       f"{SHORT_MIN_WORDS + 20}: use 7-8 short_beats of 22-30 words each.")
+        contents.append({"role": "user", "parts": [{"text": "Too short. " + " ".join(fix) + (
+            " Send the whole JSON again, everything else unchanged, with no filler and no invented facts.")}]})
+        best = ep if best is None or episode_words(ep) + short_words(ep) > episode_words(best) + short_words(best) else best
+    if best is not None:
+        print("  ! script still under the target length after retries, using the longest version")
+        return best
     if ep is None:
         raise RuntimeError("Gemini never returned a valid script")
     return ep
