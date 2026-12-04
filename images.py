@@ -15,7 +15,9 @@ photo is credited in the video description.
 import base64
 import hashlib
 import io
+import json
 import os
+import random
 import re
 import time
 from pathlib import Path
@@ -90,9 +92,11 @@ def _lead_image(c, subject: str) -> list[dict]:
     return _commons_info(c, {"titles": "File:" + names[0]})  # empty if the file is non-free / local
 
 
-def _commons_search(c, query: str, filetype="bitmap", limit=12) -> list[dict]:
-    return _commons_info(c, {"generator": "search", "gsrsearch": f"filetype:{filetype} {query}",
-                             "gsrnamespace": 6, "gsrlimit": limit})
+def _commons_search(c, query: str, filetype="bitmap", limit=12, newest=False) -> list[dict]:
+    params = {"generator": "search", "gsrsearch": f"filetype:{filetype} {query}", "gsrnamespace": 6, "gsrlimit": limit}
+    if newest:  # most recently uploaded first: current photos of people, offices, products
+        params["gsrsort"] = "create_timestamp_desc"
+    return _commons_info(c, params)
 
 
 def _name_match(subject: str, title: str) -> bool:
@@ -106,14 +110,16 @@ def _pexels(c, query, n):
     if not key:
         return []
     r = c.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
-              params={"query": query, "per_page": n, "orientation": "landscape"})
+              params={"query": query, "per_page": n * 3, "orientation": "landscape",
+                      "page": random.randint(1, 3)})
     return [{"url": p["src"]["large2x"], "title": p.get("alt", ""), "credit": None}
             for p in r.json().get("photos", [])] if r.status_code == 200 else []
 
 
 def _openverse(c, query, n):
     r = c.get("https://api.openverse.org/v1/images/", params={
-        "q": query, "license": "cc0,pdm,by", "page_size": n * 3, "mature": "false"})
+        "q": query, "license": "cc0,pdm,by", "page_size": n * 4, "mature": "false",
+        "page": random.randint(1, 3)})
     if r.status_code != 200:
         return []
     out = []
@@ -210,6 +216,37 @@ def _dhash(path) -> int:
 
 _cache: dict[tuple, list] = {}
 
+# Photos shown in recent editions (url -> date), saved in the repo so every edition prefers
+# pictures viewers haven't seen yet. A used photo is only shown again when nothing new exists.
+USED_FILE = Path(__file__).resolve().parent / "scripts" / "photos_used.json"
+FRESH_DAYS = 14
+
+
+def _load_used() -> dict:
+    try:
+        used = json.loads(USED_FILE.read_text())
+    except (OSError, ValueError):
+        return {}
+    from datetime import date, timedelta
+    cutoff = (date.today() - timedelta(days=FRESH_DAYS)).isoformat()
+    return {u: d for u, d in used.items() if d >= cutoff}
+
+
+_used = _load_used()
+_now_used: set[str] = set()
+
+
+def _unused_first(cands: list[dict]) -> list[dict]:
+    return sorted(cands, key=lambda f: f["url"] in _used)  # stable: keeps the order within each group
+
+
+def save_used(day) -> None:
+    """Record this edition's photos (call once the video is built)."""
+    for u in _now_used:
+        _used[u] = day.isoformat()
+    USED_FILE.parent.mkdir(exist_ok=True)
+    USED_FILE.write_text(json.dumps(dict(sorted(_used.items(), key=lambda x: x[1])), indent=0))
+
 
 def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
     """Up to `want` photos [{path, credit}] that show `subject` (+ a logo for companies). Cached per subject."""
@@ -225,9 +262,14 @@ def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
                 maybe = _pexels(c, subject, 4) + _openverse(c, subject, 4)
             else:
                 trusted = _lead_image(c, subject)
-                found = _commons_search(c, subject)
-                maybe = [f for f in found if all(f["url"] != t["url"] for t in trusted)
-                         and not re.search(BAD_TITLE, f["title"].lower())]
+                # newest uploads first, then the most relevant; anything shown recently goes last
+                found = _commons_search(c, subject, newest=True) + _commons_search(c, subject)
+                seen_urls = {t["url"] for t in trusted}
+                maybe = []
+                for f in found:
+                    if f["url"] not in seen_urls and not re.search(BAD_TITLE, f["title"].lower()):
+                        seen_urls.add(f["url"])
+                        maybe.append(f)
                 if not can_check:
                     # Without Claude's visual check, only trust what we can verify from file names:
                     # people -> their name in the file name; companies -> name + a building/event word;
@@ -249,6 +291,12 @@ def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
         except (httpx.HTTPError, ValueError) as e:
             print(f"    ! photo search failed for {subject}: {e}")
 
+        # the Wikipedia portrait is the surest match, but don't open with it every time
+        maybe = _unused_first(maybe)
+        if trusted and all(t["url"] in _used for t in trusted):
+            later, trusted = trusted, []
+        else:
+            later = []
         results, hashes = [], []
 
         def fresh(path):  # drop near-duplicates (same photo, different crop)
@@ -261,7 +309,7 @@ def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
         for cand in trusted:
             p = _download(c, cand, dest)
             if p and fresh(p):
-                results.append({"path": p, "credit": cand["credit"]})
+                results.append({"path": p, "credit": cand["credit"], "url": cand["url"]})
         dl = []
         for cand in maybe[:10]:
             if len(dl) >= want * 2:
@@ -272,8 +320,15 @@ def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
         if dl and can_check and kind != "scene":
             keep = _claude_check(subject, kind, [p for p, _ in dl])
             dl = [d for i, d in enumerate(dl) if i in keep]
-        results += [{"path": p, "credit": cand["credit"]} for p, cand in dl]
+        results += [{"path": p, "credit": cand["credit"], "url": cand["url"]} for p, cand in dl]
+        for cand in later:  # recently shown portrait: only if nothing new was found
+            if len(results) >= want:
+                break
+            p = _download(c, cand, dest)
+            if p and fresh(p):
+                results.append({"path": p, "credit": cand["credit"], "url": cand["url"]})
         results = results[:want]
+        _now_used.update(r["url"] for r in results if r.get("url"))
         for cand in logos:
             p = _download(c, cand, dest, logo=True)
             if p:

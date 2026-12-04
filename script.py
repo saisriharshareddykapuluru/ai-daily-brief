@@ -140,14 +140,24 @@ YouTube monetization rules (the channel must stay eligible for ads):
 - No medical, legal or financial advice; no telling viewers to buy or sell any stock or coin."""
 
 
-def _compact(items, limit=28):
-    """The articles as the model sees them: no timestamps, summaries trimmed, at most `limit` items."""
+def _compact(items, limit=36):
+    """The articles as the model sees them: no timestamps, summaries trimmed, at most `limit` items,
+    taken in turn from each outlet (newest first within each) so one busy outlet can't crowd out the rest."""
+    by_source: dict[str, list] = {}
+    for it in items:
+        by_source.setdefault(it["source"], []).append(it)
+    mixed = []
+    while len(mixed) < limit and any(by_source.values()):
+        for lst in by_source.values():
+            if lst and len(mixed) < limit:
+                mixed.append(lst.pop(0))
     return [{"source": it["source"], "title": it["title"], "summary": it.get("summary", "")[:300],
-             "link": it["link"]} for it in items[:limit]]
+             "link": it["link"]} for it in mixed]
 
 
 EDITION = ""        # "morning" / "afternoon" / "evening", set by make_episode
 AVOID: list[str] = []  # stories already covered in the last 24 hours, set by make_episode
+RECENT_LEADS: list[str] = []  # who the last few editions led with, set by make_episode
 
 
 def episode_target(n: int) -> int:
@@ -185,12 +195,18 @@ def _prompt(items, today, n):
                f"'see you tomorrow' unless this is the evening edition).\n") if EDITION else ""
     avoid = ("ALREADY COVERED in today's earlier editions - do NOT cover these stories again, even if "
              "another outlet reports them differently:\n" + "\n".join(f"- {h}" for h in AVOID[:40]) + "\n\n") if AVOID else ""
+    lead = (" Recent editions led with " + ", ".join(RECENT_LEADS) + ": lead this one with a different "
+            "company or person (they may still appear further down).") if RECENT_LEADS else ""
     return (
         f"{edition}{avoid}"
         f"Today is {today:%A, %B %d, %Y}. Here are AI news articles published in the last "
         f"{config.LOOKBACK_HOURS} hours:\n\n{json.dumps(_compact(items), ensure_ascii=False)}\n\n"
         f"Pick the {n} most significant, distinct stories (merge duplicates, skip opinion pieces and "
-        f"minor items).\n\n{_format(n, per_story)}"
+        f"minor items).\n"
+        f"VARIETY (required): viewers watch several editions a day, so don't make every episode about the "
+        f"same few giants. At most one story per company. Mix the areas: new products and tools, research "
+        f"and science, money and business, laws and policy, and how AI changes jobs and everyday life; "
+        f"take stories from several different outlets, not one or two.{lead}\n\n{_format(n, per_story)}"
         f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes. "
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
         f"The vertical Short runs 35-45 seconds: hook + short_beats + cta together "
@@ -405,8 +421,10 @@ def make_episode(items: list[dict], today: date, edition: str = "", avoid: list[
 
 
 def _make_episode(items: list[dict], today: date, edition: str = "", avoid: list[str] | None = None) -> Episode:
-    global EDITION, AVOID, EPISODE_MIN_WORDS
+    global EDITION, AVOID, EPISODE_MIN_WORDS, RECENT_LEADS
     EDITION, AVOID = edition, list(avoid or [])
+    import history
+    RECENT_LEADS = history.recent_leads(today)
     EPISODE_MIN_WORDS = episode_target(min(config.MAX_STORIES, len(items)))
     if os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN"):
         return write_episode(items, today)

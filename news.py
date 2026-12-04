@@ -26,7 +26,8 @@ def _published(entry):
 
 def _is_ai(item) -> bool:
     blob = f" {item['title']} {item['summary']} ".lower()
-    return any(k in blob for k in config.AI_KEYWORDS)
+    words = config.STRICT_KEYWORDS if item["source"] in config.STRICT_FEEDS else config.AI_KEYWORDS
+    return any(k in blob for k in words)
 
 
 def _dedupe(items):
