@@ -1,0 +1,324 @@
+{
+ "youtube_title": "OpenAI Misses Revenue by 20% as Growth Stalls at $50B",
+ "youtube_description": "OpenAI is falling nearly 20 percent short of its internal revenue targets as annual sales stall at 50 billion dollars following a lukewarm GPT-6.2 debut. Meanwhile, Meta considers dedicated hardware for Muse, and DoorDash confirms an AI-driven breach of customer data. We also break down major new open-weight releases from Alibaba, MiniMax, Google, and Nvidia.",
+ "tags": [
+  "OpenAI",
+  "Meta AI",
+  "DoorDash",
+  "Alibaba Qwen",
+  "Google MedGemma",
+  "MiniMax",
+  "AI News",
+  "Artificial Intelligence",
+  "Tech News",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "OPENAI STALLS AT $50B",
+ "thumbnail_visual": "Sam Altman",
+ "thumbnail_visual_kind": "person",
+ "intro": "OpenAI has missed its internal revenue targets by nearly twenty percent. Plus, Meta explores a dedicated artificial intelligence phone, and DoorDash loses user data to autonomous hackers. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "OpenAI Misses Revenue Forecast by 20% as Growth Stalls",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "beats": [
+    {
+     "text": "OpenAI is missing its internal revenue forecast by nearly twenty percent ahead of an anticipated initial public offering.",
+     "visual": "Sam Altman",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The company's annualized revenue has stalled at fifty billion dollars, driven by lower customer enthusiasm after the launch of GPT-6.2.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The setback arrives while competitor Anthropic successfully pulled in eighty-one billion dollars during its own public offering.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: When your compute bills double each year, a twenty percent revenue miss transforms an aggressive expansion into a dangerous valuation crunch.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Revenue stalled at $50 billion annualized",
+    "Misses internal revenue forecast by nearly 20%",
+    "Anthropic raised $81 billion in its recent IPO"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Meta Considers Phone-Like Hardware for Muse AI",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+   "beats": [
+    {
+     "text": "Meta is officially refusing to rule out manufacturing a dedicated phone-style device built entirely around its Muse assistant.",
+     "visual": "Mark Zuckerberg",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Leadership envisions Muse acting as the central nervous system connecting a broad constellation of consumer wearables and household screens.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Rather than relying on operating systems controlled by Apple and Google, custom hardware would guarantee uninterrupted access to user workflows.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Meta spent a decade regretting its lack of mobile hardware, and conversational agents give it an excuse to try again. Later in this briefing, a major delivery giant suffers a silent cyber intrusion.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Meta will not rule out a phone-like AI device",
+    "Muse envisioned as hub across hardware ecosystem",
+    "Aims to reduce dependence on Apple and Google"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "DoorDash Confirms Breach Involving AI-Enabled Cyberattack",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+   "beats": [
+    {
+     "text": "DoorDash has confirmed that sensitive customer data was compromised during a targeted intrusion driven by automated artificial intelligence tools.",
+     "visual": "DoorDash",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The delivery platform revealed that machine agents successfully penetrated internal systems to siphon off stored account records.",
+     "visual": "computer screen showing code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Security analysts warn that commercial enterprises are struggling against automated attack frameworks that probe defenses faster than human engineers can respond.",
+     "visual": "cybersecurity operations center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: Defensive patching cycles measured in days cannot protect consumer databases against autonomous exploits that execute in seconds.",
+     "visual": "DoorDash",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "DoorDash confirms user data breach",
+    "Hackers deployed AI-enabled intrusion tools",
+    "Corporate defenses outpaced by automated agents"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Alibaba Launches Qwen4-35B-A3B Mixture of Experts Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+   "beats": [
+    {
+     "text": "Alibaba has released Qwen4-35B-A3B, an open-weight model that features a massive one-million-token context window under an Apache 2.0 license.",
+     "visual": "Alibaba Group",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The mixture-of-experts architecture activates just three billion of its thirty-five billion total parameters during inference, processing text, images, and video.",
+     "visual": "microchip processor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Third-party benchmarks indicate it outperforms previous twenty-seven-billion parameter systems while running tasks at fifty-five cents, six times cheaper than before.",
+     "visual": "server rack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our analysis: Extreme efficiency at small active footprints allows independent developers to run advanced multimodal reasoning locally without hyperscaler rental bills.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Features 1-million-token context window",
+    "Activates 3B parameters out of 35B total",
+    "Runs tasks at $0.55 under Apache 2.0 license"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Google Releases MedGemma 2 Open Medical Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "beats": [
+    {
+     "text": "Google has officially unveiled MedGemma 2, an open-weight clinical model capable of autonomous tool calling across medical records.",
+     "visual": "Sundar Pichai",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The flagship twenty-six-billion parameter mixture-of-experts model scored 86.3 on MedAgentBench, demonstrating reliable diagnostic workflow management.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google also distributed an optimized E4B version engineered specifically to run entirely offline on standard smartphones, tablets, and laptops.",
+     "visual": "tablet computer in hospital",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The takeaway: Clinical artificial intelligence cannot rely on constant internet uplinks, making fully offline diagnostic models essential for field hospitals and rural clinics.",
+     "visual": "hospital room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "26B mixture-of-experts scores 86.3 on MedAgentBench",
+    "Supports direct tool calling for clinical records",
+    "Compact E4B version runs offline on smartphones"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "MiniMax Debuts 2.74-Trillion Parameter M4 Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "beats": [
+    {
+     "text": "MiniMax has launched M4, an immense 2.74-trillion parameter open-weight mixture-of-experts model designed to bypass hardware constraints.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The system keeps sixty-six billion parameters active per forward pass while offloading its memory cache directly onto solid-state drives.",
+     "visual": "solid state drive storage rack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "It delivers a one-million-token context at prices starting at eighty cents per million tokens, leading open-weight competitors across twenty-seven benchmarks.",
+     "visual": "computer monitor displaying benchmarks",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what matters: By trading high-bandwidth memory for solid-state storage, engineers can deploy frontier-tier models on significantly more modest cluster budgets.",
+     "visual": "server room corridor",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "2.74 trillion parameters with 66B active",
+    "Offloads memory cache directly to SSDs",
+    "Pricing begins at $0.80 per 1M tokens"
+   ],
+   "category": "MODELS"
+  },
+  {
+   "headline": "MIT Uses Standard Clinical Visits to Forecast Pregnancy Risks",
+   "source": "MIT News",
+   "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203/",
+   "beats": [
+    {
+     "text": "Researchers at the Massachusetts Institute of Technology have built an artificial intelligence system that predicts pregnancy complications using ordinary doctor checkup records.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Instead of demanding specialized genetic panels or expensive scans, the algorithm spots hidden warning signs directly within standard maternal visits.",
+     "visual": "doctor examining patient",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The computational framework successfully identified elevated probabilities for adverse birth outcomes several months before traditional diagnostic tools caught them.",
+     "visual": "ultrasound examination room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our view: The highest-impact healthcare models will not come from luxury testing, but from extracting life-saving patterns out of data doctors already collect.",
+     "visual": "hospital hallway",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Predicts pregnancy complications months early",
+    "Analyzes standard doctor visits without extra tests",
+    "Developed by MIT researchers for maternal health"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Nvidia Releases Open CodonFM Foundation Model for RNA",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+   "beats": [
+    {
+     "text": "Nvidia has open-sourced CodonFM 5B, a specialized foundation model designed to accelerate synthetic ribonucleic acid biology and vaccine design.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The 4.85-billion parameter architecture operates at the individual codon level to evaluate genetic variants and optimize messenger ribonucleic acid sequences.",
+     "visual": "laboratory microscope",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Nvidia bundled the release with a specialized variant scoring model to help pharmaceutical researchers simulate genetic stability before lab synthesis.",
+     "visual": "biochemical research laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: As computing giants reach scaling limits in language, biology models represent Nvidia's next multi-billion-dollar enterprise infrastructure market.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Open 4.85B parameter model for codon-level RNA",
+    "Optimizes mRNA sequences and variant scoring",
+    "Targets synthetic biology and vaccine discovery"
+   ],
+   "category": "SCIENCE"
+  }
+ ],
+ "outro": "Is OpenAI's revenue slowdown proof that commercial demand for frontier models is cooling off? Drop your thoughts in the comments. Be sure to like and subscribe for our afternoon update.",
+ "short_title": "OpenAI Misses Revenue Forecast by 20% #Shorts",
+ "short_hook": "OpenAI just missed internal revenue targets by twenty percent.",
+ "short_hook_visual": "Sam Altman",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Annual revenue at OpenAI has completely stalled at fifty billion dollars following a surprisingly weak commercial debut for GPT-6.2.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "That twenty percent forecast miss comes right as rival Anthropic successfully hauled in eighty-one billion dollars during its own public offering.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Across the sector, DoorDash confirmed customer records were compromised when automated artificial intelligence agents breached company defenses.",
+   "visual": "DoorDash",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 4,
+   "text": "Meanwhile, Alibaba released Qwen4-35B-A3B under Apache 2.0, activating just three billion parameters to process complex tasks for fifty-five cents.",
+   "visual": "Alibaba Group",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 5,
+   "text": "Google joined the open release race by dropping MedGemma 2, an offline medical diagnostic model designed to run directly on smartphones.",
+   "visual": "Google",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Is commercial artificial intelligence cooling down? Share your thoughts below and follow for the next update."
+}
