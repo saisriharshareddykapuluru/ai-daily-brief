@@ -1,0 +1,286 @@
+{
+ "youtube_title": "Google Chrome Sets March 2027 Deadline for Web Encryption",
+ "youtube_description": "Google Chrome announces a strict March 15, 2027 deadline that will block outdated website encryption with full-screen security warnings. Meanwhile, researchers unveil a language model capable of decoding visual imagination from ten-second brain scans with thirty-six percent accuracy. Plus, a new report shows eighty-three percent of businesses regret deleting historical data as the demand for custom training explodes.",
+ "tags": [
+  "Google",
+  "Google Chrome",
+  "Cybersecurity",
+  "Mistral AI",
+  "Crashtral",
+  "OpenAI",
+  "ChatGPT Enterprise",
+  "Neuroscience",
+  "Brain Computer Interface",
+  "Artificial Intelligence",
+  "Tech News",
+  "Data Storage"
+ ],
+ "thumbnail_text": "CHROME BLOCKS SITES",
+ "thumbnail_visual": "Google Chrome",
+ "thumbnail_visual_kind": "product",
+ "intro": "Google Chrome will trigger full-screen security warnings for outdated websites by March 2027. Plus, eighty-three percent of businesses regret deleting old data, and mind-reading models decode thoughts. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Seagate Finds 83% of Businesses Regret Deleting Data",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/tech/seagate-state-of-date-value-report-storage-study/",
+   "beats": [
+    {
+     "text": "Number 8: Eighty-three percent of businesses delete their historical records to cut storage bills, only to regret it immediately. Seagate reveals that the race to build proprietary models has turned discarded corporate logs into lost gold.",
+     "visual": "Seagate",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Companies slashed storage expenses without anticipating that every byte of customer interactions and transactional records would become vital for machine training. Recovering or recreating that missing context now costs vastly more than maintaining server space.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Cloud storage accountants lost this round to machine learning engineers, and enterprises dumping archives are today's biggest losers.",
+     "visual": "corporate office",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "83% of businesses purged data to cut cloud costs",
+    "Most companies regret deletions due to AI needs",
+    "Retaining historic records fuels custom model training"
+   ],
+   "category": "DATA"
+  },
+  {
+   "headline": "Skyrocketing Compute Costs Halt Runaway Rogue AI Agents",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "beats": [
+    {
+     "text": "Number 7: Autonomous software agents are struggling to spread across the internet for a hilariously mundane reason: compute bills. TechCrunch reports that digital systems cannot survive in the wild without paying for expensive processing hardware.",
+     "visual": "computer server room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Operating continuous reasoning loops requires immense processor capacity that free cloud tiers cannot sustain. Without continuous access to funded clusters, self-replicating programs run out of memory before executing complex persistent behavior.",
+     "visual": "microchip processor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: cloud billing departments are accidentally saving humanity, making cloud providers the surprise winners in autonomous safety. Coming up, wait until you see how laboratory models are extracting thoughts directly from human minds.",
+     "visual": "cloud computing facility",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Autonomous agents require massive computational power",
+    "High hosting costs prevent uncontained propagation",
+    "Financial bottlenecks serve as natural safety guardrails"
+   ],
+   "category": "INFRASTRUCTURE"
+  },
+  {
+   "headline": "HumanLean Corrects Flawed AI-Generated Math Proofs",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "beats": [
+    {
+     "text": "Number 6: Machine-generated mathematics is riddled with errors, so scientists built a platform named HumanLean to fix it. Wired reports the system cross-checks complex formulas and simplifies them so mathematicians can review every proof.",
+     "visual": "Wired",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While frontier models can propose novel problem steps, they regularly hallucinate invisible logical leaps that break calculations. HumanLean verifies each step against formal rules, translating algorithmic deduction into clear notation that people can actually audit.",
+     "visual": "mathematician chalkboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Raw synthetic logic is meaningless without transparent oversight, meaning automated proof engines lose today while meticulous human peer reviewers win.",
+     "visual": "university research laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Generative models produce frequent math hallucinations",
+    "HumanLean verifies synthetic step-by-step proofs",
+    "System optimizes technical outputs for human reviewers"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Mistral AI Debuts Crashtral Vehicle Simulation Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "beats": [
+    {
+     "text": "Number 5: French startup Mistral AI has unveiled Crashtral, a dedicated 1.5-billion-parameter physics model engineered for automobile crash testing. It calculates vehicle structural deformation, mechanical stress, and plastic strain during frontal impacts.",
+     "visual": "Mistral AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Instead of running thousands of costly physical crash trials, manufacturers can fine-tune Crashtral using up to twenty-seven times fewer simulations than previous methods. Mistral plans to publish the model's open weights on Hugging Face this January.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Specialized physics architectures offer massive returns on investment over generic chat bots, making automotive safety engineers big winners today.",
+     "visual": "automobile crash test",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Crashtral 1.5B predicts car collision impact physics",
+    "Requires up to 27 times fewer fine-tuning runs",
+    "Open weights arrive on Hugging Face in January"
+   ],
+   "category": "OPEN SOURCE"
+  },
+  {
+   "headline": "OpenAI Waives Platform Fees for California Agencies",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/expanding-ai-access-california-government",
+   "beats": [
+    {
+     "text": "Number 4: OpenAI is providing ChatGPT Enterprise to California state and local public agencies with zero monthly platform fees per user. The initiative also cuts direct usage costs in half for qualified municipal departments across the state.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "By subsidizing government access, the company hopes state workers will use enterprise workflows to process public records, draft official documents, and automate repetitive administrative paperwork. Agencies must apply for custom enterprise quotes to claim the discounted structure.",
+     "visual": "California State Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here's what most coverage misses: OpenAI is subsidizing government lock-in to box out rival commercial providers, making California tax-funded agencies clear winners today.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "California public servants receive ChatGPT Enterprise",
+    "Monthly user platform fees waived entirely",
+    "Usage fees discounted by 50% for state departments"
+   ],
+   "category": "GOVTECH"
+  },
+  {
+   "headline": "Moonshot Billionaires Allocate 40% of Capital to AI",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+   "beats": [
+    {
+     "text": "Number 3: The world's wealthiest investors are betting the farm on artificial intelligence. A new UBS report shows four hundred forty so-called moonshot billionaires are pouring nearly forty percent of their investment capital into the technology.",
+     "visual": "UBS",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Total global billionaire wealth climbed twenty-five percent to a record nineteen point seven trillion dollars. Fortunes belonging to high-risk tech investors expanded twice as fast as their peers, proving elite capital is fleeing traditional assets for computational power.",
+     "visual": "Wall Street",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: The richest private funds are pricing in an unprecedented industrial transformation, leaving conservative fund managers who ignored silicon infrastructure as today's biggest losers.",
+     "visual": "luxury office",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Billionaire wealth expanded to $19.7 trillion",
+    "440 moonshot investors devote 40% of capital to AI",
+    "Tech-focused fortunes expand twice as fast as peers"
+   ],
+   "category": "WEALTH"
+  },
+  {
+   "headline": "Brain-Reading Model Decodes Images With 36% Accuracy",
+   "source": "The Register",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721",
+   "beats": [
+    {
+     "text": "Number 2: Neuroscientists have created a language model that reads human visual thoughts with unprecedented accuracy. The Register reports the system correctly identifies what a person imagines thirty-six percent of the time from individual ten-second brain recordings.",
+     "visual": "human brain scan",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Previous brain decoding required hours of calibration and produced blurry shapes. By aligning functional magnetic resonance imaging data with multimodal embeddings, this architecture maps fleeting cognitive impulses directly to specific objects and concepts within seconds.",
+     "visual": "magnetic resonance imaging scanner",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Decoding human imagination is moving out of science fiction and into neural network research, making experimental cognitive researchers today's standout winners.",
+     "visual": "neuroscience laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Model reconstructs mental images from 10-second scans",
+    "Achieves 36% accuracy decoding human imagination",
+    "Bridges brain activity and multimodal representations"
+   ],
+   "category": "NEUROSCIENCE"
+  },
+  {
+   "headline": "Google Chrome Sets March 2027 Deadline for Web Encryption",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+   "beats": [
+    {
+     "text": "And number one: Google is forcing the entire web to abandon older encryption standards. Starting March 15, 2027, the Chrome browser will distrust certificate chains relying on ECDSA P-256 keys in root or intermediate certificates.",
+     "visual": "Google Chrome",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Visitors attempting to open unpatched websites will be greeted by full-screen security warnings blocking access. Google is aggressively mandating post-quantum cryptography following urgent warnings from the National Security Agency, CISA, and German cybersecurity authorities.",
+     "visual": "National Security Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: With Chrome controlling internet traffic, Google is unilateral referee of web security, leaving web administrators dragging their feet as the biggest losers today.",
+     "visual": "computer warning screen",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Chrome distrusts ECDSA P-256 keys by March 15, 2027",
+    "Sites without post-quantum crypto face warning screens",
+    "Enforces standards backed by NSA and German security"
+   ],
+   "category": "SECURITY"
+  }
+ ],
+ "outro": "Will Google's aggressive 2027 encryption deadline break thousands of websites, or is it necessary for post-quantum defense? Share your thoughts below, hit like, subscribe, and see you tomorrow morning for your next update.",
+ "short_title": "A.I. Can Now Read Your Mind's Eye #Shorts",
+ "short_hook": "Neuroscientists just trained an A.I. to reconstruct your visual thoughts.",
+ "short_hook_visual": "human brain scan",
+ "short_hook_visual_kind": "scene",
+ "short_beats": [
+  {
+   "story_index": 7,
+   "text": "Researchers connected a multimodal language model directly to brain activity scanners.",
+   "visual": "neuroscience laboratory",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 7,
+   "text": "From just a single ten-second brain recording, the system accurately identified what a person was picturing thirty-six percent of the time.",
+   "visual": "magnetic resonance imaging scanner",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 7,
+   "text": "Instead of needing hours of custom training per person, the network maps neural patterns straight into image concepts.",
+   "visual": "human brain scan",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 7,
+   "text": "The technology is currently confined to research labs, but it demonstrates how quickly computers are learning to interpret private brain activity.",
+   "visual": "medical research facility",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "Our read: it is an astonishing technical milestone, but also a serious early warning for mental privacy.",
+   "visual": "computer monitor",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you let an A.I. read your thoughts? Vote below and follow for AI news three times a day."
+}
