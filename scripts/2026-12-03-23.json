@@ -1,0 +1,323 @@
+{
+ "youtube_title": "Jensen Huang Reveals Affair Behind Resignation in Senate",
+ "youtube_description": "Former Nvidia CEO Jensen Huang testified before a Senate committee that he resigned after violating the company code of conduct through an affair with an executive. Meanwhile, GPU rental rates hold steady as Google launches its Pillowfort game creation engine and AI shopping bots fail on Black Friday.",
+ "tags": [
+  "Jensen Huang",
+  "Nvidia",
+  "Senate Hearing",
+  "AI News",
+  "GPU Prices",
+  "Google Gemini",
+  "Pillowfort",
+  "Tech News",
+  "Artificial Intelligence",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "HUANG RESIGNATION EXPOSED",
+ "thumbnail_visual": "Jensen Huang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Jensen Huang just admitted he resigned over an affair with an executive. Plus, autonomous shopping bots fail Black Friday and Google launches game creator Pillowfort. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "LinkedIn AI-Generated Content Jumps to 42 Percent",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+   "beats": [
+    {
+     "text": "Number 8: Artificial intelligence content detection company GPTZero reported that the share of LinkedIn posts written entirely by artificial intelligence jumped dramatically from thirty percent in March to forty-two percent in July.",
+     "visual": "LinkedIn",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Bloomberg reported that this sharp increase occurred despite LinkedIn announcing a formal policy back in May aimed at limiting the visibility of automated text on its professional feed.",
+     "visual": "LinkedIn",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: platform moderation policies remain virtually powerless against the sheer volume of workers turning to generative language models for routine business networking.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Winner today: automated text generators; loser today: human authenticity on professional social media feeds.",
+     "visual": "LinkedIn",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "GPTZero detected AI posts rose from 30% to 42%",
+    "Spike occurred between March and July despite rules",
+    "Policy launched in May aimed to limit AI slop"
+   ],
+   "category": "SOCIAL MEDIA"
+  },
+  {
+   "headline": "Coding Startups Emergent and Replit Add Google Ads",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+   "beats": [
+    {
+     "text": "Number 7: Silicon Valley startup Replit and Google-backed developer Emergent are actively integrating Google Ads into their artificial intelligence coding platforms to help everyday software creators attract paying users.",
+     "visual": "Replit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The companies want creators using vibe coding to quickly monetize newly built software applications, but industry observers warn the move introduces serious risks of flooding web markets with automated spam.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: baking display advertising directly into prompt-to-app pipelines will inevitably turn low-friction software development into a massive vector for search engine optimization junk.",
+     "visual": "computer screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Winner today: automated digital advertising networks; loser today: consumer software ecosystem quality. And stay tuned, because a stunning executive confession awaits at number one.",
+     "visual": "Google",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Emergent and Replit integrate Google Ads into coding",
+    "Goal is helping developers monetize vibe-coded apps",
+    "Critics warn integration could create search spam"
+   ],
+   "category": "MONETIZATION"
+  },
+  {
+   "headline": "Automattic Acquires AI WordPress Design Tool Miles",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+   "beats": [
+    {
+     "text": "Number 6: WordPress creator Automattic has acquired Miles, an artificial intelligence design platform built by Andy Peatling, the veteran developer behind previous acquisition BuddyPress.",
+     "visual": "Automattic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The purchase arrives in the middle of a broader internal reorganization at Automattic, as the company seeks to integrate automated design workflows directly into the WordPress ecosystem.",
+     "visual": "WordPress",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: website building platforms are consolidating independent artificial intelligence tools so ordinary bloggers and businesses can generate complete site layouts without writing front-end code.",
+     "visual": "Andy Peatling",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Winner today: non-technical website publishers; loser today: traditional freelance web design agencies.",
+     "visual": "WordPress",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Automattic acquires Miles AI design tool",
+    "Tool created by BuddyPress developer Andy Peatling",
+    "Focuses on automated website design for WordPress"
+   ],
+   "category": "ACQUISITIONS"
+  },
+  {
+   "headline": "AI Shopping Agents Fail Tests on Black Friday",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+   "beats": [
+    {
+     "text": "Number 5: Autonomous artificial intelligence shopping agents that were promised to revolutionize holiday retail completely flopped during live Black Friday and Cyber Monday shopping tests.",
+     "visual": "shopping website",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Consumer bots designed to read personal email, browse retail storefronts, and autonomously purchase holiday gifts repeatedly broke down during automated checkout screens and changing inventory catalogs.",
+     "visual": "computer screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: while artificial intelligence excels at synthesizing product recommendations, navigating live retail payment systems and anti-bot security remains a broken promise.",
+     "visual": "credit card payment",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Winner today: standard manual checkout buttons; loser today: the promise of fully autonomous consumer agents.",
+     "visual": "shopping website",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Autonomous shopping agents failed on Black Friday",
+    "Bots struggled with automated website checkout steps",
+    "Consumer tools unable to reliably execute purchases"
+   ],
+   "category": "CONSUMER TECH"
+  },
+  {
+   "headline": "Google Announces Pillowfort AI Game-Making Tool",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "beats": [
+    {
+     "text": "Number 4: Google officially announced Pillowfort, an experimental artificial intelligence game creation tool powered by the Gemini 4 model family that enables direct co-creation between humans and algorithms.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google revealed that Pillowfort allows users to build, iterate, and publish both two-dimensional and three-dimensional games, with commercial development studios including Ustwo already testing the experimental system.",
+     "visual": "Gemini",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: generative gaming engines are lowering the barrier to game design, turning complex physics pipelines into interactive natural language dialogues for independent studios.",
+     "visual": "Ustwo",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Winner today: small independent game studios; loser today: complex traditional software development barriers.",
+     "visual": "Google",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Pillowfort powered by Gemini 4 model family",
+    "Enables users to create and iterate 2D and 3D games",
+    "Early testing includes game developer Ustwo"
+   ],
+   "category": "GAMING"
+  },
+  {
+   "headline": "Nvidia Unveils Grid-Friendly Dimmer Data Centers",
+   "source": "NVIDIA",
+   "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "beats": [
+    {
+     "text": "Number 3: Nvidia vice president of super intelligence factories Warren Barkley announced new data center architecture that operates like a dimmer switch rather than a binary light switch.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Barkley and colleague Vladimir Troy explained that traditional facilities consume flat electricity, but next-generation computing centers can automatically ease electrical demand whenever municipal energy grids face peak strain.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: as mega-clusters face intense public scrutiny over regional power demands, dynamic grid participation is becoming a mandatory requirement for building large-scale compute facilities.",
+     "visual": "Warren Barkley",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Winner today: electrical utility grid operators; loser today: rigid compute facilities that cannot modulate power.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Nvidia data center concept acts like dimmer switch",
+    "Eases compute load during peak energy grid strain",
+    "Outlined by executives Vladimir Troy, Warren Barkley"
+   ],
+   "category": "INFRASTRUCTURE"
+  },
+  {
+   "headline": "GPU Rental Prices Hold Steady Despite Upheaval",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "beats": [
+    {
+     "text": "Number 2: Closely watched graphics processing unit rental prices are holding steady across cloud providers even as broader financial markets grapple with mounting turbulence surrounding Nvidia.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "TechCrunch reports that compute rental rates remain stable because artificial intelligence model developers continue leasing available cluster capacity at full speed, defying rumors of an immediate hardware crash.",
+     "visual": "computer chips",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: actual server utilization and infrastructure leasing contracts remain completely insulated from executive board turnover and political hearings on Capitol Hill.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Winner today: specialized cloud compute providers; loser today: market bears betting on an instant drop in hardware demand.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "GPU rental rates remain stable across providers",
+    "Metric shows steady demand during hardware review",
+    "Compute traders closely monitoring rental trends"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Jensen Huang Testifies Resignation Was Over Conduct",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+   "beats": [
+    {
+     "text": "And number one: Jensen Huang testified before a Senate committee that he resigned from Nvidia because he broke company code of conduct during an affair with a senior employee.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Huang spent three hours facing sharp bipartisan questioning, insisting the board never asked him to leave, while Senator Elizabeth Warren attacked his credibility over chip sales to China.",
+     "visual": "Elizabeth Warren",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Huang also revealed Nvidia banned Malaysian operator Megaspeed in June 2025 after it resisted inspections, conceding Nvidia cannot track hardware once third parties resell it.",
+     "visual": "Megaspeed",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: personal executive misconduct and unmonitored chip supply chains have shattered Nvidia's aura of invincibility.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Winner today: Congressional investigators; loser today: Jensen Huang's corporate reputation.",
+     "visual": "Senate of the United States",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Jensen Huang revealed resignation over conduct breach",
+    "Denied Senate claims that board forced him out",
+    "Banned operator Megaspeed over China smuggling"
+   ],
+   "category": "CHIPS"
+  }
+ ],
+ "outro": "Does Jensen Huang's personal code of conduct resignation change your trust in Nvidia? Let us know in the comments below, hit like, subscribe, and see you tomorrow on Daily Token A.I. Updates.",
+ "short_title": "Jensen Huang Resignation Shock in Senate #Shorts",
+ "short_hook": "Jensen Huang just confessed why he resigned from Nvidia.",
+ "short_hook_visual": "Jensen Huang",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 8,
+   "text": "In a tense Senate hearing, former Nvidia chief Jensen Huang revealed he stepped down over a code of conduct breach involving an affair with an employee.",
+   "visual": "Jensen Huang",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 8,
+   "text": "Huang insisted the board did not force him out, but admitted Nvidia cannot reliably track its chips after customers resell them.",
+   "visual": "Elizabeth Warren",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 4,
+   "text": "Meanwhile, autonomous artificial intelligence shopping agents totally flopped on Black Friday, failing automated checkouts across retail sites.",
+   "visual": "shopping website",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 5,
+   "text": "And Google unveiled Pillowfort, a Gemini 4 tool that lets creators build complete 3D games using simple text prompts.",
+   "visual": "Google",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Can Nvidia recover its credibility after this testimony? Drop your thoughts below and follow for the next update!"
+}
