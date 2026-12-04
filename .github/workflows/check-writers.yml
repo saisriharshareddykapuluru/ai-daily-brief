@@ -45,6 +45,8 @@ jobs:
           print(f"\nOK: {ep.youtube_title} ({len(ep.youtube_title)} chars)\n  Short: {ep.short_title}")
           print(f"  Thumbnail: {ep.thumbnail_text}\n  Intro: {ep.intro}\n  Short hook: {ep.short_hook}\n  Short end: {ep.short_cta}\n  Outro: {ep.outro}")
           print(f"  episode {episode_words(ep)} words, Short {short_words(ep)} words, {len(ep.stories)} stories")
+          for b in ep.short_beats:
+              print(f"   Short beat (story {b.story_index}):", b.text)
           links = {it["link"] for it in items}
           for s in ep.stories:
               ok = "link OK" if s.link in links else ("link NOT in today's news" if s.link else "no link")
