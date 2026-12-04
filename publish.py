@@ -5,6 +5,7 @@
     .venv/bin/python publish.py 2026-12-03-18 --private   # one edition (13 / 18 / 23 Irish time)
     .venv/bin/python publish.py --status     # show what's waiting / published
     .venv/bin/python publish.py --now        # post both right away, ignoring the schedule
+    .venv/bin/python publish.py 2026-12-04-13 --at 13   # both go public at 13:00 Irish time (now if past)
     .venv/bin/python publish.py --private    # upload both as Private for review; you make them public
                                              # (or schedule them) yourself in the YouTube Studio app
 
@@ -30,6 +31,15 @@ def slot(day: date, hhmm: str) -> str | None:
     h, m = map(int, hhmm.split(":"))
     when = datetime.combine(day, time(h, m), ZoneInfo(config.POST_TIMEZONE)).astimezone(timezone.utc)
     if when < datetime.now(timezone.utc) + timedelta(minutes=20):  # YouTube needs some lead time
+        return None
+    return when.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def on_the_hour(day: date, hour: int) -> str | None:
+    """UTC RFC 3339 time for hour:00 Irish time on `day` (the editions' clock), or None when that's
+    less than 3 minutes away or already past: then the video goes public right away."""
+    when = datetime.combine(day, time(hour, 0), ZoneInfo("Europe/Dublin")).astimezone(timezone.utc)
+    if when < datetime.now(timezone.utc) + timedelta(minutes=3):
         return None
     return when.strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -65,6 +75,8 @@ def main():
     private = "--private" in sys.argv  # upload for review; the user publishes in YouTube Studio
     now = "--now" in sys.argv  # skip the schedule and make both public immediately
     ep_at, sh_at = (None, None) if (now or private) else (slot(day, config.EPISODE_TIME), slot(day, config.SHORT_TIME))
+    if "--at" in sys.argv and not private:  # --at HH: both go public at HH:00 Irish time on `day`
+        ep_at = sh_at = on_the_hour(day, int(sys.argv[sys.argv.index("--at") + 1]))
 
     def when(at):
         return "private, waiting for your review" if private else ("goes public at " + at if at else "public now")
