@@ -137,6 +137,9 @@ ordinary people's jobs, money, phones or privacy. Viewers swipe away within 2 se
 hook grabs them, so the hook opens a question that only the rest of the Short answers, and the
 answer comes in the last beats, never in the first. Fast, punchy, one idea per beat, every
 sentence moves the story forward, plain words a 14-year-old understands, no warm-up sentences.
+Big but true: keep the real limits in the Short (only in a lab, only 36 percent, not yet
+approved), never claim more than the article says, and keep the take proportional ("a step
+toward", not "privacy is over"); feelings like "experts are worried" only when the article says so.
 
 YouTube monetization rules (the channel must stay eligible for ads):
 - Original work: write every sentence in your own words. Never copy or closely paraphrase a
