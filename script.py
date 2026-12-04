@@ -126,7 +126,18 @@ background. At the end of the second story add one sentence teasing the most sur
 still to come, without naming its punchline. No filler phrases ("in other news", "moving on").
 
 The Short: viewers swipe away within 2 seconds unless the hook grabs them. Fast, punchy,
-one idea per beat, every sentence a new fact."""
+one idea per beat, every sentence a new fact.
+
+YouTube monetization rules (the channel must stay eligible for ads):
+- Original work: write every sentence in your own words. Never copy or closely paraphrase a
+  sentence from an article, and never just read headlines out; explain, connect and analyse.
+- Honest packaging: the title, thumbnail text, Short title and hook must describe what the video
+  actually says. No fake urgency ("BREAKING", "SHOCKING"), no claims the video does not back up,
+  no misleading numbers, no implying a person said or did something they did not.
+- Advertiser-friendly: no profanity or slurs, no graphic detail about deaths, injuries or
+  violence, no sexual content, no mocking any group. Report politics, lawsuits and tragedies
+  neutrally and briefly, without sensational words.
+- No medical, legal or financial advice; no telling viewers to buy or sell any stock or coin."""
 
 
 def _compact(items, limit=28):
@@ -401,5 +412,8 @@ def _make_episode(items: list[dict], today: date, edition: str = "", avoid: list
         return write_episode(items, today)
     if os.environ.get("GEMINI_API_KEY"):
         return write_episode_gemini(items, today)
+    if os.environ.get("GITHUB_ACTIONS"):
+        # the template only reads other outlets' headlines out: never publish that (reused content)
+        raise RuntimeError("No AI key set - not publishing a template script")
     print("  ! No AI key set - using the basic template script (testing only)")
     return fallback_episode(items, today)
