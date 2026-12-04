@@ -85,8 +85,12 @@ def tags(ep) -> list[str]:
 
 def keywords_line(ep, today: date) -> str:
     """First line of the description: what people search for, in plain words."""
-    top = names(ep)[:5]
-    return f"AI news today, {today:%B} {today.day}, {today.year}: " + ", ".join(top) + "." if top else ""
+    # a plain sentence, not a list of keywords: YouTube treats keyword lists as spam
+    top = names(ep)[:3]
+    if not top:
+        return ""
+    who = top[0] if len(top) == 1 else ", ".join(top[:-1]) + " and " + top[-1]
+    return f"Today's AI news ({today:%B} {today.day}, {today.year}): the latest from {who}, and what it means."
 
 
 def _hashtags(tags: list[str], lead: list[str] | None = None) -> str:
