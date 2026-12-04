@@ -10,7 +10,9 @@
 #
 # Never missing an edition: GitHub cron runs in UTC and sometimes starts late or not at all, so
 # this wakes up twice an hour around each edition. Each wake-up checks: is an edition due (it
-# started within the last 3 hours, Irish time) and not finished yet? If so it builds/uploads it;
+# starting within the next hour or started within the last 3 hours, Irish time) and not finished
+# yet? If so it builds it early and uploads it scheduled to go public exactly on the hour (or right
+# away if it's already late);
 # otherwise it stops in seconds. A failed attempt is simply picked up by the next wake-up, which
 # reuses the saved script and uploads only what's still missing (scripts/state/), so nothing is
 # uploaded twice.
@@ -27,7 +29,7 @@ name: Daily AI news
 
 on:
   schedule:  # UTC; covers Irish winter (UTC) and summer (UTC+1) time
-    - cron: "5,50 0,1,12,13,14,15,17,18,19,20,22,23 * * *"
+    - cron: "5,50 0,1,11,12,13,14,15,16,17,18,19,20,21,22,23 * * *"
   workflow_dispatch:
     inputs:
       day:
@@ -71,11 +73,11 @@ jobs:
           from zoneinfo import ZoneInfo
           now = datetime.now(ZoneInfo("Europe/Dublin"))
           day, slot = os.environ.get("DAY", ""), os.environ.get("SLOT", "")
-          if not slot:  # the newest edition that started within the last 3 hours
+          if not slot:  # an edition starting within the next hour, or started within the last 3 hours
               for d in (now.date(), now.date() - timedelta(days=1)):
                   for h in (23, 18, 13):
                       start = datetime(d.year, d.month, d.day, h, tzinfo=now.tzinfo)
-                      if start <= now < start + timedelta(hours=3):
+                      if start - timedelta(hours=1) <= now < start + timedelta(hours=3):
                           day, slot = day or d.isoformat(), f"{h:02d}"
                           break
                   if slot:
@@ -163,11 +165,12 @@ jobs:
             [ -f "scripts/$NAME.json" ] || cp "output/$NAME/episode.json" "scripts/$NAME.json"
           fi
 
-      - name: Upload both to YouTube as Public
+      - name: Upload both to YouTube (public on the hour)
         if: steps.due.outputs.go == 'yes'
         run: |
           if [ -f "output/$NAME/post.json" ]; then
-            python publish.py "$NAME" --now --force --state "scripts/state/$NAME.json"
+            # goes public exactly at the edition's hour (Irish time), or right away if that has passed
+            python publish.py "$NAME" --at "$SLOT" --force --state "scripts/state/$NAME.json"
           else
             echo "Nothing to upload: $(cat output/$NAME/skipped.txt 2>/dev/null || echo 'no build')"
           fi
