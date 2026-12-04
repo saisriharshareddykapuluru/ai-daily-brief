@@ -42,7 +42,28 @@ FEEDS = {
     "Hugging Face": "https://huggingface.co/blog/feed.xml",
     "NVIDIA": "https://blogs.nvidia.com/feed/",
     "Hacker News": "https://hnrss.org/newest?q=AI+OR+LLM+OR+OpenAI+OR+Anthropic+OR+Gemini&points=100",
+    # more variety: research and science, enterprise, Europe/UK, consumer tech
+    "The Decoder": "https://the-decoder.com/feed/",
+    "MarkTechPost": "https://www.marktechpost.com/feed/",
+    "ZDNET": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
+    "The Register": "https://www.theregister.com/software/ai_ml/headlines.atom",
+    "MIT News": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+    "ScienceDaily": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
+    "Engadget": "https://www.engadget.com/rss.xml",
+    "BBC News": "https://feeds.bbci.co.uk/news/technology/rss.xml",
 }
+
+# General tech feeds: keep only items that are clearly about AI (words like "model" or "agent" are
+# too loose there: car models, travel agents).
+STRICT_FEEDS = {"Engadget", "BBC News", "Ars Technica"}
+STRICT_KEYWORDS = [
+    " ai ", "a.i.", "artificial intelligence", "llm", "chatgpt", "openai", "anthropic", "claude",
+    "gemini", "deepmind", "llama", "mistral", "chatbot", "machine learning", "copilot", "grok",
+    "perplexity", "generative", "ai-",
+]
+
+# Photo credits for each edition are kept in the public repo; descriptions link to them.
+REPO_URL = "https://github.com/saisriharshareddykapuluru/ai-daily-brief"
 
 # Used to drop off-topic items from general tech feeds.
 AI_KEYWORDS = [

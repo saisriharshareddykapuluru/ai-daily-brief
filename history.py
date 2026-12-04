@@ -77,3 +77,20 @@ def drop_repeats(ep, day: date, exclude: str = "", items: list[dict] | None = No
             beats.append(b)
     ep.short_beats = beats
     return ep, dropped
+
+
+def recent_leads(day: date, n: int = 3) -> list[str]:
+    """Who the last `n` saved editions led with (their thumbnail subject), newest first."""
+    files = sorted([f for d in (day - timedelta(days=1), day) for f in SCRIPTS.glob(f"{d.isoformat()}*.json")],
+                   key=lambda f: f.stem, reverse=True)
+    out = []
+    for f in files:
+        try:
+            v = (json.loads(f.read_text()).get("thumbnail_visual") or "").strip()
+        except ValueError:
+            continue
+        if v and v.lower() not in {o.lower() for o in out}:
+            out.append(v)
+        if len(out) == n:
+            break
+    return out

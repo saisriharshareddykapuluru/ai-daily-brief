@@ -1,10 +1,13 @@
-"""Build the YouTube descriptions in code, so every day has the same complete layout:
+"""Build the YouTube descriptions in code, simple and the same every time:
 
     summary
     chapters (clickable timestamps)
-    each story's headline + source link
-    subscribe line, AI disclosure, hashtags
-    image credits (required by the photos' licenses)
+    sources (each story's headline + link)
+    subscribe / AI voice / photo-credits link
+    hashtags
+
+The photo credits (required by the photos' free licences) are on a page in the public repo,
+linked in one line, instead of a long list in every description.
 """
 import re
 from datetime import date
@@ -83,16 +86,6 @@ def tags(ep) -> list[str]:
     return out
 
 
-def keywords_line(ep, today: date) -> str:
-    """First line of the description: what people search for, in plain words."""
-    # a plain sentence, not a list of keywords: YouTube treats keyword lists as spam
-    top = names(ep)[:3]
-    if not top:
-        return ""
-    who = top[0] if len(top) == 1 else ", ".join(top[:-1]) + " and " + top[-1]
-    return f"Today's AI news ({today:%B} {today.day}, {today.year}): the latest from {who}, and what it means."
-
-
 def _hashtags(tags: list[str], lead: list[str] | None = None) -> str:
     # the first three hashtags show above the title, so lead with #AINews and the day's top names
     out = ["#AINews"] + ["#" + re.sub(r"[^A-Za-z0-9]", "", n) for n in (lead or [])[:2]] + ["#AI", "#ArtificialIntelligence"]
@@ -106,20 +99,25 @@ def _hashtags(tags: list[str], lead: list[str] | None = None) -> str:
     return " ".join(out)
 
 
-def _credits(credits: list[str], room: int) -> str:
-    if not credits:
-        return ""
-    full = "\n\nImage credits:\n" + "\n".join(f"- {c}" for c in credits)
-    if len(full) <= room:
-        return full
-    # too long: keep author + licence, drop the long Commons URLs
-    short = "\n\nImage credits (Wikimedia Commons):\n" + "\n".join(
-        f"- {re.sub(r' https?://\S+', '', c)}" for c in credits)
-    return short[:room]
+def credits_page(credits: list[str], title: str, today: date) -> str:
+    """The full photo credits for one edition, kept in the public repo (the description links to it).
+    Most photos are free to use only if the photographer and licence are named; this page does that."""
+    lines = "\n".join(f"- {c}" for c in credits)
+    return (f"# Photo credits: {title}\n\n{config.CHANNEL_NAME}, {today:%B} {today.day}, {today.year}\n\n"
+            f"Photos from Wikimedia Commons and Openverse, used under their free licences:\n\n{lines}\n")
 
 
-def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits: list[str], today: date) -> str:
-    parts = [p for p in (keywords_line(ep, today), _summary(ep.youtube_description)) if p]
+def _footer(credits_url: str) -> str:
+    out = [f"🔔 Subscribe to {config.CHANNEL_NAME}: the biggest AI news, three times a day.",
+           "🤖 Narrated by an AI voice. Facts come from the sources above."]
+    if credits_url:
+        out.append(f"📷 Photo credits: {credits_url}")
+    return "\n".join(out)
+
+
+def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits_url: str, today: date) -> str:
+    """Summary, chapters, sources, a three-line footer and hashtags. Nothing else."""
+    parts = [_summary(ep.youtube_description)]
 
     # YouTube turns these into chapters: first at 0:00, at least 3, each 10+ seconds long
     ch = [(t, name) for t, name in chapters]
@@ -131,21 +129,17 @@ def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits: l
     for i, s in enumerate(ep.stories, 1):
         link = _link(s, items)
         lines.append(f"{i}. {s.headline} ({s.source})" + (f"\n{link}" if link else ""))
-    parts.append("📰 Today's stories and sources\n" + "\n\n".join(lines))
-
-    parts.append(f"🔔 Subscribe to {config.CHANNEL_NAME} for the biggest AI news every day, "
-                 f"in about five minutes.")
-    parts.append("This video uses an AI-generated voice. Every story is summarised from the reporting "
-                 "linked above; check the sources for full details.")
+    parts.append("📰 Sources\n" + "\n".join(lines))
+    parts.append(_footer(credits_url))
     parts.append(_hashtags(ep.tags, names(ep)))
-    text = "\n\n".join(parts)
-    return text + _credits(credits, LIMIT - len(text))
+    return "\n\n".join(p for p in parts if p)[:LIMIT]
 
 
-def short(ep, episode_url: str, credits: list[str]) -> str:
+def short(ep, episode_url: str, credits_url: str) -> str:
     stories = "\n".join(f"• {ep.stories[b.story_index - 1].headline}"
                         for b in ep.short_beats if 0 < b.story_index <= len(ep.stories))
     stories = "\n".join(dict.fromkeys(stories.splitlines()))  # each story once, in order
     text = (f"{ep.short_hook}\n\n{stories}\n\n▶ Full episode with all the sources: {episode_url}\n\n"
-            f"🔔 Subscribe for daily AI news.\n\n#Shorts {_hashtags(ep.tags, names(ep))}")
-    return text + _credits(credits, LIMIT - len(text))
+            + (f"📷 Photo credits: {credits_url}\n\n" if credits_url else "")
+            + f"#Shorts {_hashtags(ep.tags, names(ep))}")
+    return text[:LIMIT]
