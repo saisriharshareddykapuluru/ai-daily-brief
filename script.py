@@ -77,17 +77,23 @@ class Episode(BaseModel):
     outro: str = Field(description=(
         "Spoken sign-off, 25-40 words: ask ONE specific opinion question about the top story for "
         "viewers to answer in the comments, then ask them to like the video and subscribe for the next update"))
-    short_title: str = Field(description="YouTube Shorts title, max 55 characters plus ' #Shorts': the most "
-                             "surprising fact or a curiosity gap, true to the video")
+    short_title: str = Field(description="YouTube Shorts title, max 55 characters plus ' #Shorts': a famous name "
+                             "plus the surprising turn or stakes (e.g. 'Nvidia's CEO Just Warned Congress'), true to the video")
     short_hook: str = Field(description=(
-        "Scroll-stopping first line, 6-12 words, said in the first 3 seconds: a surprising fact with "
-        "a name or number, or a bold true claim. Never 'Welcome', 'Today in AI' or 'Here are'"))
+        "Scroll-stopping first line, 6-12 words, said in the first 2 seconds: the single most surprising "
+        "true fact of the Short's story, with a famous name or a big number, worded so the viewer needs "
+        "the rest to understand it (e.g. 'OpenAI just told its own customers to stop using ChatGPT for this.'). "
+        "Never 'Welcome', 'Today in AI', 'Here are' or a question"))
     short_hook_visual: str
     short_hook_visual_kind: Kind
-    short_beats: list[ShortBeat] = Field(description="4-6 beats covering the 2-3 most shareable stories, in order")
+    short_beats: list[ShortBeat] = Field(description=(
+        "4-6 beats, ALL about the same ONE story (the most shareable of the day), in this order: "
+        "what happened; the detail that makes it surprising; why it matters to ordinary people; "
+        "the twist or what happens next; the show's take in one line"))
     short_cta: str = Field(description=(
-        "10-18 words: ask a quick question to answer in the comments, then 'follow for the next update'. "
-        "Word it so it flows naturally back into the hook when the Short loops"))
+        "10-16 words: one quick yes-or-no or pick-a-side question about the story to answer in the comments, "
+        "then 'follow for AI news three times a day'. Word it so it flows naturally back into the hook "
+        "when the Short loops"))
 
 
 def episode_words(ep: Episode) -> int:
@@ -125,8 +131,12 @@ Keep people watching: every story's first beat opens with its most striking fact
 background. At the end of the second story add one sentence teasing the most surprising story
 still to come, without naming its punchline. No filler phrases ("in other news", "moving on").
 
-The Short: viewers swipe away within 2 seconds unless the hook grabs them. Fast, punchy,
-one idea per beat, every sentence a new fact.
+The Short works like the Shorts that reach millions: ONE story, not a news round-up. Pick the
+day's most shareable story: a famous person or company, a real surprise, and a clear effect on
+ordinary people's jobs, money, phones or privacy. Viewers swipe away within 2 seconds unless the
+hook grabs them, so the hook opens a question that only the rest of the Short answers, and the
+answer comes in the last beats, never in the first. Fast, punchy, one idea per beat, every
+sentence moves the story forward, plain words a 14-year-old understands, no warm-up sentences.
 
 YouTube monetization rules (the channel must stay eligible for ads):
 - Original work: write every sentence in your own words. Never copy or closely paraphrase a
@@ -210,7 +220,7 @@ def _prompt(items, today, n):
         f"LENGTH (required): the main episode is {EPISODE_MIN_WORDS / 150:.1f}+ minutes. "
         f"Whole episode (intro + stories + outro) at least {EPISODE_MIN_WORDS} words.\n"
         f"The vertical Short runs 35-45 seconds: hook + short_beats + cta together "
-        f"{SHORT_MIN_WORDS + 5}-{SHORT_MAX_WORDS - 5} words, covering the 2-3 most shareable stories.\n"
+        f"{SHORT_MIN_WORDS + 5}-{SHORT_MAX_WORDS - 5} words, all about ONE story: the most shareable one, not necessarily the episode's lead.\n"
         f"Set each story's link to its article URL exactly as given. youtube_description is only the 3-4 "
         f"sentence summary (the links, chapters and hashtags are added automatically)."
     )
