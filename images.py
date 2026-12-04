@@ -69,7 +69,9 @@ def _commons_info(c, params: dict) -> list[dict]:
         if "imageinfo" not in p:
             continue
         ii = p["imageinfo"][0]
-        meta = ii.get("extmetadata", {})
+        meta = ii.get("extmetadata") or {}
+        if not isinstance(meta, dict):  # Commons sometimes sends [] instead of {} for files without metadata
+            continue
         lic = meta.get("LicenseShortName", {}).get("value", "")
         if not _license_ok(lic):
             continue
@@ -288,7 +290,7 @@ def find(subject: str, kind: str, dest: Path, want: int = 3) -> list[dict]:
                     # newest logo first (file names often carry the year it was introduced)
                     logos.sort(key=lambda f: max(map(int, re.findall(r"20[1-3]\d", f["title"])), default=0), reverse=True)
                     logos = logos[:1]
-        except (httpx.HTTPError, ValueError) as e:
+        except Exception as e:  # a photo search problem must never stop the video
             print(f"    ! photo search failed for {subject}: {e}")
 
         # the Wikipedia portrait is the surest match, but don't open with it every time
