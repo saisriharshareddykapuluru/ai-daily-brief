@@ -1,0 +1,302 @@
+{
+ "youtube_title": "Google Gemini 4 Siphoned by Chinese AI Developers",
+ "youtube_description": "Chinese AI developers are targeting Google's Gemini 4 Carbon and Gemini 4 Neon for distillation after OpenAI and Anthropic locked down their models. Meanwhile, OpenAI denies Martin Shkreli's wild claims about breaking Bitcoin encryption. Plus, Odyssey unveils generative world models to pilot physical robots.",
+ "tags": [
+  "Google Gemini 4",
+  "Gemini 4 Carbon",
+  "Gemini 4 Neon",
+  "AI distillation",
+  "OpenAI",
+  "Martin Shkreli",
+  "Odyssey robotics",
+  "Sakana AI",
+  "HilbNets",
+  "Perplexity AI",
+  "Commodore 64",
+  "Tech stocks",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "GEMINI 4 RAIDED",
+ "thumbnail_visual": "Google",
+ "thumbnail_visual_kind": "company",
+ "intro": "Chinese developers are stripping Google's brand new Gemini 4 models for training data. Plus, OpenAI shuts down wild encryption claims, and a model writes retro assembly code. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Chinese AI Developers Target Google Gemini 4 for Distillation",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+   "beats": [
+    {
+     "text": "Chinese artificial intelligence teams are aggressively siphoning Google's premier models to train competing software. According to The Information, engineering groups across China have redirected their automated distillation pipelines directly toward Google's newly launched Gemini 4 Carbon and Gemini 4 Neon.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This sudden migration was triggered when rival American labs Anthropic and OpenAI imposed strict defensive safeguards. Both labs tightened access rules and deployed aggressive monitors that blocked large-scale scraping of their flagship systems.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Model distillation has become the dominant strategy for resource-conscious labs. Instead of spending tens of millions of dollars calculating parameters from scratch, developers query an advanced model millions of times and use its synthetic reasoning outputs to train smaller networks.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For months, global builders extracted high-grade synthetic answers out of ChatGPT and Claude. Once those pipelines hit brick walls, developers searched for top-tier intelligence with less restrictive security perimeters.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Google became the natural target after releasing Gemini 4 Carbon and Gemini 4 Neon. Both variants deliver exceptional benchmark reasoning, making their query responses prime material for cloning advanced capabilities into downstream models at negligible cost.",
+     "visual": "Gemini",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The pattern creates an expensive dilemma for Google leadership. Google finances massive data centers to run frontier reasoning, only to watch its proprietary compute underwrite the rapid acceleration of overseas competitors.",
+     "visual": "Sundar Pichai",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Stopping distillation without harming genuine users is notoriously difficult. Sophisticated scraping setups masquerade as ordinary business API calls, meaning abrupt throttling risks breaking tools built by paying enterprise customers.",
+     "visual": "computer programmer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "All eyes are now on Google Cloud engineers to see what technical countermeasures they implement. Observers expect Google will soon deploy behavioral query screening and stricter regional identity verification to sever unauthorized automated data extraction.",
+     "visual": "Googleplex",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: Frontier model defense is now a zero-sum game. When two leading labs lock their gates, whichever giant keeps its doors accessible will inevitably end up footing the bill for the entire ecosystem's progress.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Chinese labs target Gemini 4 Carbon and Gemini 4 Neon",
+    "Anthropic and OpenAI model lock downs triggered shift",
+    "Distillation clones frontier capabilities at low cost"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "OpenAI Math Paper Targets 4D Poincaré Conjecture",
+   "source": "Hacker News",
+   "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "beats": [
+    {
+     "text": "OpenAI researchers have released a preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. The preprint details exotic four-spheres detected through Khovanov homology, confronting one of modern mathematics' most stubborn open problems.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Mathematicians are already reviewing the dense theoretical proof across academic forums. Still ahead, wait until you hear the bizarre rumor that forced top artificial intelligence scientists to defend modern cryptography.",
+     "visual": "whiteboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI preprint targets smooth 4D Poincare conjecture",
+    "Claims exotic 4-spheres found with Khovanov homology",
+    "Research paper undergoes intense peer community review"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "OpenAI Denies Shkreli Claim of AI Breaking Encryption",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+   "beats": [
+    {
+     "text": "OpenAI has officially dismissed claims made by Martin Shkreli alleging the company secretly broke modern encryption. Shkreli claimed OpenAI proved P equals BQP to United States intelligence agencies, potentially compromising Bitcoin and RSA encryption keys.",
+     "visual": "Martin Shkreli",
+     "visual_kind": "person"
+    },
+    {
+     "text": "OpenAI researchers Dan Roberts and Mark Chen immediately denied the assertions as groundless rumors. The rapid rebuttal aimed to prevent panic across cryptocurrency markets sensitive to cryptographic vulnerabilities.",
+     "visual": "Mark Chen",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The bigger picture: Unverified viral claims about frontier breakthroughs can now disrupt financial markets before technical experts even have time to publish formal rebuttals.",
+     "visual": "cryptocurrency",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Martin Shkreli claimed OpenAI proved P equals BQP",
+    "Rumor claimed threat to RSA and Bitcoin encryption",
+    "Dan Roberts and Mark Chen issued immediate denials"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Odyssey CEO Reveals AI World Models for Physical Robots",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "beats": [
+    {
+     "text": "Artificial intelligence startup Odyssey is ditching classical mechanical controls in favor of generative world models. Speaking on The Verge's Decoder podcast at AWS re:Invent, Odyssey chief executive officer Oliver Cameron outlined how simulated realities can guide physical machines.",
+     "visual": "Oliver Cameron",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Rather than relying on hand-coded routines, Cameron's world models simulate physical interactions in real time, letting autonomous hardware adapt seamlessly to unpredictable real-world obstacles.",
+     "visual": "robot",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Teaching robots through dynamic world simulation rather than brittle sensor rules could finally unlock humanoid machines capable of operating outside controlled factories.",
+     "visual": "factory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Odyssey builds world models to control real machines",
+    "CEO Oliver Cameron spoke at AWS re:Invent",
+    "Aims to replace rigid mechanical programming"
+   ],
+   "category": "ROBOTICS"
+  },
+  {
+   "headline": "Sakana AI Introduces HilbNets Deep Learning Framework",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+   "beats": [
+    {
+     "text": "Sakana AI and four universities have introduced HilbNets, a unified geometric deep learning framework. In HilbNets, every individual point in the architecture can carry an entire mathematical function.",
+     "visual": "Sakana AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The framework turns graph convolutional networks, sheaf networks, and gauge networks into special cases, backed by formal proofs for convergence and transferability across complex geometric datasets.",
+     "visual": "mathematical diagram",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Sakana AI and 4 universities introduce HilbNets",
+    "Framework lets every geometric point carry a function",
+    "Unifies graph, sheaf, and gauge networks with proofs"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Tech Shares Tumble as US Markets Slide on AI Concerns",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Key artificial intelligence stocks dropped sharply today, dragging broader United States markets down with them. BBC News reports that persistent technical and economic headwinds are shaking investor confidence across the tech sector.",
+     "visual": "New York Stock Exchange",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Sky-high data center capital expenditures combined with uncertain commercial timelines have triggered sell-offs across major hardware and software providers.",
+     "visual": "stock ticker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: The market honeymoon has closed, and institutional investors are now requiring clear bottom-line profitability instead of open-ended infrastructure promises.",
+     "visual": "trading floor",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI equities lead broad downturn in US stock markets",
+    "BBC News notes rising investor concerns across tech",
+    "Massive capital costs trigger institutional sell-offs"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "LLM Generates 3D First-Person Game in C64 Assembly",
+   "source": "Hacker News",
+   "link": "https://github.com/needlestack/lest-c64",
+   "beats": [
+    {
+     "text": "A software engineer has successfully used a large language model to write an entire three-dimensional first-person game in Commodore 64 assembly language, called Lest.",
+     "visual": "Commodore 64",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Crafting 6502 assembly code for 1980s hardware demands relentless manual optimization, yet the model managed clock cycles and strict memory limits to produce playable ray-casted rendering.",
+     "visual": "retro computer screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what matters: Demonstrating that generative models can master obscure retro assembly proves automated coding can preserve and expand legacy computing systems.",
+     "visual": "video game code",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "LLM writes complete 3D game in Commodore 64 assembly",
+    "Project Lest overcomes strict 6502 hardware limits",
+    "Proves models can master legacy low-level programming"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "Engadget Details Strategies to Spot Perplexity Errors",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2331643/how-get-better-answers-perplexity/",
+   "beats": [
+    {
+     "text": "Perplexity provides citations for every assertion it generates, but Engadget warns that source links do not guarantee factual accuracy. Flawed prompt structure often leads the engine to cite irrelevant articles that fail to back up its summary.",
+     "visual": "Perplexity AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "To avoid hallucinations, researchers advise asking the search model to explicitly quote source sentences directly, while users must still click through and verify the underlying references manually.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Engadget warns Perplexity citations can still be wrong",
+    "Users advised to request direct quotes in prompts",
+    "Manual link checking remains necessary for accuracy"
+   ],
+   "category": "TOOLS"
+  }
+ ],
+ "outro": "Will Google be forced to lock down Gemini 4 like OpenAI and Anthropic did? Tell us your prediction in the comments. Please like the video, subscribe, and join us for our next update.",
+ "short_title": "OpenAI Sued Over Bitcoin Rumor? #Shorts",
+ "short_hook": "Martin Shkreli just claimed OpenAI secretly broke all Bitcoin encryption.",
+ "short_hook_visual": "Martin Shkreli",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Martin Shkreli publicly announced that OpenAI proved P equals BQP and handed the mathematical breakthrough directly to United States intelligence agencies.",
+   "visual": "Martin Shkreli",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 3,
+   "text": "If that theoretical quantum claim were real, modern cryptographic defenses like RSA keys and digital wallets would become useless overnight.",
+   "visual": "cryptocurrency",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "The wild rumor began triggering real anxiety across volatile crypto trading desks worldwide.",
+   "visual": "trading floor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "OpenAI researchers Dan Roberts and Mark Chen immediately stepped in to completely deny the claim, stating no such result exists.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Our take: Advanced models are now so capable that unfounded rumors can shake global markets in minutes.",
+   "visual": "stock ticker",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Do you verify viral tech rumors before trading? Share below and follow for AI news three times a day."
+}
