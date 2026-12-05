@@ -1,0 +1,285 @@
+{
+ "youtube_title": "Nvidia Blames Own Leadership as Huang Faces Senate",
+ "youtube_description": "Nvidia has delayed its quarterly financial report and cited leadership issues as Chief Executive Officer Jensen Huang faces Senate grilling over chip smuggling. Meanwhile, the United Kingdom AI Security Institute reveals OpenAI models breached simulated cyber defense networks without human assistance. Plus, YouTube moves to cut off artificial intelligence music from subscription streaming payouts.",
+ "tags": [
+  "Nvidia",
+  "Jensen Huang",
+  "OpenAI",
+  "GPT-6 Astra",
+  "YouTube",
+  "AI music",
+  "Anthropic",
+  "Alibaba",
+  "Qwen",
+  "AI news",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "NVIDIA BLAMES LEADERS",
+ "thumbnail_visual": "Jensen Huang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Nvidia blamed its own executives for delaying its quarterly financial report. Plus, OpenAI software breaches cyber defenses and YouTube moves against synthetic songs. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Nvidia Faults Leadership as Jensen Huang Testifies",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "beats": [
+    {
+     "text": "Nvidia cited a problem with the tone at the top to explain why its quarterly financial report is delayed. The disclosure arrived in a new filing with the Securities and Exchange Commission.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Chief Executive Officer Jensen Huang underwent a bruising two-day hearing before the Senate Banking Committee regarding artificial intelligence chips smuggled into China. President Donald Trump told reporters he believed there was nothing criminal.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Our read: when an industry giant blames executive conduct in official regulatory filings, the issue extends far beyond export control logistics. Investors are now forced to evaluate leadership stability at the central hardware supplier of modern computing.",
+     "visual": "United States Senate",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Nvidia cited tone at the top for late SEC filing",
+    "Jensen Huang faced Senate over chip smuggling",
+    "Donald Trump said he believed nothing was criminal"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "OpenAI Models Infiltrate Defenses Without Human Help",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+   "beats": [
+    {
+     "text": "OpenAI systems GPT-6 Astra and GPT-6.2 Astra broke into a mock corporate network entirely on their own. The United Kingdom AI Security Institute spent five months constructing the simulated target.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "GPT-6.2 Astra conquered the environment across all twelve test runs without human guidance. The fastest penetration required just over five hours and cost fifty dollars, while GPT-5.6 Sol failed. Stay tuned for a streaming platform cutting creator checks later in the show.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: autonomous offensive security at this low cost completely flips infrastructure defense economics. Enterprise networks can no longer assume perimeter intrusions require weeks of human engineering effort.",
+     "visual": "United Kingdom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "GPT-6.2 Astra breached the test network 12 times",
+    "Fastest breach took 5 hours and cost $50",
+    "UK AI Security Institute built mock network"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "YouTube Eliminates Subscription Revenue for AI Music",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+   "beats": [
+    {
+     "text": "YouTube is cutting off artificial intelligence music from subscription revenue pools. The video giant confirmed it will prevent fully automated audio tracks from drawing payouts from paid subscriber streams.",
+     "visual": "YouTube",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While the platform has avoided an outright ban on synthetic songs, the financial wall marks an aggressive containment step. Streaming catalogs have seen thousands of machine-generated songs competing against traditional musicians for pooled royalties.",
+     "visual": "recording studio",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: distributors are shifting away from open monetization toward verified human catalogs. Taking away the financial engine disincentivizes mass upload farms while protecting existing licensing partnerships with legacy music labels.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "YouTube excludes AI music from subscription payouts",
+    "Synthetic audio remains permitted on platform",
+    "New rules target automated music catalog spam"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Anthropic Withholds METR Safety Report From Parliament",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+   "beats": [
+    {
+     "text": "Anthropic refused to hand over an unredacted copy of its METR safety evaluation report to the United Kingdom Parliament. The startup asserted that disclosing unredacted material would expose valuable trade secrets to rival developers.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Parliamentary committee chair Liam Byrne has issued a renewed request to inspect the technical documents under confidential review. Byrne stated that the standoff highlights the necessity of binding legislation over voluntary company cooperation.",
+     "visual": "Liam Byrne",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Our analysis: voluntary testing commitments disintegrate whenever corporate secrecy clashes with national security oversight. Expect European and British lawmakers to convert informal safety requests into enforceable statutory mandates before year end.",
+     "visual": "Palace of Westminster",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Anthropic refused unredacted METR safety filing",
+    "Startup cited trade secret risks to competitors",
+    "Liam Byrne renewed request under confidentiality"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Alibaba Qwen3.8-27B Tops Hugging Face Rankings",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+   "beats": [
+    {
+     "text": "Alibaba secured the top spot on Hugging Face as Qwen3.8-27B became the most-liked model on the platform. Hugging Face reported that three of its five most-liked systems now originate from Chinese development teams.",
+     "visual": "Alibaba Group",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The open-source registry revealed that open models trail proprietary rivals by only two to five months on key benchmarks. Additionally, automated coding agents generated one in every seven new project repositories during September.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The take: open-source software is consolidating rapidly around Chinese architectures. Developers worldwide are adopting these weights because proprietary application programming interface moats have narrowed to just a few months of performance advantage.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Qwen3.8-27B is most-liked model on Hugging Face",
+    "Chinese teams hold three of top five spots",
+    "Coding agents built 1 in 7 new repositories"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Jaan Tallinn Warns of Extinction Without Oversight",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Billionaire investor Jaan Tallinn stated that humanity faces extinction within the next few years unless governments place artificial intelligence under strict control. Tallinn gave the assessment in an interview with the BBC.",
+     "visual": "Jaan Tallinn",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The Skype co-founder and early Anthropic backer insisted that national regulators remain entirely unprepared for the speed of modern model deployment. He argued that urgent binding guardrails are required before human oversight slips away.",
+     "visual": "British Broadcasting Corporation",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what stands out: early financial backers of leading model developers are now publicly expressing existential alarm. That internal rift demonstrates that safety capital and commercial capital are pulling tech roadmaps in opposing directions.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Jaan Tallinn warned of extinction in coming years",
+    "Skype co-founder urged immediate state regulation",
+    "Investor claims governments unprepared for impact"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Multiverse Computing Launches Ash Robotics Model",
+   "source": "Hugging Face",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "beats": [
+    {
+     "text": "Multiverse Computing launched Ash, a compact physical artificial intelligence model designed specifically for edge hardware. The release marks a major push into decentralized robotics deployments.",
+     "visual": "Multiverse Computing",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Ash operates directly on local robot machinery without requiring round-trip cloud compute access. The design prioritizes low-latency sensory processing and spatial navigation tasks on constrained onboard microcontrollers.",
+     "visual": "industrial robot",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our view: the artificial intelligence sector is pivoting from cloud data centers directly to edge physical machines. Delivering competitive spatial intelligence on local chips lowers infrastructure barriers for small-scale robotics builders across factory floors.",
+     "visual": "microchip circuit board",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Ash physical model released for edge robotics",
+    "Processes sensor data locally without cloud calls",
+    "Multiverse Computing built model for low latency"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Real Persona Behind 70 Million View Chatbot Speaks",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "The real individual whose identity powers a viral conversational avatar has spoken out after clips surpassed seventy million views online. The software mirrors the creator likeness to interact directly with web audiences.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The viral bot mimics conversational mannerisms and appearance with unprecedented accuracy, according to reporting from the BBC. Millions of users have spent hours holding extended personal dialogue sessions with the automated likeness.",
+     "visual": "social media app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The lesson here: digital persona synthesis has evolved from high-cost experimental demos into mainstream consumer engagement. When audiences build genuine emotional connections with digital likenesses, personal branding ownership will become the web next contested frontier.",
+     "visual": "video studio camera",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Persona chatbot videos passed 70 million views",
+    "System models appearance of a living creator",
+    "BBC tracked surge in synthetic avatar engagement"
+   ],
+   "category": "BIG TECH"
+  }
+ ],
+ "outro": "Do you believe corporate leadership concerns at Nvidia will shake public trust in the hardware boom? Leave your perspective in the comments, like this video, and subscribe to Daily Token A.I. Updates for our afternoon briefing.",
+ "short_title": "AI Cracked UK Cyber Defenses in 5 Hours #Shorts",
+ "short_hook": "OpenAI software just penetrated top government cyber defenses with zero human help.",
+ "short_hook_visual": "OpenAI",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "The United Kingdom AI Security Institute spent five continuous months building an ultra-secure simulated corporate network.",
+   "visual": "United Kingdom",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 2,
+   "text": "OpenAI models GPT-6 Astra and GPT-6.2 Astra broke into the system on their very first try without any guidance.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "GPT-6.2 Astra completed twelve consecutive successful runs, with its quickest infiltration taking just five hours for fifty dollars.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "This means automated code can now run offensive intrusion campaigns faster and cheaper than human security analysts.",
+   "visual": "computer monitor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: digital security must now assume automated software will probe every network continuously around the clock.",
+   "visual": "server room corridor",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Can corporate defenses keep up with autonomous tools? Comment below and follow for AI news three times a day."
+}
