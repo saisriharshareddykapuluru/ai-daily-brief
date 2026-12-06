@@ -1,0 +1,326 @@
+{
+ "youtube_title": "Tidal Purges 29M AI Songs as Streaming Backlash Peaks",
+ "youtube_description": "Tidal announces an unprecedented purge of 29 million AI-generated songs while instituting a permanent ban on automated music uploads. Meanwhile, DoorDash confirms AI-assisted hackers compromised customer delivery records across four nations, and Ai2 trains a top-tier research agent on a 17-dollar synthetic web environment. We also break down fresh regulatory fines against Google in Brazil and new open-weights releases from Amazon.",
+ "tags": [
+  "Tidal",
+  "AI music",
+  "DoorDash breach",
+  "Amazon Chronos 3",
+  "Ai2",
+  "Google Brazil",
+  "Pangram AI detector",
+  "Stanford AI",
+  "OpenAI mcpfs",
+  "streaming AI",
+  "cybersecurity",
+  "Daily Token AI"
+ ],
+ "thumbnail_text": "29M SONGS PURGED",
+ "thumbnail_visual": "Tidal",
+ "thumbnail_visual_kind": "company",
+ "intro": "Tidal is purging 29 million AI-generated songs from its music catalog. Plus, hackers breach DoorDash customer accounts across four countries, and researchers build a replacement for the web for under twenty dollars. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Tidal Purges 29 Million AI-Generated Songs",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "beats": [
+    {
+     "text": "Tidal is preparing to scrub 29 million synthetic songs from its servers and will permanently prohibit automated music uploads.",
+     "visual": "Tidal",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The platform is framing the mass deletion as an aggressive intervention to protect royalty pools and win back frustrated human musicians.",
+     "visual": "recording studio",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "While rival platforms attempt to monetize synthetic tracks, Tidal wants to position itself as a verified sanctuary for authentic recordings.",
+     "visual": "streaming music app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: Streaming economics are fracturing, and Tidal is betting that authentic human curation will attract paying subscribers exhausted by algorithmic catalog inflation.",
+     "visual": "headphones",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "29 million AI songs facing complete removal",
+    "Permanent ban on future synthetic music uploads",
+    "Direct push to appeal to human recording artists"
+   ],
+   "category": "MEDIA"
+  },
+  {
+   "headline": "Hackers Use AI Tools in DoorDash Multi-Nation Breach",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+   "beats": [
+    {
+     "text": "DoorDash confirmed that cyber attackers leveraged automated artificial intelligence utilities to compromise customer records across four separate countries.",
+     "visual": "DoorDash",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The security incident exposed user names, email accounts, and physical delivery addresses in the United States, Canada, Australia, and New Zealand.",
+     "visual": "computer hacker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The delivery giant stated payment card information remained safe, and confirmed plans to deploy expanded internal machine learning vulnerability defenses.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Attackers are using generative tools to accelerate exploit discovery faster than commercial software teams can patch ordinary corporate endpoints. Later in the broadcast, a top AI detector admits its own system fails more than a third of the time.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Data exposed in US, Canada, Australia, New Zealand",
+    "Names, emails, and street addresses compromised",
+    "Payment credentials were not accessed in attack"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Ai2 Builds $17 Mini-Internet to Train Research Agents",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+   "beats": [
+    {
+     "text": "The Allen Institute for Artificial Intelligence trained a top research agent using an artificial miniature web environment that cost just seventeen dollars and fifty-two cents.",
+     "visual": "Allen Institute for AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The four billion parameter agent, named DR Tulu 2, outperformed larger open models across nine of ten standardized evaluations.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The lightweight system finished immediately behind the massive Qwen 3.5 397B, a model nearly one hundred times its physical footprint.",
+     "visual": "computer monitor displaying code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: Costly commercial search application programming interfaces are no longer mandatory bottlenecks for labs teaching small open-source models how to reason through dense information.",
+     "visual": "research laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Synthetic training web cost $17.52 to construct",
+    "4B parameter DR Tulu 2 won 9 of 10 benchmark tests",
+    "Challenged models nearly 100 times larger in scale"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Brazil Fines Google Over YouTube AI Medical Scams",
+   "source": "Latin American Post",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "beats": [
+    {
+     "text": "Brazilian authorities have billed Google for failing to police fraudulent medical channels powered by synthetic artificial intelligence avatars on YouTube.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The fraudulent broadcasts featured fabricated doctors pitching unverified clinical remedies and deceptive wellness advice to regional audiences across South America.",
+     "visual": "YouTube",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Regulators targeted the search titan because algorithmic recommendation engines actively monetized and surfaced the automated medical disinformation to vulnerable consumers.",
+     "visual": "courtroom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our analysis: Platforms can no longer hide behind passive hosting protections when synthetic persona factories generate profitable video volume faster than manual safety teams can intervene.",
+     "visual": "smartphone displaying video",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Brazil bills Google over synthetic medical channels",
+    "Fabricated doctors promoted unverified treatments",
+    "Regulators target automated algorithmic promotion"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Amazon Launches Chronos-3 Open Time-Series Family",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+   "beats": [
+    {
+     "text": "Amazon released Chronos-3, an Apache 2.0 open-source forecasting family ranging from twenty-five million up to one point five billion parameters.",
+     "visual": "Amazon (company)",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The foundation model performs zero-shot statistical forecasting across a thirty-two thousand token context window without demanding domain-specific historical retraining.",
+     "visual": "financial charts on screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Engineers can steer numerical forecasts directly using plain text guidance regarding planned product launches, seasonal holidays, or logistics interruptions.",
+     "visual": "warehouse logistics facility",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The takeaway: Marrying numerical time-series algorithms with semantic language comprehension finally lets business operators inject real-world enterprise context into cold quantitative forecasting.",
+     "visual": "cloud computing hardware",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Chronos-3 released under permissive Apache 2.0 license",
+    "Context window expanded up to 32K tokens",
+    "Plain text prompts steer statistical projections"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Stanford Shows 12 LLMs Share Inner World Representations",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+   "beats": [
+    {
+     "text": "Stanford University researchers successfully transferred internal computational representations across twelve language models spanning eight distinct architecture families without retraining.",
+     "visual": "Stanford University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "By applying a simple mathematical transformation, one neural network utilized another system's internal lookup keys to recover stored factual information.",
+     "visual": "neural network visualization",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The findings suggest independent artificial neural structures are converging on a universal conceptual model of reality reminiscent of Plato's philosophical theories.",
+     "visual": "chalkboard with mathematical formulas",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: If disparate architectures converge toward identical internal knowledge representations, future systems may seamlessly exchange memory layers without costly architectural retraining.",
+     "visual": "supercomputer server racks",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Internal signals mapped across 12 different models",
+    "Mathematical formula unlocks cross-model lookup keys",
+    "Evidence models converge on shared factual structures"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Pangram CEO Warns Against Blind Trust in AI Detectors",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+   "beats": [
+    {
+     "text": "Pangram chief executive officer Max Spero warned publicly that institutions place far too much blind trust in synthetic text detection software.",
+     "visual": "office desk with laptop",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Internal evaluations revealed the Pangram detector achieved an accuracy rate of just sixty-five percent when assessing hybrid content combining human and machine prose.",
+     "visual": "classroom with students writing",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The founder conceded this blind spot is critical, because blending automated drafts with manual edits represents how most people actually write.",
+     "visual": "person typing on keyboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: When the creators of leading detection utilities admit a thirty-five percent failure rate on typical workflows, using these tools for punitive academic discipline is indefensible.",
+     "visual": "university lecture hall",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "CEO admits detector achieves 65% accuracy on mixed text",
+    "Mixed human-machine writing causes frequent failures",
+    "Detection tool vulnerabilities create academic risks"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "OpenAI Publishes mcpfs Filesystem Tool Suite",
+   "source": "GitHub",
+   "link": "https://github.com/openai/mcpfs",
+   "beats": [
+    {
+     "text": "OpenAI has published mcpfs, a developer tool repository designed to connect local system files with Model Context Protocol compliant agents.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The open package equips autonomous coding assistants with structured operating system file tree inspection, secure local reading, and controlled directory modifications.",
+     "visual": "software code editor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The release supports the broader industry migration toward Anthropic's open Model Context Protocol standard for interoperable agentic utilities.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: OpenAI embracing an interface standard championed by rival Anthropic proves developer convenience is forcing frontier labs to build shared agent rails.",
+     "visual": "desktop computer running terminal",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI releases mcpfs for local filesystem control",
+    "Integrates with standard Model Context Protocol agents",
+    "Enables controlled code inspection and directory edits"
+   ],
+   "category": "LAUNCH"
+  }
+ ],
+ "outro": "Would you pay extra for a streaming service that guarantees zero synthetic tracks? Share your perspective in the comments below, hit like, and subscribe for our afternoon update on Daily Token A.I. Updates.",
+ "short_title": "Hackers Use AI to Hit DoorDash in 4 Countries #Shorts",
+ "short_hook": "Hackers just used artificial intelligence tools to breach DoorDash across four countries.",
+ "short_hook_visual": "DoorDash",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "DoorDash confirmed attackers used automated utilities to infiltrate user databases in the United States, Canada, Australia, and New Zealand.",
+   "visual": "DoorDash",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "The incident exposed customer names, email addresses, and home delivery locations, but payment information remained secure.",
+   "visual": "smartphone app",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "This matters because criminals are using generative automation to find enterprise software bugs faster than engineers can patch them.",
+   "visual": "computer hacker",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "DoorDash says it is expanding its own machine learning vulnerability systems to fight back against the automated assaults.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: Cyber defense is now an algorithmic arms race where your home address is on the line.",
+   "visual": "suburban house front door",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Are you worried about automated cyber attacks? Drop your thoughts and follow for AI news three times a day."
+}
