@@ -1,0 +1,326 @@
+{
+ "youtube_title": "Nvidia's Secret Beijing Deal Helped DeepSeek Catch Up",
+ "youtube_description": "A newly revealed agreement between Nvidia and Chinese regulators allowed DeepSeek to train frontier artificial intelligence models in 2024. Meanwhile, American employers attributed nearly twenty-one thousand layoffs to automation in November despite broader economic headwinds. Plus, New York City public schools disabled automated search summaries across district devices to protect student research.",
+ "tags": [
+  "Nvidia",
+  "DeepSeek",
+  "artificial intelligence",
+  "Google",
+  "Suno",
+  "Vitalik Buterin",
+  "RMIT University",
+  "AI layoffs",
+  "tech news",
+  "machine learning",
+  "AI ethics",
+  "education tech"
+ ],
+ "thumbnail_text": "BEIJING DEAL EXPOSED",
+ "thumbnail_visual": "Nvidia",
+ "thumbnail_visual_kind": "company",
+ "intro": "A secret Nvidia deal with Beijing helped DeepSeek build frontier models. Plus, US employers blame twenty-one thousand layoffs on automation, and New York schools ban search bots. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Google and Kaggle Launch AI Evaluation Intensive Course",
+   "source": "Google AI",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "beats": [
+    {
+     "text": "Number 8: Google and Kaggle have announced a new AI Evaluation Intensive course scheduled for January 2027. The program trains developers to rigorously measure machine learning performance.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google is opening the curriculum to help engineers identify hidden failures, benchmark automated tools, and verify complex outputs before systems reach users.",
+     "visual": "Kaggle",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: building models has become routine, but standard testing remains one of the hardest bottlenecks in production.",
+     "visual": "computer programming",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: standard benchmarks are no longer enough for enterprise reliability. Today, engineers who master rigorous testing win, while sloppy deployments lose.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Google and Kaggle launch course for January 2027",
+    "Engineers learn to stress test models before release",
+    "Rigorous testing addresses production bottlenecks"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Suno Introduces New Tag to Redefine AI-Generated Music",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "beats": [
+    {
+     "text": "Number 7: music generation platform Suno is rolling out a brand new label intended to redefine how the public identifies synthetic songs.",
+     "visual": "Suno",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Curiously, the new tag does not actually guarantee that a track had minimal or zero automated input during production.",
+     "visual": "recording studio",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: generative music services want to normalize synthetic audio without scary warning labels that deter mainstream audiences. Today, streaming platforms win, while catalog transparency loses.",
+     "visual": "audio mixing console",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Still ahead on the countdown: a quiet international agreement that handed one overseas lab an unexpected technological edge.",
+     "visual": "DeepSeek",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Suno rolls out new label to identify synthetic tracks",
+    "Label does not guarantee track had minimal AI use",
+    "Platforms aim to normalize automated music"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Vitalik Buterin Breaks Down AI Sub-N-Log-N Math",
+   "source": "Hacker News",
+   "link": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "beats": [
+    {
+     "text": "Number 6: Ethereum co-founder Vitalik Buterin has published a detailed analysis examining sub-n-log-n multiplication algorithms discovered by modern artificial intelligence.",
+     "visual": "Vitalik Buterin",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Buterin explored how automated systems uncover unconventional mathematical structures that deviate sharply from how human theorists historically approached complex multiplication problems.",
+     "visual": "blackboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "These machine discoveries generate functional results, but human researchers still face the challenging task of reverse-engineering why the formulas actually hold up.",
+     "visual": "mathematics classroom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: we are entering an era where machines invent fundamental algorithms that humans can only verify after the fact. Today, automated mathematics wins, while traditional textbook theory loses.",
+     "visual": "supercomputer",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Vitalik analyzes sub-n-log-n multiplication formulas",
+    "AI discovers unconventional mathematical structures",
+    "Human researchers decode formulas after discovery"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "RMIT Sans AI Font Scrambles Web Text for Scrapers",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+   "beats": [
+    {
+     "text": "Number 5: researchers at Australia's RMIT University have created Sans AI, a custom font designed to stop web scrapers cold.",
+     "visual": "RMIT University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Using a dedicated Chrome extension, the tool randomly swaps the underlying code of each letter, feeding automated scrapers total gibberish while human readers see normal characters.",
+     "visual": "Google Chrome",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The university notes the defensive technique cannot block text captured inside screenshots, leaving visual optical character recognition scrapers free to read it.",
+     "visual": "computer monitor",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: text-layer scrambling is an ingenious speed bump, but multimodal models will quickly render code tricks obsolete. Today, human website readers win, while simple scraper bots lose.",
+     "visual": "web browser",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "RMIT University creates Sans AI font against scrapers",
+    "Chrome extension swaps underlying letter codes",
+    "Text inside screenshots remains vulnerable to OCR"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "58% of Gen Z Frontline Workers Plan to Quit Over AI",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/tech/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+   "beats": [
+    {
+     "text": "Number 4: a new workplace intelligence survey from UKG reveals fifty-eight percent of Generation Z frontline workers plan to quit their jobs over artificial intelligence frustrations.",
+     "visual": "warehouse worker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Younger staff report that poorly deployed tools create extra busywork and technical headaches rather than solving day-to-day operational pain points.",
+     "visual": "retail store",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Workplace experts warn that careless rollouts could spark a broad workforce departure unless leadership implements solutions addressing genuine frontline needs.",
+     "visual": "corporate office",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: executives view automation as a magic productivity button, but dumping half-baked software on frontline employees destroys morale. Today, frustrated staff speaking out win, while reckless corporate IT rollouts lose.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "UKG survey finds 58% of Gen Z staff plan to quit",
+    "Frontline workers report AI tools cause extra busywork",
+    "Careless rollouts risk triggering a workforce exodus"
+   ],
+   "category": "WORKFORCE"
+  },
+  {
+   "headline": "NYC Public Schools Turn Off AI Features in Google Search",
+   "source": "Hacker News",
+   "link": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "beats": [
+    {
+     "text": "Number 3: New York City public schools have officially disabled artificial intelligence features inside Google Search across district systems.",
+     "visual": "New York City",
+     "visual_kind": "place"
+    },
+    {
+     "text": "District leaders declared they are taking a firm stand against unvetted generative summaries in classrooms to protect student learning and curriculum accuracy.",
+     "visual": "school classroom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The move follows mounting educator complaints that automated overviews deliver hallucinations directly to students conducting standard school research.",
+     "visual": "student studying with laptop",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: school districts are pushing back against big tech treating classroom search tools as experimental testing grounds. Today, district administrators protecting student classrooms win, while forced automated search summaries lose.",
+     "visual": "Google Search",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "NYC public schools shut off Google Search AI features",
+    "Educators act against generative search summaries",
+    "Districts push back against experimental school tech"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "US Companies Blame AI for Nearly 21,000 Job Cuts",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+   "beats": [
+    {
+     "text": "Number 2: American employers cited artificial intelligence for nearly twenty-one thousand planned layoffs in November 2026, leaping from just twelve hundred sixty-five cuts in October according to Challenger, Gray & Christmas.",
+     "visual": "office building",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Yet overall economic conditions remain the primary driver of corporate downsizing across the United States.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "A late 2025 survey previously uncovered that fifty-nine percent of human resources executives admitted deliberately overstating automation's role in job cuts to satisfy tech-hungry stakeholders.",
+     "visual": "boardroom meeting",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: artificial intelligence is becoming the ultimate corporate scapegoat for routine cost-cutting and business slowdowns. Today, corporate public relations strategists win, while transparent employment accounting loses.",
+     "visual": "financial district",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "November cuts tied to AI hit nearly 21,000",
+    "Economic slowdown remains primary driver of layoffs",
+    "59% of HR leaders admit overstating automation cuts"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Nvidia Secret Deal With Beijing Aided Chinese AI Labs",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "beats": [
+    {
+     "text": "And number one: a secret deal between Nvidia and Chinese government regulators helped labs in Beijing catch up with global frontier rivals.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Chinese lab DeepSeek confirmed it utilized specialized technology covered by this discreet pact to train its frontier large language model in 2024.",
+     "visual": "DeepSeek",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The revelation demonstrates how bilateral agreements behind closed doors quietly bypassed broader geopolitical export restrictions to maintain technology supply lines.",
+     "visual": "Great Hall of the People",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: commercial chip dominance often overrides government rhetoric, proving that frontier development rarely halts at national borders. Today, pragmatic hardware exporters win, while unilateral tech embargoes lose.",
+     "visual": "semiconductor wafer",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Secret pact between Nvidia and Beijing uncovered",
+    "DeepSeek used covered tech to train 2024 frontier LLM",
+    "Bilateral agreements quietly bypassed export controls"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Did Nvidia cross a line by cutting a secret regulatory pact in Beijing? Tell us your thoughts below. Tap like, subscribe to the channel, and we will see you tomorrow for the morning briefing.",
+ "short_title": "The Font That Breaks AI Scrapers #Shorts",
+ "short_hook": "This new font turns website text into complete nonsense for bots.",
+ "short_hook_visual": "RMIT University",
+ "short_hook_visual_kind": "place",
+ "short_beats": [
+  {
+   "story_index": 4,
+   "text": "Researchers at RMIT University developed Sans AI to protect online writers from unauthorized web scraping.",
+   "visual": "RMIT University",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 4,
+   "text": "A simple Chrome extension scrambles the hidden digital code behind every single letter on a web page.",
+   "visual": "Google Chrome",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 4,
+   "text": "Human readers can read everything normally, but automated scraping bots only scrape worthless gibberish.",
+   "visual": "computer monitor",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 4,
+   "text": "There is one big limitation: it cannot protect words captured inside screenshots.",
+   "visual": "smartphone screen",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "Our take: a smart speed bump for privacy, but visual artificial intelligence models will soon bypass code tricks.",
+   "visual": "web browser",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you install this font on your browser? Comment below, and follow for AI news three times a day."
+}
