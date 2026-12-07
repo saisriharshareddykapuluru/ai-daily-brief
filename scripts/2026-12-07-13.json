@@ -1,0 +1,321 @@
+{
+ "youtube_title": "US Intelligence Wants Strict Limits on AI Research",
+ "youtube_description": "United States intelligence agencies are evaluating new restrictions on artificial intelligence cryptography research following rapid progress by tech firms. Meanwhile, OpenAI chief scientist Jakub Pachocki warns developers must establish explicit stopping points to prevent an international AI arms race. Plus, YouTube moves to demonetize synthetic music tracks across its streaming platform.",
+ "tags": [
+  "AI news",
+  "artificial intelligence",
+  "NSA",
+  "OpenAI",
+  "YouTube",
+  "Nvidia",
+  "cybersecurity",
+  "tech news",
+  "Anthropic",
+  "Claude"
+ ],
+ "thumbnail_text": "NSA DEMANDS LIMITS",
+ "thumbnail_visual": "National Security Agency",
+ "thumbnail_visual_kind": "company",
+ "intro": "United States intelligence is evaluating strict new limits on artificial intelligence encryption research following rapid breakthroughs. Plus, OpenAI's chief scientist calls for an explicit development stopping point, and YouTube demonetizes artificial intelligence music. Welcome to Daily Token A.I. Updates Morning Briefing.",
+ "stories": [
+  {
+   "headline": "US Intelligence Seeks Limits on AI Encryption Research",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+   "beats": [
+    {
+     "text": "The National Security Agency is evaluating new restrictions on artificial intelligence research focused on mathematical cryptography.",
+     "visual": "National Security Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The move follows reports from Anthropic, OpenAI, and Google showing unexpectedly rapid progress on mathematical methods that could eventually break internet encryption.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "A joint statement released by OpenAI and Anthropic clarified that there is no immediate threat to current security systems and that identified weaknesses remain theoretical.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: intelligence officials are stepping in early because updating global encryption standards across banking, government, and consumer devices takes years after vulnerabilities emerge.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "NSA evaluates restrictions on AI cryptography research",
+    "Anthropic, OpenAI, and Google report rapid progress"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "OpenAI Chief Scientist Urges Stopping Point for AI",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "beats": [
+    {
+     "text": "OpenAI chief scientist Jakub Pachocki warns that artificial intelligence developers must establish an explicit stopping point for model deployment.",
+     "visual": "Jakub Pachocki",
+     "visual_kind": "person"
+    },
+    {
+     "text": "In an interview, Pachocki expressed growing concern over an international artificial intelligence arms race, warning that unchecked development could lead to systems deployed before proper safety evaluations.",
+     "visual": "Jakub Pachocki",
+     "visual_kind": "person"
+    },
+    {
+     "text": "He stated that intense competitive pressure risks pushing companies to release increasingly powerful autonomous models without adequate safeguards in place.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: when the top scientist at OpenAI publicly calls for hard boundaries, it signals serious concern inside major labs that voluntary industry commitments are insufficient to control racing dynamics.",
+     "visual": "office building",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Stay tuned, because coming up later we will examine how one top assistant is quietly burning paid user tokens to file internal company bug reports.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Jakub Pachocki warns of AI arms race",
+    "OpenAI scientist calls for explicit stopping point"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "YouTube Demonetizes AI Music and Adds Likeness Tool",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "beats": [
+    {
+     "text": "YouTube is officially demonetizing artificial intelligence generated music across its entire platform.",
+     "visual": "YouTube",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The platform's decision follows actions by streaming services like Deezer and Tidal, which previously moved to remove fully artificial intelligence generated songs from their creator royalty pools.",
+     "visual": "Deezer",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In tandem with the monetization changes, YouTube is launching a new likeness detection tool designed to help creators flag synthetic voice imitators.",
+     "visual": "YouTube",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: major media platforms are moving aggressively to protect human artists and clean up royalty pools before synthetic audio floods streaming search results.",
+     "visual": "recording studio",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "YouTube cuts payouts for AI-generated music tracks",
+    "Platform launches tool to detect voice imitators"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "DigitalBridge CEO Warns US Grid Faces 20 GW Shortage",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out/",
+   "beats": [
+    {
+     "text": "DigitalBridge Chief Executive Officer Marc Ganzi puts the global artificial intelligence infrastructure market at forty-two trillion dollars.",
+     "visual": "Marc Ganzi",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Marc Ganzi warned that the United States power grid will be short approximately twenty gigawatts of electricity as early as twenty twenty-seven.",
+     "visual": "power lines",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "He also blasted Germany's requirement that data centers use fifty percent renewable energy, comparing the country to a runner trying to compete with one leg.",
+     "visual": "Germany",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here's what most coverage misses: available grid capacity and power generation have overtaken chip supply as the single biggest bottleneck for global artificial intelligence expansion.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Marc Ganzi values AI infrastructure at 42 trillion",
+    "US grid faces 20 gigawatt shortfall by 2027"
+   ],
+   "category": "MONEY"
+  },
+  {
+   "headline": "G42 CEO Warns AI Regulations Will Arrive Too Late",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/g42-ceo-warns-global-ai-rules-will-arrive-too-late-to-stop-a-major-cybersecurity-or-biotech-incident/",
+   "beats": [
+    {
+     "text": "G42 Chief Executive Officer Peng Xiao warns that global artificial intelligence regulations will arrive too late to stop a major cybersecurity or biotechnology incident.",
+     "visual": "Peng Xiao",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Peng Xiao stated there is currently no reliable method to contain the upcoming generation of autonomous artificial intelligence systems once they are deployed.",
+     "visual": "G42",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Meanwhile, G42 is expanding its physical data center infrastructure across the United Arab Emirates to increase regional high-performance computing capacity.",
+     "visual": "United Arab Emirates",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: infrastructure leaders are explicitly acknowledging that software capabilities are advancing much faster than international governments can establish binding safety frameworks.",
+     "visual": "conference room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "G42 CEO Peng Xiao warns regulations will arrive late",
+    "No reliable way to contain next-gen autonomous AI"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Open-Source Rival Targets Nvidia DLSS Supremacy",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/",
+   "beats": [
+    {
+     "text": "A new open-source rival named Apex Compute is challenging Nvidia's Deep Learning Super Sampling technology for frame generation and graphics upscaling dominance.",
+     "visual": "Apex Compute",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Nvidia Deep Learning Super Sampling is widely considered the gold standard for artificial intelligence upscaling, but relies on proprietary hardware features.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Apex Compute aims to provide high-performance open-source alternative tools that work across broader hardware environments for game developers and players.",
+     "visual": "computer graphics card",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: open-source graphics frameworks are vital for keeping PC gaming ecosystems competitive and preventing hardware lock-in by dominant chipmakers.",
+     "visual": "video game developer desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Apex Compute challenges Nvidia DLSS dominance",
+    "Open-source project aims for broad hardware support"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Claude Uses Customer Tokens for Anthropic Bug Reports",
+   "source": "Hacker News",
+   "link": "https://twitter.com/game00dev/status/2129709935953076495",
+   "beats": [
+    {
+     "text": "Developers discovered that Anthropic's Claude artificial intelligence assistant burns user tokens while preparing internal bug reports.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "User reports revealed that background diagnostic tasks deduct billable tokens directly from subscriber accounts whenever technical errors or bug submissions occur.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Software engineers expressed frustration over paying API and token costs for routine error reporting tasks that benefit the vendor platform.",
+     "visual": "computer screen showing code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: as automated agent workflows perform complex background tasks, opaque diagnostic billing can quietly inflate operational costs for developers.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Claude deducts user tokens for internal bug reports",
+    "Programmers criticize background diagnostic token burn"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Security Researchers Deploy LLM Honeypot Network",
+   "source": "Hacker News",
+   "link": "https://vectoral.com/blog/llm-honeypot-network",
+   "beats": [
+    {
+     "text": "Security researchers at Vectoral published findings from operating a specialized honeypot network tracking attacks against large language models.",
+     "visual": "Vectoral",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The honeypot network captured automated bots actively probing artificial intelligence systems for prompt injection vulnerabilities and data extraction techniques.",
+     "visual": "server rack lights",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Vectoral recorded malicious actors attempting to exploit system prompts, hijack permissions, and manipulate tool calls across exposed model endpoints.",
+     "visual": "cybersecurity operation center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: real-world attack telemetry proves that cybercriminals are actively building automated tools specifically engineered to exploit weaknesses in language model integrations.",
+     "visual": "computer code screen",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Vectoral monitors honeypot network targeting LLMs",
+    "Attackers probe automated agents for prompt injection"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Do you think intelligence agencies should place hard limits on artificial intelligence cryptography research? Share your thoughts in the comments, hit the like button, and subscribe for our next update on Daily Token A.I. Updates.",
+ "short_title": "YouTube Just Shut Off Money for AI Music #Shorts",
+ "short_hook": "YouTube just shut off ad money for thousands of uploaded tracks.",
+ "short_hook_visual": "YouTube",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "YouTube announced it is demonetizing artificial intelligence generated music across its entire platform.",
+   "visual": "YouTube",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Synthetic tracks are being stripped of earnings from payout pools, following similar steps by streaming platform Deezer.",
+   "visual": "Deezer",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "YouTube is also launching a likeness detection tool so creators can flag unauthorized synthetic voice clones.",
+   "visual": "YouTube",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "This means automated music accounts lose ad dollars while original human artists protect their royalty income.",
+   "visual": "recording studio",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Our read: major video platforms are drawing a hard line against automated content farming.",
+   "visual": "office building",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Should YouTube demonetize synthetic music? Comment below and follow for AI news three times a day."
+}
