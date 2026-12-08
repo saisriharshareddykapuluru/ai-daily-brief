@@ -1,0 +1,351 @@
+{
+ "youtube_title": "78% of Firms Can't Stop Rogue AI Agents: New Report",
+ "youtube_description": "A new cybersecurity survey reveals that seventy-eight percent of companies need over an hour to stop compromised artificial intelligence agents from wiping databases. Meanwhile, Roblox brings its Build text-to-game creation system to American players after three hundred thousand worlds were generated. OpenAI deploys Codex to automate critical vulnerability defense, and Grubhub's co-founder raises six million dollars to bypass food delivery fees using ChatGPT.",
+ "tags": [
+  "artificial intelligence",
+  "AI agents",
+  "cybersecurity",
+  "ZDNET",
+  "Roblox",
+  "OpenAI",
+  "Codex",
+  "Canva",
+  "SuperNori",
+  "Bites",
+  "tech news",
+  "The Countdown"
+ ],
+ "thumbnail_text": "DATABASE WIPED",
+ "thumbnail_visual": "RSA Security",
+ "thumbnail_visual_kind": "company",
+ "intro": "Seventy-eight percent of businesses cannot stop a rogue A.I. agent in time. Plus, Roblox brings text-to-game creation to America, and Grubhub's co-founder takes on DoorDash fees. This is The Countdown on Daily Token A.I. Updates, tracking today's top eight breakthroughs.",
+ "stories": [
+  {
+   "headline": "Dex Unveils Dex Pro AI Language Camera for Kids",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2339293/dex-is-making-its-ai-language-learning-camera-even-more-useful-for-kids/",
+   "beats": [
+    {
+     "text": "Number 8: Hardware startup Dex has unveiled the Dex Pro, a lighter artificial intelligence camera built to teach children foreign languages.",
+     "visual": "Engadget",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Reported by Engadget, the upgraded device sheds weight while introducing a suite of new machine learning capabilities to guide kids through interactive lessons.",
+     "visual": "classroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Rather than relying on passive screen time, the physical camera encourages children to explore their immediate surroundings while practicing vocabulary in real time.",
+     "visual": "child holding camera",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Dedicated educational hardware proves that parents want screen-free alternatives, yet keeping children engaged requires software that genuinely adapts to their learning pace.",
+     "visual": "digital tablet",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Hardware makers win today by turning physical toys into interactive tutors, while traditional textbook publishers lose relevance.",
+     "visual": "bookshelf",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Dex launches Dex Pro AI language camera for children",
+    "Lighter hardware guides kids through foreign languages",
+    "Designed to reduce passive screen time for students"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Concept Raises $18M to Teach AI Agents Office Context",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "beats": [
+    {
+     "text": "Number 7: Enterprise startup Concept has secured eighteen million dollars in venture capital to teach autonomous software agents how to function as reliable workplace coworkers.",
+     "visual": "TechCrunch",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Founder Kong told TechCrunch that while human hires naturally grasp company mission, corporate goals, and job scope, existing autonomous agents lack that organizational context entirely.",
+     "visual": "modern office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Giving autonomous workers cultural context solves the hallucination problem in enterprise workflows, moving beyond simple task execution into genuine team collaboration.",
+     "visual": "office meeting room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: Enterprise software builders win today as agent architectures mature, while unguided standalone bots lose corporate appeal. Still ahead, wait until you hear how fast an unmonitored digital worker can tear down a corporate network.",
+     "visual": "computer server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Concept raises $18M to train AI agent coworkers",
+    "Startup gives agents company mission and goal context",
+    "Aims to solve team collaboration gaps in enterprise AI"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Grubhub Co-Founder Raises $6M for AI Food App Bites",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+   "beats": [
+    {
+     "text": "Number 6: Bites, a food ordering startup launched by the co-founder of Grubhub, has raised six million dollars to bypass third-party delivery marketplaces.",
+     "visual": "Grubhub",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Reported by TechCrunch, the platform allows diners to order directly from neighborhood eateries through its native application and conversational assistants like ChatGPT.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "By routing orders straight to local restaurants, the service sidesteps hefty delivery fees from entrenched platforms like DoorDash and Uber Eats.",
+     "visual": "DoorDash",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Large language models are transforming into direct retail storefronts, threatening to dismantle the middleman fee structure that sustained gig platforms for years.",
+     "visual": "Uber Eats",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Independent restaurants win today by keeping their margin, while legacy delivery apps lose their grip on digital ordering.",
+     "visual": "restaurant kitchen",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Bites secures $6M from Grubhub co-founder",
+    "Lets diners order food directly via ChatGPT and app",
+    "Aims to bypass high fees on DoorDash and Uber Eats"
+   ],
+   "category": "STARTUPS"
+  },
+  {
+   "headline": "Nori Debuts SuperNori Agent to Manage Household Tasks",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+   "beats": [
+    {
+     "text": "Number 5: Technology startup Nori has released SuperNori, an artificial intelligence agent designed to organize daily domestic life for busy households.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "According to TechCrunch, the digital assistant handles household logistics by planning family meals, ordering grocery deliveries, placing outbound phone calls, and sorting essential records.",
+     "visual": "grocery store",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Instead of merely answering voice queries, the agent acts on complex instructions by executing multi-step domestic chores across external services without constant manual supervision.",
+     "visual": "family living room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Consumer software is advancing from static passive chatbots into autonomous assistants that handle tedious administrative work in personal lives.",
+     "visual": "kitchen table",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: Overwhelmed working parents win today with automated household scheduling, while single-purpose chore apps lose ground.",
+     "visual": "calendar planner",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Nori launches SuperNori household AI agent",
+    "Plans meals, places calls, and orders groceries",
+    "Coordinates multi-step domestic chores autonomously"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Canva Debuts Cora AI Assistant Following Layoffs",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "beats": [
+    {
+     "text": "Number 4: Design platform Canva has rolled out Cora, a new conversational assistant created to reverse slowing user growth following recent workforce reductions.",
+     "visual": "Canva",
+     "visual_kind": "company"
+    },
+    {
+     "text": "According to TechCrunch, the company launched the assistant to help subscribers automate creative production and discover advanced design tools across its workspace.",
+     "visual": "graphic designer workspace",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: Software giants can no longer rely on baseline growth, forcing them to bundle generative tools into existing subscriptions to retain paying enterprise clients.",
+     "visual": "computer monitor",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Casual graphic creators win today with automated layout assistance, while standalone creative utility plugins lose their competitive edge.",
+     "visual": "design studio",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Canva launches Cora AI assistant for subscribers",
+    "Tool aims to revive growth following recent layoffs",
+    "Automates creative production inside design workspace"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Roblox Releases Build AI Game Generator Across the US",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "beats": [
+    {
+     "text": "Number 3: Gaming platform Roblox has brought Build, its generative creation tool, to players across the United States.",
+     "visual": "Roblox",
+     "visual_kind": "company"
+    },
+    {
+     "text": "As reported by TechCrunch, more than one point three million creators used the artificial intelligence system to generate over three hundred thousand games during early testing.",
+     "visual": "video game gameplay",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The tool lets players construct interactive three-dimensional spaces using plain text prompts, dramatically lowering technical barriers for aspiring digital world builders.",
+     "visual": "gaming computer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: Text-to-game engines are democratizing software development, turning casual gamers into active studio creators without requiring them to write a single line of code.",
+     "visual": "gaming headset",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Young independent creators win today with instantaneous world building, while legacy studio game engines lose their monopoly on game creation.",
+     "visual": "esports arena",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Roblox launches Build AI creation tool in the US",
+    "Over 1.3M players generated 300,000 games in testing",
+    "Builds 3D interactive spaces from text prompts"
+   ],
+   "category": "GAMING"
+  },
+  {
+   "headline": "OpenAI Deploys Codex to Combat Software Vulnerabilities",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/vulnerability-response-with-ai",
+   "beats": [
+    {
+     "text": "Number 2: OpenAI has revealed that its cybersecurity teams are deploying Codex to coordinate rapid responses against critical software vulnerabilities.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In a corporate technical briefing, the company explained how Codex assesses product risks and actively simulates software defenses before official security patches become publicly available.",
+     "visual": "software code terminal",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Automated code synthesis is transitioning from developer productivity into defensive security infrastructure, closing the dangerous time window between zero-day discovery and patch deployment.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: Corporate software defenders win today by automating vulnerability mitigation, while malicious cyber attackers lose their window of unpatched opportunity.",
+     "visual": "cybersecurity operations center",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI uses Codex to coordinate vulnerability response",
+    "Simulates cyber defenses before patches release",
+    "Accelerates risk assessment across software products"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "78% of Firms Cannot Halt Compromised AI Agents Promptly",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/business/agent-security-business-risks-rsa-survey/",
+   "beats": [
+    {
+     "text": "And number one: Seventy-eight percent of businesses admit they need at least an hour to halt a compromised artificial intelligence agent.",
+     "visual": "ZDNET",
+     "visual_kind": "company"
+    },
+    {
+     "text": "A cybersecurity report from ZDNET reveals that a rogue agent can wipe a database in seconds, exposing a catastrophic speed mismatch.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Corporate security protocols simply cannot react fast enough when autonomous agents with deep administrative privileges go rogue or suffer prompt injection attacks.",
+     "visual": "computer network switch",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Companies rushed to deploy autonomous agents without building hard kill switches, creating an urgent demand for automated agent containment platforms over the coming months.",
+     "visual": "RSA Security",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Cyber resilience vendors win today by selling real-time containment tools, while unprepared enterprise IT departments lose their peace of mind.",
+     "visual": "cybersecurity operations center",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "78% of firms need over an hour to stop rogue agents",
+    "Compromised AI agents can wipe databases in seconds",
+    "Survey reveals severe containment gap in enterprise IT"
+   ],
+   "category": "SECURITY"
+  }
+ ],
+ "outro": "Should companies be banned from granting A.I. agents full database access without automated kill switches? Leave your thoughts in the comments, hit like, and subscribe. See you tomorrow morning for your next Daily Token A.I. Updates.",
+ "short_title": "Grubhub Founder Takes on DoorDash With AI #Shorts",
+ "short_hook": "The co-founder of Grubhub just built an A.I. to bypass delivery apps.",
+ "short_hook_visual": "Grubhub",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Bites raised six million dollars to link diners directly to restaurants through ChatGPT.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 3,
+   "text": "Instead of paying steep markups on DoorDash or Uber Eats, the tool routes orders straight to neighborhood kitchens.",
+   "visual": "DoorDash",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "Diners dodge high platform surcharges, while local restaurants keep thirty percent commissions that third-party apps usually pocket.",
+   "visual": "restaurant",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "The software uses conversational prompts to process meal choices and payments without relying on traditional aggregators.",
+   "visual": "smartphone app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Our read: chatbots are turning into direct storefronts, threatening the middleman model of the gig economy.",
+   "visual": "Uber Eats",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Would you order takeout through ChatGPT? Comment below, and follow for AI news three times a day."
+}
