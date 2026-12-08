@@ -1,0 +1,291 @@
+{
+ "youtube_title": "NYT Sues Elon Musk's SpaceX Over Grok AI Training",
+ "youtube_description": "The New York Times filed a copyright lawsuit against Elon Musk's SpaceX over Grok chatbot training data. Meanwhile, a major UK AI Security Institute study shows language models easily outperform human debaters and fundraisers. Plus, OpenAI, Microsoft, and Nvidia announce new cross-platform agent standards.",
+ "tags": [
+  "AI",
+  "Artificial Intelligence",
+  "The New York Times",
+  "Elon Musk",
+  "SpaceX",
+  "Grok",
+  "AI Agents",
+  "OpenAI",
+  "Microsoft",
+  "DoorDash",
+  "Tech News",
+  "Daily Token AI"
+ ],
+ "thumbnail_text": "NYT SUES SPACEX",
+ "thumbnail_visual": "Elon Musk",
+ "thumbnail_visual_kind": "person",
+ "intro": "The New York Times is officially suing Elon Musk's SpaceX for copyright infringement. Plus, a new government study reveals artificial intelligence outpersuades human world champions, and tech titans unite on agent standards. You are watching Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "New York Times Sues Elon Musk's SpaceX Over Grok",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "beats": [
+    {
+     "text": "The New York Times has filed a federal copyright lawsuit in San Francisco against Elon Musk's SpaceX over its chatbot Grok.",
+     "visual": "The New York Times Company",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The publisher alleges SpaceX unlawfully ingested millions of copyrighted news articles to train and operate Grok. The filing emphasizes that SpaceX markets Grok directly as a real-time news source while reproducing journalistic material without compensation.",
+     "visual": "Elon Musk",
+     "visual_kind": "person"
+    },
+    {
+     "text": "This action extends legal pressure beyond familiar artificial intelligence labs straight into Musk's aerospace conglomerate.",
+     "visual": "SpaceX",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Targeting SpaceX rather than just social platforms shows media giants are testing deep corporate pockets to force sweeping licensing settlements across the entire industry.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "NYT filed federal suit in San Francisco against SpaceX",
+    "Claims Grok unlawfully trained on published articles",
+    "Lawsuit highlights Grok marketing as real-time news"
+   ],
+   "category": "LAWSUITS"
+  },
+  {
+   "headline": "UK Institute: AI Outpersuades Humans in Persuasion Tests",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+   "beats": [
+    {
+     "text": "Language models can raise more cash and collect more signatures than seasoned human professionals, according to a landmark review from the United Kingdom's Artificial Intelligence Security Institute.",
+     "visual": "United Kingdom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The institute reviewed two years of empirical research spanning more than eighty thousand human participants. A mere ten-minute conversation with an artificial intelligence doubled the proportion of people who agreed to sign a petition, while systems regularly beat world champion debaters.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here's what most coverage misses: Persuasion at scale without human labor fundamentally upends political campaigning, fundraising, and public consensus before democracies establish clear safety guardrails. Coming up, California lawmakers move to install mandatory safety monitors inside major artificial intelligence labs.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Review analyzed data from over 80,000 participants",
+    "Ten-minute chat doubled rates of petition signing",
+    "Language models beat world champion debaters"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "California Assure Act Proposes Third-Party Safety Monitors",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2338858/california-bill-would-place-third-party-safety-auditors-in-major-ai-companies/",
+   "beats": [
+    {
+     "text": "California lawmakers are advancing a new legislative proposal called the Assure Act that would place independent third-party safety auditors directly inside major artificial intelligence companies.",
+     "visual": "California State Legislature",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bill broadens previous state regulatory efforts by expanding compliance requirements to more firms and covering earlier stages of foundation model development. Auditors would evaluate risk mitigation protocols before public deployment.",
+     "visual": "Silicon Valley",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: Sacramento remains determined to set national standards, signaling that voluntary safety commitments by leading frontier builders will face mandatory outside verification whether federal regulators act or not.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Assure Act introduces third-party safety auditors",
+    "Applies directly to major frontier AI developers",
+    "Broadens regulatory oversight beyond compute caps"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "OpenAI, Microsoft, and Nvidia Form Agent Standard",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "beats": [
+    {
+     "text": "OpenAI, Microsoft, Nvidia, and Notion have united to launch an open framework that lets autonomous agents share skills across different software platforms.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Announced Monday, the coalition committed to implementing Interoperable Context standards. The protocol creates shared memory and workflow translation so an agent built on one platform can execute tasks inside another ecosystem seamlessly.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: The tech giants realize proprietary silos could kill enterprise agent adoption, so they are cooperating on foundational plumbing before competing fiercely for corporate workflow dominance.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "OpenAI, Nvidia, Microsoft, and Notion form pact",
+    "Adopting Interoperable Context specifications",
+    "Enables cross-platform agent skill sharing"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "DoorDash and Instinct Partner for Agent-Led Deliveries",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "beats": [
+    {
+     "text": "DoorDash has teamed up with technology startup Instinct to let artificial intelligence agents place and manage food delivery orders automatically.",
+     "visual": "DoorDash",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The new integration allows autonomous software agents to browse restaurant menus, place orders, and coordinate delivery tracking without direct manual clicks from consumers.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Commerce is shifting from human browsing to delegated bot purchasing, which means brand marketing must soon appeal to algorithmic recommenders rather than visual human consumers.",
+     "visual": "restaurant",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Instinct teams up with DoorDash delivery network",
+    "Enables autonomous food ordering by software agents",
+    "Aims to automate consumer purchase workflows"
+   ],
+   "category": "CONSUMER TECH"
+  },
+  {
+   "headline": "Inco AI Secures $45M to Accelerate Inference",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+   "beats": [
+    {
+     "text": "Six-month-old startup Inco has raised forty-five million dollars to accelerate artificial intelligence inference by using specialized software agents.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Inco deploys autonomous agents to optimize how other models run across expensive chips. Even though the company releases its core research freely for anyone to inspect, it is banking on proprietary engineering know-how to stay ahead.",
+     "visual": "integrated circuit",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: As inference workloads explode relative to training, software optimization companies that squeeze double-digit speed gains out of existing hardware will command massive venture valuations.",
+     "visual": "Silicon Valley",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Inco AI raised $45 million after six months",
+    "Deploys AI agents to optimize model execution",
+    "Releases open research while retaining know-how"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Chinese Analyst Warns Europe on US AI Dominance",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance, not Chinese overcapacity, as the real threat/",
+   "beats": [
+    {
+     "text": "Prominent Chinese policy analyst Victor Gao is publicly urging European leaders to view American technology dominance as their greatest geopolitical challenge.",
+     "visual": "European Parliament",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Gao argues that handing control over core computational systems to foreign tech giants threatens sovereign cultural identity. He advocates open-source architecture as Europe's primary shield while warning that current American market valuations resemble a precarious bubble.",
+     "visual": "Beijing",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here's what most coverage misses: Beijing is strategically positioning open-weight software as a diplomatic wedge to pull European regulators away from standard transatlantic digital alliances.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Victor Gao urges Europe to prioritize AI sovereignty",
+    "Champions open-source models over US platforms",
+    "Warns of American tech dominance and market bubbles"
+   ],
+   "category": "GEOPOLITICS"
+  },
+  {
+   "headline": "Nvidia Releases Open Research Models at NeurIPS",
+   "source": "NVIDIA",
+   "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "beats": [
+    {
+     "text": "Nvidia has launched a suite of open-access scientific models at the NeurIPS machine learning conference, offering researchers weights they can fully adapt.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The releases target complex scientific disciplines where commercial black-box models fall short. By giving academic teams ownership of foundational weights, the company aims to accelerate discoveries across chemistry, materials science, and physics through Saturday's conference.",
+     "visual": "laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Nvidia provides open models not out of charity, but to ensure that high-level scientific researchers remain deeply anchored inside its proprietary compute ecosystem for decades.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Nvidia launches open models for scientific fields",
+    "Unveiled at global NeurIPS machine learning event",
+    "Researchers permitted to own and adapt weights"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Should media companies be able to sue over chatbot training data, or is web scraping fair game? Let us know in the comments below. Please hit like, subscribe, and join us for our afternoon update.",
+ "short_title": "AI Just Beat Human Pros at Persuasion #Shorts",
+ "short_hook": "AI systems just outperformed world champion debaters in massive persuasion tests.",
+ "short_hook_visual": "United Kingdom",
+ "short_hook_visual_kind": "place",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "The UK's AI Security Institute reviewed two years of rigorous testing involving more than eighty thousand participants.",
+   "visual": "United Kingdom",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 2,
+   "text": "A brief ten-minute chat with an artificial intelligence doubled the share of ordinary people willing to sign a petition.",
+   "visual": "smartphone app",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "The models also collected more donation money than veteran fundraisers and beat elite debaters.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "This means your social feeds and voter outreaches can soon be tailored to convince you with superhuman precision.",
+   "visual": "smartphone app",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Persuasion is no longer an art; it is becoming an automated computational science.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would an AI chatbot ever change your mind? Drop your thoughts, and follow for AI news three times a day."
+}
