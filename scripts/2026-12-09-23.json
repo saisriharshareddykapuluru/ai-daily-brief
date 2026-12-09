@@ -1,0 +1,367 @@
+{
+ "youtube_title": "CIA Shares Top-Secret China AI Intel With US Labs",
+ "youtube_description": "The Central Intelligence Agency begins sharing classified foreign intelligence on Chinese AI advances with top tech firms including OpenAI, Anthropic, and Google. Nvidia slashes Chief Executive Officer Jensen Huang's base cash salary to one dollar in an unexpected regulatory filing. Meanwhile, British antitrust regulators investigate Meta for blocking rival AI agents from WhatsApp.",
+ "tags": [
+  "CIA",
+  "artificial intelligence",
+  "Nvidia",
+  "Jensen Huang",
+  "Meta",
+  "WhatsApp",
+  "Anthropic",
+  "Claude",
+  "OpenAI",
+  "AI news",
+  "tech news",
+  "Daily Token AI",
+  "Valkai"
+ ],
+ "thumbnail_text": "CIA STEPS IN",
+ "thumbnail_visual": "Central Intelligence Agency",
+ "thumbnail_visual_kind": "company",
+ "intro": "The CIA is now sharing top-secret intelligence with private AI labs. Plus, Jensen Huang cuts his salary to one dollar, and Meta faces antitrust action in Britain. From Daily Token A.I. Updates, this is The Countdown.",
+ "stories": [
+  {
+   "headline": "Pew Survey Finds Americans Majorly Soured on AI",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/",
+   "beats": [
+    {
+     "text": "Number 8: Americans have majorly soured on artificial intelligence this year, according to an extensive new survey from the Pew Research Center.",
+     "visual": "Pew Research Center",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The data reveals the public is growing particularly wary regarding how artificial intelligence influences the news ecosystem and personal human relationships.",
+     "visual": "Pew Research Center",
+     "visual_kind": "company"
+    },
+    {
+     "text": "A growing segment of users feels increasingly alienated as automated bots replace human touchpoints across essential digital services.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Consumer sentiment is shifting from initial curiosity to active defense against forced bot interactions in daily life.",
+     "visual": "Pew Research Center",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Tech giants lose public goodwill today, while cautious builders who respect user boundaries win long-term credibility.",
+     "visual": "Pew Research Center",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Pew poll finds Americans souring on AI in 2026",
+    "Public wary of AI in news and relationships",
+    "Disapproval grows as bot interactions spread"
+   ],
+   "category": "CULTURE"
+  },
+  {
+   "headline": "World Mechanics Raises $30M to Study Robot Brains",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "beats": [
+    {
+     "text": "Number 7: Robotic neolab World Mechanics has officially launched with thirty million dollars in initial funding.",
+     "visual": "World Mechanics",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The startup aims to peer directly inside neural networks to uncover how generative artificial intelligence models interpret the physical world.",
+     "visual": "World Mechanics",
+     "visual_kind": "company"
+    },
+    {
+     "text": "By demystifying internal representations, the lab seeks to make machine learning systems far safer and more predictable in physical hardware.",
+     "visual": "robotics laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: embodied artificial intelligence cannot achieve mass deployment without rigorous interpretability tools behind physical actuators.",
+     "visual": "World Mechanics",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Robotics engineers win critical transparency tools today, while black-box models lose ground. Coming up, an unprecedented government partnership is about to rewrite tech security rules.",
+     "visual": "World Mechanics",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "World Mechanics launches with $30 million",
+    "Neolab inspects neural networks in robots",
+    "Aims to make physical AI systems predictable"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Drug Discovery Startup Valkai Hits $1.5B Valuation",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "beats": [
+    {
+     "text": "Number 6: Artificial intelligence drug discovery firm Valkai has achieved a one-point-five billion dollar valuation in a new Series B funding round.",
+     "visual": "Valkai",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Led by twenty-nine-year-old Vignesh Rajendran, the nearly two-year-old biotechnology startup secured massive backing from Sequoia Capital, Index Ventures, and Andreessen Horowitz.",
+     "visual": "Vignesh Rajendran",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The company focuses on using advanced computational models to dramatically compress pharmaceutical research timelines and pinpoint biological targets.",
+     "visual": "Valkai",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: Venture capital remains relentlessly hungry for generative biological discovery platforms that promise to revolutionize medicine.",
+     "visual": "Andreessen Horowitz",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Biotech startup founders win huge capital reserves today, while traditional pharmaceutical research pipelines lose competitive edge.",
+     "visual": "Valkai",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Valkai reaches $1.5 billion Series B valuation",
+    "Led by 29-year-old CEO Vignesh Rajendran",
+    "Backed by Sequoia, Index, and Andreessen Horowitz"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "UK Probes Meta Over Blocking Rival AI on WhatsApp",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/",
+   "beats": [
+    {
+     "text": "Number 5: Meta faces a formal antitrust investigation in the United Kingdom for blocking third-party artificial intelligence agents from WhatsApp.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The Competition and Markets Authority announced it might force Meta to permit rival software assistants on the messaging platform during the inquiry.",
+     "visual": "Competition and Markets Authority",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Regulators want to prevent dominant platform owners from gatekeeping access while promoting their own proprietary software assistants to captive audiences.",
+     "visual": "WhatsApp",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: Walled gardens are under severe pressure worldwide as communication networks transform into the primary interface for autonomous services.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Independent software developers win regulatory support today, while Meta loses exclusive operational control over its messaging ecosystem.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "UK CMA opens antitrust probe into Meta",
+    "Meta accused of blocking third-party agents",
+    "Regulators may force WhatsApp to open access"
+   ],
+   "category": "REGULATION"
+  },
+  {
+   "headline": "Claude Launches Autonomous QuickBooks Integration",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+   "beats": [
+    {
+     "text": "Number 4: Anthropic has launched a direct QuickBooks integration that allows Claude to manage core business accounting tasks autonomously.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The newly deployed plugin can independently categorize corporate expenses, reconcile commercial bank accounts, and handle recurring unpaid vendor invoices.",
+     "visual": "QuickBooks",
+     "visual_kind": "product"
+    },
+    {
+     "text": "However, long-time bookkeepers urge caution, warning that financial automation carries significant liability if errors slip past routine balance sheet audits.",
+     "visual": "accounting office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Agentic software is stepping directly into mission-critical financial workflows where minor hallucination mistakes can carry devastating legal costs.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Resource-constrained small business operators win automated efficiency today, while automated accounting agents face harsh skepticism from certified professionals.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Claude gets native QuickBooks plugin",
+    "Automates expense categorization and billing",
+    "Accountants urge caution over liability risks"
+   ],
+   "category": "WORK"
+  },
+  {
+   "headline": "OpenAI Model Doubles Engineering Design Scores",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-says-its-internal-models-compute-driven-jump-unlocks-exciting-frontier-capabilities/",
+   "beats": [
+    {
+     "text": "Number 3: OpenAI revealed that its internal research model doubled its performance on novel engineering benchmarks through expanded inference reasoning time.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The experimental model optimized complex mechanical designs autonomously across fluid dynamics, structural mechanics, and simulated robotics environments.",
+     "visual": "computer simulation",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "When granted additional reasoning compute, the model doubled its benchmark success rate on previously unseen engineering challenges from zero-point-two-six to zero-point-five-two.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: Scaling test-time reasoning is rapidly moving artificial intelligence from text generation into autonomous physical and industrial engineering.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Industrial hardware designers win breakthrough simulation capabilities today, while legacy computer-aided engineering software vendors lose their protective moat.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Internal model doubles reasoning benchmark score",
+    "Benchmark score increased from 0.26 to 0.52",
+    "Autonomous design in fluid and robotics tests"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Nvidia Reduces CEO Jensen Huang's Salary to $1",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "beats": [
+    {
+     "text": "Number 2: Nvidia has officially slashed Chief Executive Officer Jensen Huang's base cash salary down to a single dollar.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "According to an eight-K filing submitted to regulators on Wednesday after market close, the reduction remains active through the current fiscal year.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The symbolic pay adjustment mirrors classic Silicon Valley executive compensation strategies, tying the leader's actual personal fortune entirely to corporate equity growth.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Here is what most coverage misses: With Nvidia holding massive market influence, symbolic base salaries signal deep confidence while managing public scrutiny.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Long-term shareholders win aligned executive incentives today, while traditional corporate cash salary models lose cultural relevance.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Nvidia reduces Jensen Huang salary to $1",
+    "SEC 8-K filing confirms salary through fiscal year",
+    "Pay tied entirely to corporate equity growth"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "CIA Shares Classified China AI Intelligence with Labs",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "beats": [
+    {
+     "text": "And number one: The Central Intelligence Agency has started sharing top-secret foreign intelligence with private domestic artificial intelligence corporations for the first time.",
+     "visual": "Central Intelligence Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The Washington Post reports the espionage agency created a specialized unit to brief leaders at OpenAI, Anthropic, and Google on Chinese frontier research.",
+     "visual": "The Washington Post",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This historic move shatters a longstanding doctrine prohibiting American intelligence agencies from distributing classified findings directly to private commercial enterprises.",
+     "visual": "Central Intelligence Agency Headquarters",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: Frontier model laboratories are no longer treated merely as commercial vendors, but as critical frontline actors in geopolitical national defense.",
+     "visual": "Central Intelligence Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Top domestic laboratories win unmatched geopolitical visibility today, while traditional boundaries separating private tech and state espionage dissolve.",
+     "visual": "Central Intelligence Agency",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "CIA shares top-secret AI intelligence with US firms",
+    "Briefs OpenAI, Anthropic, and Google on China",
+    "Breaks longstanding doctrine on private sharing"
+   ],
+   "category": "SECURITY"
+  }
+ ],
+ "outro": "Should the intelligence community share classified foreign data with private tech companies? Drop your thoughts in the comments below. Like this video, subscribe to Daily Token A.I. Updates, and see you tomorrow morning.",
+ "short_title": "Jensen Huang Slashes Nvidia Salary to $1 #Shorts",
+ "short_hook": "Jensen Huang just cut his Nvidia CEO salary to one dollar.",
+ "short_hook_visual": "Jensen Huang",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 7,
+   "text": "In an eight-K regulatory filing on Wednesday, Nvidia announced Jensen Huang's salary drops to one dollar through the fiscal year.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 7,
+   "text": "The move follows an unprecedented boom in AI chip sales that made Nvidia a global market juggernaut.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 7,
+   "text": "Huang skips cash pay because his vast fortune rests on company shares held across global retirement accounts.",
+   "visual": "Jensen Huang",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 7,
+   "text": "Symbolic dollar salaries are a classic tech tradition, tying leader rewards strictly to long-term stock performance.",
+   "visual": "Silicon Valley",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "Our take: Token salaries project supreme confidence while shielding executives from populist scrutiny.",
+   "visual": "Jensen Huang",
+   "visual_kind": "person"
+  }
+ ],
+ "short_cta": "Is token executive pay genuine or just PR? Follow for AI news three times a day."
+}
