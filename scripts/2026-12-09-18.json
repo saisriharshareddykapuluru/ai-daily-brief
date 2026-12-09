@@ -1,0 +1,291 @@
+{
+ "youtube_title": "Google Launches Gemini Agents and Minis for Work",
+ "youtube_description": "Google has globally launched its Gemini work agent and customizable Minis across Workspace and Slack to automate office workflows. Meta released Muse Ember 1.1 to slash agent subtask costs, while MIT researchers unveiled a sensor that detects antidepressant use from breathing patterns. Plus, OpenRouter data shows artificial intelligence agents consumed twenty-four times more tokens than humans this year.",
+ "tags": [
+  "Google",
+  "Gemini",
+  "AI Agents",
+  "Google Workspace",
+  "Meta AI",
+  "MIT CSAIL",
+  "OpenRouter",
+  "AI News",
+  "Artificial Intelligence",
+  "Tech News",
+  "Chamath Palihapitiya",
+  "Robotics"
+ ],
+ "thumbnail_text": "AGENTS TAKE OVER",
+ "thumbnail_visual": "Google",
+ "thumbnail_visual_kind": "company",
+ "intro": "Google just globally launched autonomous Gemini work agents across Slack and Workspace. Plus, Meta cuts agent costs thirty percent, and an A.I. sensor detects medication from thin air. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Google Rolls Out Gemini Work Agent and Customizable Minis",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+   "beats": [
+    {
+     "text": "Google is rolling out its enterprise Gemini agent to customers worldwide today, signaling a massive transition from passive text chatbots to active software agents that execute work directly inside core business applications without manual intervention.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The new Gemini agent operates directly inside Google Workspace products like Gmail and Google Docs, while also reaching outside Google's own ecosystem to interact with external business services such as the messaging platform Slack.",
+     "visual": "Google Workspace",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Rather than simply drafting emails or summarizing documents, this agent can autonomously carry out multi-step operational tasks across different platforms, connecting separate tools together so employees do not have to switch tabs or run repetitive workflows.",
+     "visual": "Slack",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Alongside the flagship Gemini agent rollout, Google announced that users and organizations can now create their own specialized mini-agents known as Minis, which are designed to support either individual professionals or entire collaborative company teams.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google demonstrated its first batch of these compact assistants with cute pre-built characters named Dots and Muse, which are specifically calibrated to assist office workers with designated business tasks and day-to-day administrative burdens.",
+     "visual": "computer screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The rollout affects millions of corporate professionals, shifting workplace software from tools that require constant human input into autonomous collaborators that take direct actions inside company communications, scheduling calendars, and internal documents.",
+     "visual": "modern office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For Google, rolling out autonomous agents inside enterprise environments carries major stakes, because businesses require absolute reliability before allowing automated tools to access private corporate data or post autonomously into team Slack channels.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In the coming months, the key metric to watch will be enterprise adoption, particularly whether companies trust these specialized Minis enough to let them manage mission-critical projects without continuous manual employee oversight.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Google is betting that cute, accessible mini-assistants like Dots and Muse can lower the intimidation factor for non-technical employees, encouraging workers across departments to experiment with personal agent automation at their desks.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: The battle for enterprise software is no longer about which model scores highest on academic benchmarks, but which platform successfully embeds background agents into the daily communication channels and document suites where business actually happens.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Gemini work agent rolls out globally in Workspace and Slack",
+    "Users can deploy custom Minis like Dots and Muse",
+    "Focus moves from chat prompts to automated actions"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Meta Releases Muse Ember 1.1 for Low-Cost Agent Subtasks",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/",
+   "beats": [
+    {
+     "text": "Meta released Muse Ember 1.1, the smallest model in its Muse family, built specifically to power lightweight subtasks inside complex multi-agent artificial intelligence pipelines.",
+     "visual": "Meta Platforms",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model scores forty-one on the Artificial Analysis Intelligence Index, costs just seven cents per million input tokens, and eliminates the traditional long-prompt surcharge for developers.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "It makes agent loops far cheaper, but medical researchers just proved machine learning can track our bodies from thin air.",
+     "visual": "Mark Zuckerberg",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Muse Ember 1.1 scores 41 on Intelligence Index",
+    "Costs $0.07 per million input tokens",
+    "Removes long-prompt surcharges for agent loops"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "MIT AI Sensor Detects Antidepressant Use from Sleep Breathing",
+   "source": "MIT News",
+   "link": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+   "beats": [
+    {
+     "text": "Researchers at MIT Computer Science and Artificial Intelligence Laboratory have built an artificial intelligence sensor that detects whether a patient is taking antidepressants simply by analyzing their nocturnal breathing patterns.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The contactless device reads respiratory signals through the air while a person sleeps, designed to alert doctors to a lapse in medication adherence long before serious clinical symptoms have a chance to return.",
+     "visual": "bedroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "MIT CSAIL model detects medication via breathing",
+    "Operates wirelessly without touching the patient",
+    "Spots treatment lapses before symptoms return"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "AI Agents Consumed 24x More Tokens Than Humans in 2026",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/innovation/openrouter-state-of-ai-2026-findings/",
+   "beats": [
+    {
+     "text": "OpenRouter published its 2026 State of Artificial Intelligence report, uncovering that autonomous software agents consumed twenty-four times more computing tokens than human users across its platform over the past year.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The dramatic finding shows that automated agent loops and background tasks have officially overtaken direct human prompting, completely rewiring how developers budget infrastructure costs and select their underlying foundation models.",
+     "visual": "network server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Agents consumed 24x more tokens than humans in 2026",
+    "OpenRouter report highlights automated workload surge",
+    "Shifts infrastructure budgets to agent workflows"
+   ],
+   "category": "TRENDS"
+  },
+  {
+   "headline": "Palihapitiya Bets Hundreds of Millions on Arizona AI Hub",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "beats": [
+    {
+     "text": "Billionaire investor Chamath Palihapitiya and Anita Verma-Lallian are wagering hundreds of millions of dollars that Arizona will emerge as America's next major artificial intelligence data center corridor.",
+     "visual": "Chamath Palihapitiya",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The massive capital commitment aims to bypass crippling electrical grid limits and intensifying local community resistance that have stalled new server farm developments in established technology centers across the United States.",
+     "visual": "Arizona",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Hundreds of millions invested in Arizona infrastructure",
+    "Targets national power bottlenecks and zoning hurdles",
+    "Aims to establish Arizona as primary computing corridor"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "AgentPhone Raises $4.5M to Give AI Agents Dedicated Numbers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "beats": [
+    {
+     "text": "Y Combinator-backed startup AgentPhone has secured four point five million dollars in fresh seed funding to give autonomous artificial intelligence agents their own dedicated, functioning telephone numbers.",
+     "visual": "Y Combinator",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The platform enables software agents to register for individual phone lines autonomously, allowing them to make outbound calls and communicate across multiple popular consumer messaging apps without human assistance.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "AgentPhone secures $4.5M in seed funding",
+    "Enables agents to acquire independent phone numbers",
+    "Powers cross-platform messaging and outbound calls"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Reflection Robotics Raises $12M for One-Shot Manufacturing",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "beats": [
+    {
+     "text": "Reflection Robotics announced twelve million dollars in seed funding co-led by Cota Capital and Fusion Fund to pioneer one-shot deep-learning models for precision electronics manufacturing.",
+     "visual": "industrial robot",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Instead of spending weeks programming robotic arms for delicate assembly lines, the company trains vision models that learn intricate manufacturing procedures quickly to assemble complex electronic components.",
+     "visual": "circuit board",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Reflection Robotics closes $12M seed round",
+    "Co-led by Cota Capital and Fusion Fund",
+    "Aims for one-shot learning in electronics assembly"
+   ],
+   "category": "ROBOTICS"
+  },
+  {
+   "headline": "Amazon's $100 Bee Eclipse Note-Taker Faces Privacy Scrutiny",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "beats": [
+    {
+     "text": "Amazon's one hundred dollar Bee Eclipse artificial intelligence note-taking gadget is facing privacy backlash after testing revealed the wearable microphone listened to continuous conversations for four days straight.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While marketed as a helpful device to summarize meetings and suggest action items, early reviews warn that spotty transcription quality severely undermines its usefulness as an everyday office companion.",
+     "visual": "wearable tech",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Bee Eclipse priced at $100 as wearable recorder",
+    "Always-on microphone prompts severe privacy concerns",
+    "Early reviews cite inconsistent transcription quality"
+   ],
+   "category": "HARDWARE"
+  }
+ ],
+ "outro": "Will you let autonomous Google agents like Dots take over your Slack and Workspace tasks, or is that too risky? Let us know below, hit like, and subscribe for this evening's update.",
+ "short_title": "MIT AI Sensor Reads Prescriptions from Air #Shorts",
+ "short_hook": "An A.I. sensor can now detect your prescriptions from thin air.",
+ "short_hook_visual": "Massachusetts Institute of Technology",
+ "short_hook_visual_kind": "place",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Engineers at MIT built an artificial intelligence sensor that monitors bedroom air while you sleep.",
+   "visual": "Massachusetts Institute of Technology",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 3,
+   "text": "Without touching your body or wearing any wires, the model tracks microscopic breathing patterns throughout the night.",
+   "visual": "bedroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "It accurately detects whether a patient is taking their prescribed antidepressants or skipping critical doses.",
+   "visual": "antidepressant pills",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 3,
+   "text": "The team designed it to alert doctors to treatment lapses before clinical depression symptoms can reappear.",
+   "visual": "doctor consultation",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "A powerful leap for remote medicine, but it proves passive wireless monitoring is advancing faster than patient privacy protections.",
+   "visual": "medical monitor",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you put this sensor in your bedroom? Comment and follow for A.I. news three times a day."
+}
