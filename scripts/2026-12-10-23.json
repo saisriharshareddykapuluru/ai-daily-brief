@@ -1,0 +1,288 @@
+{
+ "youtube_title": "Stability AI Defeats Getty in Major UK Copyright Ruling",
+ "youtube_description": "A United Kingdom appeals court has ruled that artificial intelligence model weights do not infringe copyright, handing Stability AI a major win against Getty Images. Meanwhile, Jensen Huang revealed Nvidia will retain ownership of cloud computing systems to stop overseas chip diversion. Plus, Anthropic launched Claude Duet across more than 150 countries without a waitlist.",
+ "tags": [
+  "AI news",
+  "Stability AI",
+  "Getty Images",
+  "AI copyright",
+  "Nvidia",
+  "Jensen Huang",
+  "Anthropic",
+  "Claude Duet",
+  "Apple HomeView",
+  "OpenAI",
+  "Google",
+  "Salesforce",
+  "Kodak",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "TRAINING DECLARED LEGAL",
+ "thumbnail_visual": "Stability AI",
+ "thumbnail_visual_kind": "company",
+ "intro": "A British court just ruled that training AI on photos is legal. Plus, Nvidia rewires its business model and Anthropic launches Claude Duet worldwide. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Kodak Revives Microfilm to Protect Files from AI Cyberattacks",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
+   "beats": [
+    {
+     "text": "Number 8: Eastman Kodak is resurrecting twentieth-century microfilm as an ultimate defense against artificial intelligence cyberattacks. The company is pitching cold-storage physical film vaults to institutions worried about automated document theft.",
+     "visual": "Eastman Kodak",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Digital networks face relentless automated intrusion, but analog film locked in concrete cannot be accessed across the internet by any algorithmic exploit. Kodak argues that putting high-value master records back onto film creates an air gap no software can breach.",
+     "visual": "microfilm",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This highlights how high-tech digital vulnerability is driving a bizarre return to purely physical media. Today's winner is analog tape and film; today's loser is blind trust in fully networked cloud archives.",
+     "visual": "vault",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Eastman Kodak reviving microfilm vaults",
+    "Air-gapped film blocks automated network intrusion",
+    "Pitched to institutions facing AI cyberattacks"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "AI Shopper Agents Drive 69% Faster Sales Growth in Cyber Week",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/business/holiday-shoppers-ai-agents-cyber-week/",
+   "beats": [
+    {
+     "text": "Number 7: Retailers using artificial intelligence shopping agents grew sales 69 percent faster during Cyber Week than competitors relying on traditional storefronts, according to research from Salesforce.",
+     "visual": "Salesforce",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Autonomous buyer and seller agents handled price comparison, instant checkout queries, and personalized product recommendations across millions of holiday transactions. The massive gap in revenue suggests automated shopping is moving from experimental novelty to retail survival.",
+     "visual": "e-commerce website",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Algorithms are quickly becoming the primary buyers and sellers across digital commerce. Today's winners are automated storefronts; today's losers are legacy retailers who waited. Stay tuned, because our top story features a massive courtroom decision that could upend intellectual property forever.",
+     "visual": "online shopping cart",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Retailers with AI agents grew sales 69% faster",
+    "Salesforce tracks shift to automated holiday shopping",
+    "Agents managed pricing and checkout recommendations"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "OpenAI Commits $100M in Loans to San Francisco Housing",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/investing-in-san-francisco-housing",
+   "beats": [
+    {
+     "text": "Number 6: OpenAI is pledging up to 100 million dollars in loans to the Housing Accelerator Fund to restart stalled residential construction in San Francisco. The venture aims to jump-start shovel-ready projects facing high interest rates.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Silicon Valley tech giants have historically strained local real estate markets, driving up rent and displacement while attracting thousands of high-paid engineering staff. OpenAI is deploying balance-sheet capital directly into local infrastructure to smooth civic relations and expand nearby worker housing.",
+     "visual": "San Francisco",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here is what most coverage misses: This is a strategic neighborhood hedge disguised as civic philanthropy. Today's winner is San Francisco home construction; today's loser is the narrative that artificial intelligence labs ignore their home cities.",
+     "visual": "apartment building under construction",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI committing up to $100M in housing loans",
+    "Funds go to San Francisco Housing Accelerator Fund",
+    "Aims to unlock stalled residential construction"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Google Veteran Resigns Over AI Weapons and Reckless Pace",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+   "beats": [
+    {
+     "text": "Number 5: Veteran software engineer Jeff Klinger has publicly resigned from Google after 14 years, citing the company's reckless development speed and its shift toward building military technology.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In his departure statement, Klinger warned that the tech giant abandoned its original principles regarding weapons development in a desperate scramble to beat industry competitors. Internal dissent inside major frontier labs continues to surface as enterprise contracts intersect with defense programs.",
+     "visual": "computer programmer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Commercial AI dominance now demands defense spending alignment, alienating early employee purists. Today's winner is military contracting realism; today's loser is internal corporate pacifism.",
+     "visual": "corporate office building",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Jeff Klinger resigns from Google after 14 years",
+    "Engineer cites reckless pace and AI weapons work",
+    "Highlights growing staff friction over military tech"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Apple HomeView Update Adds ChatGPT, Claude, and Gemini",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "beats": [
+    {
+     "text": "Number 4: Apple has released HomeView Software Version 27.3, enabling its new smart display to host third-party chatbots including ChatGPT, Google Gemini, and Claude.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Rather than locking living rooms exclusively into its own assistant, Apple is letting hardware owners chat with top rival reasoning engines right on the counter. The software update opens Apple's newest hardware line to outside intelligence models through seamless voice integration.",
+     "visual": "smart display",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Apple is quietly conceding that it cannot build every leading model alone, opting to become the premium living room switchboard instead. Today's winner is user choice; today's loser is proprietary assistant lock-in.",
+     "visual": "living room smart home",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "HomeView Software Version 27.3 released",
+    "Integrates ChatGPT, Gemini, and Claude assistants",
+    "First major software update for Apple smart display"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Anthropic Launches Claude Duet Globally Without Waitlist",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+   "beats": [
+    {
+     "text": "Number 3: Anthropic has officially launched Claude Duet without a waitlist across more than 150 countries, opening its proactive autonomous work agent to millions of global enterprise users.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Powered by Claude Opus 5.5, the agent includes its own native cloud browser to navigate live websites and connects directly with more than 15,000 external software tools to automate office workflows.",
+     "visual": "web browser",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: Anthropic is pivoting aggressively beyond standard conversational chat to embed persistent digital employees straight into corporate software pipelines. Today's winners are productive remote operators; today's losers are legacy white-collar workflow managers.",
+     "visual": "corporate laptop",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Claude Duet launched across 150+ countries",
+    "Waitlist dropped for autonomous Claude Opus 5.5 agent",
+    "Includes cloud browser and 15,000 app integrations"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Nvidia to Retain Ownership of AI Systems to Stop Smuggling",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "beats": [
+    {
+     "text": "Number 2: Nvidia Chief Executive Officer Jensen Huang told lawmakers the company will stop selling advanced artificial intelligence computer systems outright to select customers, choosing instead to retain ownership of the hardware.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "In testimony before the United States House Intelligence Committee, Huang outlined the plan to stop illicit chip diversion and smuggling into restricted markets by keeping control over server deployments. By leasing computing access rather than transferring physical title, Nvidia gains direct operational oversight of its highest-end systems abroad.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: Retaining hardware title transforms Nvidia from a traditional chip supplier into a global compliance gatekeeper. Today's winner is federal export enforcement; today's loser is independent cloud hardware ownership.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Nvidia will retain ownership of AI cloud systems",
+    "Jensen Huang pitches plan to House Intelligence panel",
+    "Replaces outright hardware sales to curb diversion"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "UK Court Rules AI Model Weights Do Not Infringe Copyright",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+   "beats": [
+    {
+     "text": "And number one: A United Kingdom appeals court has unanimously ruled that artificial intelligence model weights do not infringe copyright, handing Stability AI a major victory against Getty Images.",
+     "visual": "Stability AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The judges concluded that mathematical model parameters do not store actual copies of copyrighted training images, establishing that a trained neural network is not an illegal copy under British copyright law. The decision removes a massive legal threat that could have required foundational model developers to destroy their weights.",
+     "visual": "Royal Courts of Justice",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: This ruling draws a clear legal distinction between consuming creative data during training and distributing counterfeit goods. Today's winner is foundational model training; today's loser is legacy content licensing boards.",
+     "visual": "Getty Images",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Stability AI wins UK copyright appeal against Getty",
+    "Appeals court rules weights do not contain photo copies",
+    "Protects foundational models from mandatory deletion"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Do you agree with British judges that trained model weights contain no copies of original art? Tell us your thoughts below, hit like, subscribe, and we will see you tomorrow on Daily Token A.I. Updates.",
+ "short_title": "Apple Let ChatGPT Take Over Its Screen #Shorts",
+ "short_hook": "Apple just invited ChatGPT and Google Gemini into your living room.",
+ "short_hook_visual": "Apple",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 4,
+   "text": "Apple rolled out software update 27.3 for its new HomeView smart screen.",
+   "visual": "Apple",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 4,
+   "text": "Instead of forcing you to use Siri, the display lets you chat directly with ChatGPT, Claude, and Gemini.",
+   "visual": "smart display",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 4,
+   "text": "You can now run frontier reasoning engines right on your kitchen counter without picking up a phone.",
+   "visual": "kitchen counter",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "For decades, Apple locked hardware down tight to keep competitors out of your home.",
+   "visual": "smartphone app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "Our take: Apple is admitting it needs rival artificial intelligence to sell its own hardware.",
+   "visual": "Apple",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Prefer ChatGPT or Siri at home? Comment below, and follow for AI news three times a day."
+}
