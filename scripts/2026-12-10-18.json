@@ -1,0 +1,322 @@
+{
+ "youtube_title": "Nvidia Filings Reveal White House Role in CEO Crisis",
+ "youtube_description": "Nvidia releases a delayed regulatory filing detailing federal investigations and White House involvement in Jensen Huang's reinstatement, while Nscale pauses data center construction for Anthropic. Anthropic's Claude Fable 5.2 helps discover a new dwarf planet candidate in archival space data. Plus, ChatGPT detects stroke symptoms in a user during a routine tech support conversation.",
+ "tags": [
+  "Nvidia",
+  "Jensen Huang",
+  "Anthropic",
+  "Claude",
+  "ChatGPT",
+  "OpenAI",
+  "Weight Space Labs",
+  "AppSec",
+  "Flora AI",
+  "Citadel Securities",
+  "Conduct AI",
+  "AI News",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "WHITE HOUSE INTERVENES",
+ "thumbnail_visual": "Jensen Huang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Nvidia disclosed federal probes into executive leadership in a delayed SEC filing. Plus, Claude discovers a hidden dwarf planet, and ChatGPT spots a stroke during tech support. This is the afternoon edition of Daily Token A.I. Updates, your Deep Dive on Nvidia's business warnings.",
+ "stories": [
+  {
+   "headline": "Nvidia Filings Detail Probe and White House Role in Huang Crisis",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "beats": [
+    {
+     "text": "Semiconductor powerhouse Nvidia officially disclosed in a delayed regulatory filing with the Securities and Exchange Commission that ongoing federal government investigations and corporate executive turmoil pose severe financial risks to its ongoing global business operations.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The comprehensive quarterly report provided critical new details about federal regulatory inquiries into the company, while officially revealing that the White House was directly involved in reinstating Jensen Huang as chief executive officer following recent executive board disruption.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Beyond leadership stability, Nvidia warned shareholders that aggressive international export compliance enforcement is severely hurting sales performance, creating substantial revenue headwinds across key Asian markets including main commercial channels in China.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The real-world fallout from Nvidia tightening budget discipline has arrived quickly, with cloud deployment firm Nscale announcing a complete halt on construction for a dedicated Anthropic data center project due to Nvidia newly imposed corporate austerity rules.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In a section of the filing overflowing with explicit business risk disclosures, Nvidia cautioned investors that financial instability among specialized neocloud partners could severely impair future hardware order pipelines and threaten balance sheet commitments.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Legal specialists and corporate governance experts emphasize that public regulatory documentation acknowledging presidential administration intervention in a publicly traded technology firm's executive suite represents a historic and troubling precedent for Silicon Valley corporate governance.",
+     "visual": "law firm office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For enterprise software developers and frontier artificial intelligence researchers, the sudden suspension of major data center buildouts signals that cheap compute capacity and rapid infrastructure scaling will likely experience severe capacity bottlenecks over the next year.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Multiple federal enforcement agencies are maintaining close oversight of Nvidia supply chain operations and global distribution partnerships to verify whether recent microchip shipments fully adhered to complex national security export regulations.",
+     "visual": "United States Department of Commerce",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Financial market analysts predict that Nvidia will encounter sustained investor pushback over its capital allocation choices, supplier financing commitments, and heavy exposure to highly leveraged cloud infrastructure projects across the industry.",
+     "visual": "Wall Street",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here is what most coverage misses: overwhelming dominance in hardware manufacturing offers no protection when a technology pioneer becomes entangled in political intervention, tightening trade barriers, and debt-heavy cloud infrastructure defaults all at once.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Nvidia delayed SEC filing discloses federal investigations",
+    "White House involved in reinstating CEO Jensen Huang",
+    "Nscale halts Anthropic data center over Nvidia austerity"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Claude Helps Researcher Discover Dwarf Planet Candidate in Archival Data",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data/",
+   "beats": [
+    {
+     "text": "An astronomy researcher used Anthropic's Claude Fable 5.2 model to discover a previously unknown dwarf planet candidate hiding in public astronomical archives in under five hours.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The space object measures an estimated 700 to 900 kilometers across, making it roughly one-third the size of Pluto, and was independently verified by a research team at the Massachusetts Institute of Technology.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: AI reasoning assistants are turning millions of neglected archival observations into immediate scientific breakthroughs. Coming up, a chatbot's medical intervention saves a user's life during a routine tech conversation.",
+     "visual": "telescope",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Claude Fable 5.2 finds dwarf planet in under five hours",
+    "Candidate measures 700 to 900 kilometers across",
+    "Discovery verified by researchers at MIT"
+   ],
+   "category": "SCIENCE"
+  },
+  {
+   "headline": "ChatGPT Detects User Stroke Symptoms During Tech Support Conversation",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "OpenAI's ChatGPT alerted a user that he was likely having a stroke after noticing increasingly jumbled and coherent words in his messages during a routine technical support interaction.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "BBC News reported that the chatbot immediately urged the man to stop typing and seek emergency medical assistance, leading to rapid hospital evaluation and timely medical treatment.",
+     "visual": "BBC News",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: continuous natural language analysis is unexpectedly transforming conversational chatbots into rapid emergency diagnostic tools.",
+     "visual": "hospital emergency room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "ChatGPT identifies jumbled text during support chat",
+    "Chatbot urges user to seek emergency medical care",
+    "Doctors confirm stroke diagnosis at hospital"
+   ],
+   "category": "SAFETY"
+  },
+  {
+   "headline": "Swiss Startup Weight Space Labs Trains Model Theta on 50,000 Networks",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/how-a-swiss-startup-turned-50000-neural-networks-into-training-data-for-a-single-ai-model/",
+   "beats": [
+    {
+     "text": "Swiss artificial intelligence startup Weight Space Labs introduced Theta, a novel model trained directly on the neural weights of 50,000 pre-existing neural networks.",
+     "visual": "neural network architecture diagram",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "According to the company, Theta can reduce a target model's size by 50 percent, reconstruct it accurately, and train new models nearly three times faster than standard methods.",
+     "visual": "computer server",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: shifting from raw web data to model weight training could bypass data exhaustion entirely.",
+     "visual": "Weight Space Labs",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Weight Space Labs trains Theta on 50,000 neural weights",
+    "Theta reduces target model size by 50 percent",
+    "Accelerates new model training by nearly three times"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Mend.io AppSec Report Finds AI Code Generation Spikes Backlog",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
+   "beats": [
+    {
+     "text": "A survey of 500 security practitioners conducted for Mend.io's 2026 State of AI in AppSec report revealed that automated code output is significantly expanding application security backlogs.",
+     "visual": "Mend.io",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The findings show that while artificial intelligence accelerates code production, security teams rarely own the governance tools required to oversee machine-generated code dependencies.",
+     "visual": "computer code on screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: rapid AI code generation is creating an unmanageable technical debt crisis for software security teams.",
+     "visual": "cybersecurity analyst",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Mend.io surveys 500 security practitioners in 2026",
+    "AI code generation expands security team backlogs",
+    "AppSec teams lack ownership over AI security tools"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Flora Debuts Ivy Canvas AI Agent for Photoshop and Figma Workflows",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/flora-ai-ivy-agent/",
+   "beats": [
+    {
+     "text": "Creative startup Flora launched an artificial intelligence agent named Ivy that replaces traditional text prompt boxes with an interactive digital whiteboard environment.",
+     "visual": "Flora",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Reported by Wired, Ivy connects directly to professional creative tools like Adobe Photoshop and Figma, executing design commands across connected desktop software.",
+     "visual": "Adobe Photoshop",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: shifting control from chat boxes to spatial canvases makes AI integration far more intuitive for visual designers.",
+     "visual": "Figma",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Flora launches Ivy agent with visual canvas interface",
+    "Ivy connects to Adobe Photoshop and Figma software",
+    "Replaces text prompt box with digital whiteboard"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Citadel Securities Study Indicates AI Jevons Paradox Slower Growth",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "beats": [
+    {
+     "text": "New financial research from Citadel Securities and corporate platform Ramp indicates that the artificial intelligence Jevons paradox is beginning to show cracks across corporate balance sheets.",
+     "visual": "Citadel Securities",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The study found that efficiency gains are no longer driving exponential growth in overall compute consumption, challenging the economic justification for massive AI infrastructure spending.",
+     "visual": "Ramp",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: enterprise cost consciousness is finally placing an upper bound on compute consumption growth.",
+     "visual": "stock chart",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Citadel Securities and Ramp report cracking Jevons paradox",
+    "Efficiency gains fail to spur endless compute demand",
+    "Enterprise spending signals ceiling on infrastructure growth"
+   ],
+   "category": "ECONOMICS"
+  },
+  {
+   "headline": "Conduct Hits $1.35B Valuation for AI Modernization Platform",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+   "beats": [
+    {
+     "text": "Software modernization startup Conduct reached a $1.35 billion valuation after its private market valuation surged four and a half times in under six months.",
+     "visual": "Conduct",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Founded by Palantir alumni, Conduct focuses on automating complex legacy enterprise software migration rather than generating simple lines of new source code.",
+     "visual": "Palantir Technologies",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: venture capital is pivoting rapidly from basic coding assistants toward deep enterprise system refactoring.",
+     "visual": "software engineer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Conduct reaches $1.35 billion valuation in six months",
+    "Founded by Palantir alumni for legacy software code",
+    "Focuses on enterprise migration over code generation"
+   ],
+   "category": "FUNDING"
+  }
+ ],
+ "outro": "Would you feel safe taking investment advice or relying on infrastructure managed under White House supervision? Drop your thoughts in the comments below, like this video, and subscribe for our next update this evening!",
+ "short_title": "ChatGPT Saved a Man's Life Mid-Chat #Shorts",
+ "short_hook": "ChatGPT interrupted a routine technical support conversation after noticing something strange in the user's messages.",
+ "short_hook_visual": "ChatGPT",
+ "short_hook_visual_kind": "product",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "A user was asking OpenAI's chatbot for help fixing a technical issue when his typed words became jumbled.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 3,
+   "text": "According to BBC News, ChatGPT analyzed the sudden language shift and immediately warned the man he might be having a stroke.",
+   "visual": "BBC News",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "The artificial intelligence urged him to stop typing and seek immediate emergency medical care.",
+   "visual": "hospital emergency room",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Doctors confirmed the stroke diagnosis at the hospital, crediting the fast medical attention with saving his health.",
+   "visual": "medical doctor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Our read: conversational pattern matching is becoming an unintended safety net in daily digital interactions.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  }
+ ],
+ "short_cta": "Would you trust an AI assistant to catch a medical emergency? Follow for AI news three times a day."
+}
