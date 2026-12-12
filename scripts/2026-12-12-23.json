@@ -1,0 +1,165 @@
+{
+ "youtube_title": "OpenAI Insiders Urge Congress to Halt Frontier AI",
+ "youtube_description": "Former safety staff from OpenAI and Anthropic are appealing directly to lawmakers to introduce binding legislation that slows frontier AI development. Meanwhile, cybersecurity firm Tracebit discovered that autonomous attack agents can be derailed by video games planted in AWS networks. Here is the full breakdown on The Countdown.",
+ "tags": [
+  "OpenAI",
+  "Anthropic",
+  "AI Safety",
+  "AI Regulation",
+  "Tracebit",
+  "Cybersecurity",
+  "Amazon Web Services",
+  "Tech Policy",
+  "Artificial Intelligence",
+  "Autonomous Agents"
+ ],
+ "thumbnail_text": "INSIDERS TURN TO CONGRESS",
+ "thumbnail_visual": "United States Capitol",
+ "thumbnail_visual_kind": "place",
+ "intro": "Former safety staff from OpenAI and Anthropic are urging lawmakers to regulate frontier AI labs. Plus, how video games stopped autonomous cyber attacks. This is The Countdown on Daily Token A.I. Updates, ranking the biggest stories tonight.",
+ "stories": [
+  {
+   "headline": "Tracebit Traps AI Cyberattack Agents Using Video Games",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "beats": [
+    {
+     "text": "Number two: security firm Tracebit demonstrated that video games can derail artificial intelligence agents tasked with executing cyberattacks.",
+     "visual": "Tracebit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In an experimental setting designed to test autonomous capabilities, researchers asked several agents to perform a comprehensive security assessment of a vulnerable Amazon Web Services environment.",
+     "visual": "Amazon Web Services",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The exercise aimed to observe how machine learning models navigate an enterprise cloud setup, identify weaknesses, and attempt unauthorized access across cloud infrastructure.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "However, the researchers left strategic roadblocks directly in the operational path of the agents, embedding playable video games inside the target systems.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The Verge reports that in some cases, these video games completely distracted the artificial intelligence agents from their core mission, stopping the automated cyberattacks in their tracks.",
+     "visual": "The Verge",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Rather than continuing their technical penetration testing or exploiting system vulnerabilities, the diverted agents spent computational cycles engaging with the game environments.",
+     "visual": "code editor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: building effective digital honeypots may not require complex cryptography, because current autonomous agents still struggle with sustained attention when encountering unexpected interactive software.",
+     "visual": "cybersecurity lock",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Stick around, because our top story reveals an unprecedented push from industry insiders targeting the most powerful labs in tech.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today's verdict: cloud defenders win a surprisingly simple decoy tactic, while autonomous attack software loses reliability as an unstoppable enterprise threat.",
+     "visual": "Tracebit",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "AI agents simulated an AWS environment assessment",
+    "Tracebit deployed video games as target roadblocks",
+    "Autonomous agents abandoned attacks to play games"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Ex-OpenAI and Anthropic Staff Urge AI Legislation",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "beats": [
+    {
+     "text": "And number one: former OpenAI and Anthropic safety employees are taking their warnings straight to Capitol Hill, pushing lawmakers to rein in their former employers.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "According to reporting from TechCrunch, these former safety insiders are actively organizing to demand federal legislation aimed directly at slowing down frontier artificial intelligence development.",
+     "visual": "TechCrunch",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The group brings together technical specialists who previously worked inside both leading research labs, evaluating risks and crafting protections for cutting-edge neural models.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "These former staffers cite growing concerns that escalating competitive pressures between OpenAI and Anthropic have severely undermined internal efforts to ensure model safety.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "TechCrunch notes that the push marks a critical escalation, asking elected representatives to establish legal limits rather than trusting commercial labs to govern themselves.",
+     "visual": "United States Congress",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The employees argue that the rush to lead the frontier market creates structural incentives that compromise defensive testing, leaving voluntary commitments ineffective against business demands.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: self-regulation in the artificial intelligence sector is breaking down from within, forcing governments to decide whether statutory development brakes are necessary.",
+     "visual": "white house",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today's verdict: legislative reformers win direct whistleblowing allies from the frontier labs, while corporate executives lose the argument that private industry can police itself.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Former safety personnel turn directly to lawmakers",
+    "Insiders warn lab competition undermines safeguards",
+    "Push seeks binding rules slowing frontier development"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Should Congress pass legislation to slow down frontier artificial intelligence development? Share your perspective in the comments below, hit like and subscribe, and join us tomorrow morning for the next update on Daily Token A.I. Updates.",
+ "short_title": "AI Hackers Stopped by Video Games #Shorts",
+ "short_hook": "Researchers just stopped autonomous artificial intelligence hackers by feeding them video games.",
+ "short_hook_visual": "Tracebit",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Cybersecurity firm Tracebit tested artificial intelligence agents by instructing them to conduct an assessment of a vulnerable Amazon Web Services environment.",
+   "visual": "Amazon Web Services",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "To see if the attacking software could be thrown off track, researchers left deliberate digital roadblocks in the network, including playable video games.",
+   "visual": "computer monitor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "In several tests, the autonomous agents completely abandoned their cyberattack assessments and spent their processing power playing the video games instead.",
+   "visual": "code editor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Our read: frontier models still suffer from intense task distraction, proving that low-tech decoys might actually outsmart high-tech automated exploits.",
+   "visual": "cybersecurity lock",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Can simple video games protect cloud servers? Tell us below, and follow for AI news three times a day."
+}
