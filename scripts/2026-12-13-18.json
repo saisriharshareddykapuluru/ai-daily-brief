@@ -1,0 +1,247 @@
+{
+ "youtube_title": "Nvidia Nanolize Cuts Software Codebases in Half",
+ "youtube_description": "Nvidia Research has introduced Nanolize, an autonomous multi-agent framework that rebuilds open-source software with 45 to 59 percent less code while maintaining full functionality. Meanwhile, OpenAI's GPT-6.3 Astra automates physical microfilm scanning in under twenty minutes for fifty cents a reel. Plus, fresh METR benchmark data suggests the duration of complex tasks artificial intelligence can handle doubles every two to five months.",
+ "tags": [
+  "Nvidia",
+  "Nanolize",
+  "AI coding",
+  "Nvidia Research",
+  "OpenAI",
+  "GPT-6.3 Astra",
+  "Aleph Alpha",
+  "Bienenelfe-Mini",
+  "METR",
+  "AI software engineering",
+  "Computer Use",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "59% CODE GONE",
+ "thumbnail_visual": "Nvidia",
+ "thumbnail_visual_kind": "company",
+ "intro": "Nvidia can now shrink entire software codebases by 59 percent using autonomous agents. Plus, an OpenAI model operates physical microfilm hardware, and Aleph Alpha launches a lightweight German-English model. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Nvidia Unveils Nanolize to Rebuild Software with 59% Less Code",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+   "beats": [
+    {
+     "text": "Nvidia Research has officially introduced Nanolize, an experimental artificial intelligence method engineered to rebuild bloated software repositories from the ground up.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "When deployed against real open-source codebases, Nanolize succeeded in shrinking total code volume by 45 to 59 percent on average while maintaining every single functional capability of the software.",
+     "visual": "computer programming",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Modern software engineering has long struggled with progressive code bloat, where decades of incremental patches, redundant dependencies, and legacy boilerplate create fragile systems that are expensive to run and difficult to maintain.",
+     "visual": "source code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Rather than relying on simple automated refactoring scripts, Nanolize approaches the challenge by assigning autonomous artificial intelligence agents to analyze the operational behavior of an existing application and rebuild it entirely from scratch.",
+     "visual": "software developer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "One agent acts as an architectural developer, tasked with crafting fresh, concise, and modern implementations of the target program without inheriting legacy cruft.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "A second independent agent is responsible for creating a comprehensive verification suite, rigorously testing every expected output, edge case, and system interface to guarantee operational equivalence.",
+     "visual": "software testing",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Crucially, Nvidia implemented an architectural firewall between these systems that completely separates the agent writing the software from the agent designing the test suite.",
+     "visual": "firewall",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This isolation prevents the coding agent from gaming the test criteria, memorizing expected assertion values, or writing superficial shortcuts that pass validation without actually implementing the required logic.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For open-source communities and commercial software enterprises, cutting codebase size by more than half drastically reduces memory overhead, accelerates compile times, and limits the attack surface available for security vulnerabilities.",
+     "visual": "GitHub",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The research demonstrates that frontier model agents are advancing beyond merely writing additive snippets of code and are becoming capable of structural architectural synthesis.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The big question going forward is whether this agentic rewriting methodology can safely scale to proprietary enterprise systems featuring millions of interconnected legacy dependencies.",
+     "visual": "office building",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: this marks a pivotal shift in how the software industry evaluates productivity. In an era where AI can generate infinite lines of code in seconds, the highest-value tool might actually be the one that systematically deletes code and leaves behind only the bare functional essentials.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Rebuilds open-source projects with 45 to 59% less code",
+    "Retains full functionality while rewriting from scratch",
+    "Uses isolated firewall between coding and testing agents"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "GPT-6.3 Astra Runs Robotic Microfilm Scanner in 20 Minutes",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+   "beats": [
+    {
+     "text": "Historian Mark Humphries conducted a hands-on experiment where OpenAI's GPT-6.3 Astra autonomously learned to control a physical robotic microfilm scanner in just twenty minutes using Computer Use capabilities.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model took direct control of the optical hardware, adjusting the physical camera focus and digital zoom, digitizing pages in just 3.7 seconds each, and properly naming the output files.",
+     "visual": "microfilm",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Operating the entire apparatus cost roughly fifty cents per microfilm reel, proving that multimodal agents can handle laborious archival and mechanical hardware workflows for negligible expense. Coming up next, new data reveals how fast the planning horizon of artificial intelligence is expanding across complex tasks.",
+     "visual": "archive",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Mastered microfilm scanner controls in 20 minutes",
+    "Processed pages in 3.7 seconds for 50 cents a reel",
+    "Adjusted physical optical zoom and focus independently"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "METR Data Shows AI Task Duration Doubles Every 2 to 5 Months",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critic-expect/",
+   "beats": [
+    {
+     "text": "Research and evaluation data published by the organization METR shows that the effective duration of tasks artificial intelligence can successfully complete is doubling every two to five months.",
+     "visual": "METR",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In a detailed analytical breakdown, Benjamin Todd argues that messy, open-ended disciplines such as complex legal analysis and nuanced philosophical reasoning do not represent permanent barriers for artificial intelligence.",
+     "visual": "law library",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Instead, because performance gains on hard-to-evaluate subjects take longer to measure and verify, these capabilities arrive on a noticeable delay rather than hitting an impenetrable theoretical wall.",
+     "visual": "research laboratory",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Task length handled by AI doubles every 2 to 5 months",
+    "Open-ended legal and philosophical gains arrive later",
+    "METR benchmark data tracks complex task horizons"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Aleph Alpha Launches 11.9B Bienenelfe-Mini MoE Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+   "beats": [
+    {
+     "text": "German artificial intelligence lab Aleph Alpha has officially released Bienenelfe-Mini, an open-weights mixture-of-experts model designed specifically for bilingual English and German language processing.",
+     "visual": "Aleph Alpha",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While the complete architecture contains 11.9 billion total parameters, it only activates 0.65 billion parameters during inference, allowing it to execute smoothly on a single consumer graphics processing unit.",
+     "visual": "graphics processing unit",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Aleph Alpha released the model under an open Apache 2.0 software license, alongside fully transparent checkpoints saved from every distinct phase of its pretraining and alignment process.",
+     "visual": "server rack",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "11.9B parameter MoE with 0.65B active parameters",
+    "Runs on 1 GPU under Apache 2.0 license",
+    "Includes checkpoints from every training stage"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "AI Viking Imagery Linked to Far-Right Political Content",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "beats": [
+    {
+     "text": "A massive wave of synthetic, algorithmically generated video clips depicting hyper-stylized Nordic warriors and Viking mythology has flooded social media feeds in recent weeks.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "An investigation from TechCrunch highlights that these synthetic aesthetic trends frequently echo Viking-inspired visual tropes that historically linger around online far-right political movements and subcultures.",
+     "visual": "social media",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Digital culture researchers emphasize that automated visual generation makes it trivial to mass-produce stylized folklore imagery at scale, masking partisan cultural messaging behind engaging algorithmic spectacles.",
+     "visual": "computer screen",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Synthetic Viking video clips proliferate online",
+    "Visuals echo imagery co-opted by far-right groups",
+    "TechCrunch highlights political undertones of trends"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Would you trust an autonomous artificial intelligence agent to delete half your company's codebase if every test suite still passed? Leave your thoughts in the comments below, tap like, and subscribe so you do not miss our evening update.",
+ "short_title": "Nvidia AI Cuts Software Code in Half #Shorts",
+ "short_hook": "Nvidia just taught AI to delete 59 percent of software code.",
+ "short_hook_visual": "Nvidia",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Nvidia Research introduced Nanolize, an agent framework that rebuilds open-source projects completely from scratch.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "It cuts bloated code by 45 to 59 percent while preserving every single original function.",
+   "visual": "computer programming",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "To prevent cheating, a strict firewall separates the agent coding the program from the agent building the tests.",
+   "visual": "firewall",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "This means everyday apps could soon run faster and carry far fewer hidden bugs.",
+   "visual": "smartphone app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "The future of coding is no longer about writing more lines, but pruning away the digital clutter.",
+   "visual": "source code",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you trust AI to rewrite your software? Comment below and follow for AI news three times a day."
+}
