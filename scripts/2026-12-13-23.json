@@ -1,0 +1,230 @@
+{
+ "youtube_title": "AI Rewrites the Web Every 15 Days",
+ "youtube_description": "New data reveals artificial intelligence now generates the equivalent volume of the entire public internet every fifteen days. Anthropic surveyed half a million Claude users across one hundred eighty countries, uncovering massive user anxiety about overreliance and cognitive decline. We count down the day's major artificial intelligence stories in this evening edition.",
+ "tags": [
+  "AI news",
+  "Anthropic",
+  "Claude",
+  "Claude Code",
+  "AI research",
+  "artificial intelligence",
+  "tech news",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "REWRITING THE WEB",
+ "thumbnail_visual": "Internet",
+ "thumbnail_visual_kind": "scene",
+ "intro": "AI models now write the entire public internet every fifteen days. Plus, Anthropic surveys half a million Claude users, and thousands fear losing their independent thinking. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Maximizing Everyday Output From Claude",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2338825/how-get-better-results-claude/",
+   "beats": [
+    {
+     "text": "Number 4: a comprehensive practical guide from Engadget outlines exactly how regular users can extract dramatically sharper, professional results from Anthropic's Claude assistant.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The breakdown details how adjusting conversational setups, specifying persona roles, and setting strict structural formatting guidelines can instantly transform mediocre outputs into high-value drafts.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Instead of treating the chatbot like a conventional search bar with vague prompts, power users provide explicit context, concrete constraints, and reference examples before generating complex material.",
+     "visual": "computer keyboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Engadget stresses that breaking complex analytical assignments into smaller iterative tasks keeps the model tightly aligned while drastically minimizing conversational misunderstandings and unnecessary hallucinations.",
+     "visual": "software developer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: frontier artificial intelligence is only as reliable as the user directing it, making structured prompting literacy the defining workplace skill of this generation.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Today's winner: operators who learn deliberate prompting craft, while casual users continue to blame model performance on poorly constructed initial instructions.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Guidance targets casual Claude prompt strategies",
+    "Iterative workflows boost assistant output",
+    "Refining context windows cuts wasted prompts"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "Claude Users Prioritize Safety Above All",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "beats": [
+    {
+     "text": "Number 3: Anthropic surveyed 490,074 users across Claude and its developer tool Claude Code, discovering that artificial intelligence safety is their single biggest request.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The sweeping company inquiry asked participants in depth how generative technology has reshaped their daily personal routines, creative projects, and active professional lives.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Rather than demanding faster token generation or massive compute scaling, both enterprise coders and general subscribers pushed the company to prioritize verifiable safeguards and model dependability.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Anthropic gathered this direct user feedback to evaluate community priorities as autonomous coding assistants and conversational agents become deeply embedded in modern corporate workflows.",
+     "visual": "software developer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: software creators usually assume power users want unchecked speed, but developers working with autonomous tools are increasingly demanding predictability and defensive guardrails above all else.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's winner: Anthropic's safety-first architecture philosophy, proven to match the exact operational priorities of its paying developer audience.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Anthropic polled 490,074 Claude and Code users",
+    "AI safety emerged as the number-one request",
+    "Users prioritize reliability over raw model speed"
+   ],
+   "category": "SURVEY"
+  },
+  {
+   "headline": "Survey Reveals Deep Fear of AI Dependency",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+   "beats": [
+    {
+     "text": "Number 2: in Anthropic's massive survey of nearly 500,000 Claude users spanning 180 countries, approximately 215,000 respondents raised the subject of artificial intelligence dependence completely unprompted.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Among those who flagged the topic, 62 percent explicitly reported that they have already witnessed themselves or their colleagues relying far too heavily on generative systems.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The survey reveals that for many knowledge workers, the single greatest fear is gradually forfeiting their foundational ability to analyze complex issues and think independently.",
+     "visual": "human brain",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: cognitive outsourcing has transitioned from speculative philosophy into an acute psychological reality, exposing deep user unease with total intellectual reliance on digital companions.",
+     "visual": "smartphone screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's loser: individual cognitive independence, as frontline professionals worldwide admit that constant algorithmic assistance is actively eroding their personal analytical confidence.",
+     "visual": "thoughtful person",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Stay tuned for our top story, revealing the staggering velocity at which modern machine outputs are eclipsing all human-authored content online.",
+     "visual": "Internet",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "215,000 respondents cited AI dependence unprompted",
+    "62% noticed heavy reliance in themselves or peers",
+    "Survey spanned 180 countries across Claude users"
+   ],
+   "category": "SOCIETY"
+  },
+  {
+   "headline": "AI Matches Entire Public Web Text Every 15 Days",
+   "source": "Hacker News",
+   "link": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "beats": [
+    {
+     "text": "And number one: new research published by sid dot ai reveals that artificial intelligence systems now generate the text equivalent of the entire public internet every fifteen days.",
+     "visual": "Internet",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The comprehensive investigation tracked planetary large language model token volume, measuring real-time machine generation directly against the cumulative human text created across decades of web publishing.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Humanity took decades to assemble the vast repositories of blogs, news articles, academic research, and public web code that define modern digital archives.",
+     "visual": "library books",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today, commercial APIs and local open models churn out that astronomical volume of synthetic material every single fortnight, fundamentally shifting the composition of global digital content.",
+     "visual": "server rack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: training future models on clean human data will soon be mathematically impossible as synthetic text aggressively overwhelms public indexing pipelines.",
+     "visual": "cloud infrastructure",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's winner: massive algorithmic generation, while the provenance of the open human internet faces an irreversible dilution.",
+     "visual": "web browser",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI writes equivalent of public web every 15 days",
+    "Machine generation vastly outpaces human writing",
+    "Rapid synthetic volume threatens future web indexing"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Are you worried synthetic text will completely ruin the open internet, or can filtration systems save it? Share your thoughts below, like the video, and subscribe to catch us tomorrow morning.",
+ "short_title": "AI Replaces the Web Every 15 Days #Shorts",
+ "short_hook": "AI models now generate the entire public internet every fifteen days.",
+ "short_hook_visual": "Internet",
+ "short_hook_visual_kind": "scene",
+ "short_beats": [
+  {
+   "story_index": 4,
+   "text": "Research comparing machine output to human writing found artificial intelligence creates the public web's entire volume every two weeks.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "Decades of human blogs, digital archives, and coding forums are now completely matched in token count every fifteen days.",
+   "visual": "library books",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "That means standard web searches will soon encounter vastly more algorithmic text than authentic human thoughts or verified articles.",
+   "visual": "web browser",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "Even worse, future frontier artificial intelligence models will be forced to train on recycled machine outputs rather than human insight.",
+   "visual": "server rack",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "The original human internet is being permanently diluted by an unstoppable flood of automated data.",
+   "visual": "laptop computer",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Can search engines survive synthetic text? Comment below and follow for AI news three times a day."
+}
