@@ -1,0 +1,326 @@
+{
+ "youtube_title": "OpenAI's Alien Math Proof Stuns Top Professors",
+ "youtube_description": "OpenAI releases a controversial 150-page mathematical manuscript attempting to prove the extended Riemann hypothesis. Google introduces Nano Banana 3 with surgical image layer editing that challenges visual authenticity. Stanford researchers discover that human organizational management principles double AI agent problem-solving performance. Plus, Cloudflare drops its Clef 2 open-weight decision model for fast edge classification.",
+ "tags": [
+  "OpenAI",
+  "Riemann Hypothesis",
+  "Google Nano Banana",
+  "AI News",
+  "Stanford AI",
+  "Cloudflare",
+  "AlphaFold",
+  "GPT-6.3 Astra",
+  "Artificial Intelligence",
+  "DeepMind",
+  "Daily Token AI",
+  "Machine Learning"
+ ],
+ "thumbnail_text": "SUPERHUMAN MATH PROOF",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "A math professor calls OpenAI's new proof a psychedelic dream. Plus, Google unleashes surgical photo editing, and Stanford builds corporate management for artificial intelligence agents. This is Daily Token A.I. Updates and your Morning Briefing.",
+ "stories": [
+  {
+   "headline": "OpenAI 150-Page Math Proof Stuns Academic Researchers",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+   "beats": [
+    {
+     "text": "Mathematics professor Abhishek Saha described OpenAI's new one hundred fifty page mathematical manuscript as a psychedelic dream conjured by a superhuman machine.",
+     "visual": "Abhishek Saha",
+     "visual_kind": "person"
+    },
+    {
+     "text": "OpenAI published twelve theoretical papers attempting to resolve the extended Riemann hypothesis without standard academic peer review. Saha noted the document bears little resemblance to recognisable human mathematics.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The work has drawn intense scrutiny from leading mathematicians across global research centers including the Massachusetts Institute of Technology.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: when frontier models generate alien proofs that human experts struggle to decipher, the verification bottleneck replaces discovery as mathematics' hardest challenge.",
+     "visual": "blackboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Manuscript spans 150 pages on Riemann hypothesis",
+    "Abhishek Saha calls the proof a psychedelic dream",
+    "OpenAI published 12 papers without peer review"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Google Nano Banana 3 Brings Surgical Image Manipulation",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "beats": [
+    {
+     "text": "Google introduced Nano Banana 3, an advanced visual editing model designed to manipulate environmental lighting, individual image layers, and embedded text with surgical precision.",
+     "visual": "Nano Banana 3",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Wired tested the software and found its granular control makes passing off synthetic alterations as original camera captures easier than ever before.",
+     "visual": "Wired",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model reflects Google's aggressive push to replace traditional digital darkroom workflows with direct neural image manipulation.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: as neural editing erases the boundary between retouching and fabrication, digital provenance becomes essential for everyday media. Later, we reveal how molecular biology just received over one hundred million automated predictions.",
+     "visual": "digital photography",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Nano Banana 3 enables surgical visual editing",
+    "Wired notes edits are indistinguishable from real",
+    "Controls lighting, individual layers, and text"
+   ],
+   "category": "PRODUCT"
+  },
+  {
+   "headline": "Stanford Proves Corporate Management Boosts AI Agents",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+   "beats": [
+    {
+     "text": "Stanford University researchers revealed that organizing autonomous artificial intelligence agents using decades of human management science more than doubles their performance.",
+     "visual": "Stanford University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "According to findings covered by The Decoder, coordinated agent teams structured with corporate hierarchy solved seventy-eight percent of difficult math benchmarks.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In sharp contrast, independent agents operating entirely on their own managed to solve only thirty-five percent of the identical problem set.",
+     "visual": "computer programming",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: the future of enterprise software is not a smarter single model, but specialized digital teams governed by proven human organizational structures.",
+     "visual": "office meeting room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Stanford tests corporate structures on AI agents",
+    "Managed agents solved 78% of difficult math tests",
+    "Isolated agents solved only 35% of same problems"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Cloudflare Releases Clef 2 Decision Model on Edge Workers",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+   "beats": [
+    {
+     "text": "Cloudflare launched Clef 2, an open-weight decision model hosted directly on its Workers platform to power ultra-fast automated workflows.",
+     "visual": "Cloudflare",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The lightweight system runs on an Apache 2.0 license using a Qwen4 mixture-of-experts architecture, evaluating text, data formats, and up to thirty-two images simultaneously.",
+     "visual": "Clef 2",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Instead of writing text responses, Clef 2 outputs precise probabilities for twenty-four cents per million input tokens across the global Cloudflare edge network.",
+     "visual": "Cloudflare Workers",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: Cloudflare is bypassing conversational chat to own the high-volume classification layer, making edge micro-decisions cheap enough to embed in every web request.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Cloudflare launches Clef 2 on Workers platform",
+    "Processes text, data, and up to 32 images",
+    "Costs 24 cents per million input tokens"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Google DeepMind Releases AlphaFold Kinome With 154M Data Points",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+   "beats": [
+    {
+     "text": "Google DeepMind released AlphaFold Kinome, delivering one hundred fifty-four million biological predictions detailing how cellular proteins interact across six species.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Built on the AlphaFold 3 architecture, the system maps serine and threonine kinases, ranking specific phosphorylation sites directly inside the public AlphaFold Database.",
+     "visual": "AlphaFold",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This massive data catalog provides biomedical researchers with an unprecedented roadmap to decode intracellular signaling cascades without running expensive, multi-year laboratory assays.",
+     "visual": "laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "What most coverage misses: DeepMind is systematically cataloging cellular mechanics, transforming biotechnology from trial-and-error chemistry into predictable computational engineering.",
+     "visual": "biochemistry",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "DeepMind logs 154M kinase interaction predictions",
+    "Built on AlphaFold 3 architecture across 6 species",
+    "Publishes kinase data inside AlphaFold Database"
+   ],
+   "category": "SCIENCE"
+  },
+  {
+   "headline": "OpenAI Releases GPT-6.3 Astra Flagship at Flat API Pricing",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "beats": [
+    {
+     "text": "OpenAI released GPT-6.3 Astra, its brand-new flagship model targeting advanced software development, visual design, and complex enterprise projects.",
+     "visual": "GPT-6.3 Astra",
+     "visual_kind": "product"
+    },
+    {
+     "text": "OpenAI reported a sixty-seven point three percent benchmark score on Terminal-Bench 4.1 while maintaining developer pricing at eight dollars and forty dollars.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model introduces a twenty-four hour persistent reasoning mode that allows algorithms to systematically chew through multi-step technical challenges over long horizons.",
+     "visual": "computer terminal",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: holding developer API pricing flat while unlocking day-long cognitive execution is OpenAI's aggressive attempt to defend market share against aggressive open-weight rivals.",
+     "visual": "software development",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI launches GPT-6.3 Astra flagship model",
+    "Scores 67.3% on Terminal-Bench 4.1 benchmark",
+    "Features a 24-hour persistent reasoning mode"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "OpenAI Details Codex Persistent Mode for Autonomous Coding",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+   "beats": [
+    {
+     "text": "OpenAI detailed Codex's Persistent Mode, a new capability allowing GPT-6.3 Astra to execute long-term engineering tasks without repeated user prompts.",
+     "visual": "Codex",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The Decoder reports the system handles complete software migrations and three-dimensional scene creation by autonomously self-refining its code during active execution cycles.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While paused in its resting state the agent consumes zero billable tokens, though sustained autonomous development can quickly drain subscription usage quotas.",
+     "visual": "computer server",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: shifting from synchronous prompting to autonomous background agents turns coding tools into digital contractors that deliver finished outcomes while engineers sleep.",
+     "visual": "programmer workspace",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "OpenAI details Codex Persistent Mode capability",
+    "Executes long-term tasks without repeated prompts",
+    "Uses zero billable tokens while in resting state"
+   ],
+   "category": "DEV TOOLS"
+  },
+  {
+   "headline": "Technical Guide Maps LLM Training Stages From Web to Reasoning",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+   "beats": [
+    {
+     "text": "MarkTechPost published a comprehensive technical blueprint detailing how frontier models evolve from raw web crawl tokens into sophisticated reasoning engines.",
+     "visual": "MarkTechPost",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The analysis tracks pre-training token prediction across trillion-token corpora before applying supervised fine-tuning, preference optimization, and targeted reinforcement learning.",
+     "visual": "data center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The breakdown highlights exact training metrics from landmark architectures including Llama 3, Chinchilla, InstructGPT, and modern DeepSeek reasoning pipelines.",
+     "visual": "Llama",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: raw computational scale during pre-training is no longer the sole differentiator; post-training reinforcement algorithms now decide frontier dominance.",
+     "visual": "neural network",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "MarkTechPost details two-phase training pipeline",
+    "Covers pre-training and post-training alignment",
+    "Analyzes metrics from Llama 3 and DeepSeek"
+   ],
+   "category": "EXPLAINER"
+  }
+ ],
+ "outro": "Can human mathematicians ever trust a machine proof that reads like a psychedelic dream? Share your perspective in the comments below. Hit like, subscribe, and join us for our afternoon edition update.",
+ "short_title": "Google's New AI Edits Photos Without a Trace #Shorts",
+ "short_hook": "Google just made it nearly impossible to spot fake photos.",
+ "short_hook_visual": "Google",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Google released a new image editing model called Nano Banana 3 that manipulates photos with surgical precision.",
+   "visual": "Nano Banana 3",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Instead of generating full pictures from scratch, it isolates individual visual layers, changes scene lighting, and rewrites text seamlessly.",
+   "visual": "smartphone photo",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Reporters at Wired tested the system and confirmed synthetic edits look completely authentic to the human eye.",
+   "visual": "Wired",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "That means anyone can subtly alter real camera snapshots and pass off synthetic tweaks as genuine evidence on social media.",
+   "visual": "social media app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: as editing tools get this precise, trusting untouched photos on your phone screen is officially over.",
+   "visual": "smartphone",
+   "visual_kind": "product"
+  }
+ ],
+ "short_cta": "Would you trust online photos? Answer below and follow for AI news three times a day."
+}
