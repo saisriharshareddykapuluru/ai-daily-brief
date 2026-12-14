@@ -1,0 +1,334 @@
+{
+ "youtube_title": "Meta Spent Millions Secretly Scanning Millions of Books",
+ "youtube_description": "Meta reportedly purchased and scanned millions of physical books to train its AI models, potentially destroying them in the process to avoid piracy concerns. Meanwhile, 81 U.S. government agencies were hit by an AI-powered hack, and Google is rolling out its new Gemini agent to compete with Meta's Muse. We also look at the rising demand for data centers and the growing fear of AI dependency in the enterprise.",
+ "tags": [
+  "AI News",
+  "Meta",
+  "Google Gemini",
+  "Artificial Intelligence",
+  "Tech News",
+  "Data Centers",
+  "Cybersecurity",
+  "Daily Token A.I. Updates",
+  "Deep Dive",
+  "OpenAI",
+  "Enterprise AI",
+  "Tech Ethics"
+ ],
+ "thumbnail_text": "META'S SECRET SCANNING",
+ "thumbnail_visual": "Meta",
+ "thumbnail_visual_kind": "company",
+ "intro": "Meta reportedly bought and destroyed millions of physical books to train its latest AI models, according to leaked internal documents. Plus, a massive cyberattack hits 81 government agencies, and Google launches a new agent. This is Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Meta's Secret Book-Scanning Operation Revealed",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "beats": [
+    {
+     "text": "Meta reportedly launched a secret, massive book-scanning operation to train its artificial intelligence models.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Internal documents revealed as part of ongoing copyright lawsuits suggest the company purchased millions of physical books to feed its algorithms.",
+     "visual": "Library",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The strategy was explicitly designed to avoid the legal complexity of book piracy concerns by purchasing the physical copies and running them through industrial-grade scanners.",
+     "visual": "Scanner",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Reports from Politico indicate that many of these titles were potentially destroyed during the high-speed industrial scanning process to ensure efficient data ingestion.",
+     "visual": "Scanner",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Meta was particularly interested in acquiring high-quality science, technology, engineering, and mathematics textbooks to boost model reasoning capabilities.",
+     "visual": "Textbook",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This endeavor, known as Project Vellum, highlights the extreme lengths major technology firms are going to for proprietary training data in a competitive market.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The sheer scale of this operation raises significant questions about copyright ownership and the physical cost of digital artificial intelligence expansion.",
+     "visual": "Courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Critics argue that destroying physical knowledge to build digital models sets a dangerous and potentially illegal precedent for intellectual property rights.",
+     "visual": "Courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This story exposes the desperate, unchecked hunger for high-quality data that defines the current artificial intelligence arms race.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "When companies start buying and destroying physical assets just to feed algorithms, we have moved beyond simple software development into a new era of resource extraction.",
+     "visual": "Data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This signals that the primary bottleneck for artificial intelligence development is no longer just compute power; it is the curation of human-authored, verified knowledge.",
+     "visual": "Data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Expect increased legal scrutiny as creators and publishers realize the physical reality behind the digital training sets that power today's most advanced systems.",
+     "visual": "Courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The industry must now grapple with whether the efficiency of AI models justifies the destruction of the very books that provided their training intelligence.",
+     "visual": "Library",
+     "visual_kind": "place"
+    },
+    {
+     "text": "This revelation forces a conversation about the sustainability of current AI training methods and the ethical implications of treating physical literature as disposable raw material.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Meta scanned millions of physical books",
+    "Project Vellum focused on STEM textbooks",
+    "Many books were destroyed during scanning"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "81 US Government Agencies Hit by AI-Powered Hack",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/",
+   "beats": [
+    {
+     "text": "Hackers recently exploited a Microsoft vulnerability to breach 81 United States government agencies in just thirteen hours, demonstrating the speed of modern exploits.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Security firms suspect the attackers utilized a specialized open-source artificial intelligence tool to harvest credentials at record speed across vulnerable networks.",
+     "visual": "Cybersecurity",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Agencies impacted include NASA, signaling a major failure in automated defense systems against increasingly autonomous artificial intelligence-driven threats.",
+     "visual": "NASA",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "81 agencies breached in 13 hours",
+    "Open source AI used to steal credentials"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Google Launches New Gemini Agent",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "beats": [
+    {
+     "text": "Google is rolling out a new agentic version of Gemini to users in the United States, Canada, Australia, and South Korea.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The tool is designed to work in a continuous thread and proactively assist users, mirroring capabilities seen in Meta's Muse, which has set a new standard.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This shift marks Google's latest effort to move away from traditional chatbot interactions toward fully autonomous, proactive agents that anticipate user requirements.",
+     "visual": "Smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Available in US, Canada, Australia, South Korea",
+    "Proactive agent works in continuous threads"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Tony Blair Calls for More Data Centers",
+   "source": "BBC News",
+   "link": "https://www.bbc.com/news/articles/cjkgk7zqvweqo",
+   "beats": [
+    {
+     "text": "Former British Prime Minister Tony Blair says the United Kingdom must urgently build more data centers to stay competitive in the global artificial intelligence economy.",
+     "visual": "Tony Blair",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Blair argues that artificial intelligence without the supporting physical data centers is like the industrial revolution without coal, essential for progress.",
+     "visual": "Data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "He emphasizes that the country risks falling behind if it does not address these infrastructure gaps immediately.",
+     "visual": "Data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Blair warns of infrastructure gaps",
+    "Data centers compared to industrial coal"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "62 Percent of AI Leaders Fear Disclosing ROI",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/innovation/ai-roi-enterprise-dataiku-2026-survey/",
+   "beats": [
+    {
+     "text": "A new industry survey reveals that 62 percent of business leaders are afraid to report return on investment figures to their investors.",
+     "visual": "Business meeting",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "While agents have demonstrably boosted productivity, many firms still struggle to track exactly what their artificial intelligence systems are doing or costing in practice.",
+     "visual": "Business meeting",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This lack of transparency makes it difficult for executives to justify ongoing budget allocations for advanced agentic software.",
+     "visual": "Business meeting",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "62 percent of leaders hide ROI",
+    "Difficulty tracking agent costs"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "DeepSeek Updates Flash Model for Faster Agents",
+   "source": "The Decoder",
+   "link": "https://www.the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+   "beats": [
+    {
+     "text": "DeepSeek has updated its V4.1-Flash model to include parallel tool calls, allowing for significantly faster task completion for autonomous agents.",
+     "visual": "DeepSeek",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Despite substantial performance improvements, the model still trails leading proprietary systems in major benchmark testing and real-world application speed.",
+     "visual": "DeepSeek",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company is pushing hard to close this gap by expanding computer control capabilities within its software ecosystem.",
+     "visual": "DeepSeek",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Parallel tool calls added",
+    "Performance gap with leaders remains"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Cryptographers Warn Against AI Research Filters",
+   "source": "The Decoder",
+   "link": "https://www.the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+   "beats": [
+    {
+     "text": "OpenAI and Anthropic are blocking cryptography-related features in their models due to intense pressure from the National Security Agency.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Experts like Paul Grubbs warn that these filters hinder legitimate research and create dangerous knowledge gaps in modern cybersecurity efforts.",
+     "visual": "Paul Grubbs",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Grubbs suggests that limiting AI's understanding of encryption could leave the broader digital landscape more vulnerable to future attacks.",
+     "visual": "Paul Grubbs",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "NSA pressures AI labs on crypto",
+    "Research filters may hurt security"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "NORAD and OpenAI Collaborate on Holiday AI",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "beats": [
+    {
+     "text": "OpenAI is partnering with NORAD to bring new holiday activities to ChatGPT users this season as part of their seasonal outreach.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Users can now design elf outfits, create custom coloring pages from toy ideas, or generate festive holiday stories using the model.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The collaboration aims to combine traditional holiday tracking with modern generative tools for a unique user experience.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Holiday activities in ChatGPT",
+    "Collaboration with NORAD"
+   ],
+   "category": "LAUNCH"
+  }
+ ],
+ "outro": "Do you think destroying books to train AI is a necessary evil for progress, or is it a step too far? Let us know in the comments, and please like and subscribe for our next update.",
+ "short_title": "Meta's Secret Book Destruction #Shorts",
+ "short_hook": "Meta secretly bought and destroyed millions of books for AI training.",
+ "short_hook_visual": "Meta",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Meta allegedly launched a secret project to buy and scan millions of physical books.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "Many of these books were reportedly destroyed during the industrial scanning process to avoid copyright piracy issues.",
+   "visual": "Scanner",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 1,
+   "text": "The company was specifically hunting for STEM textbooks to feed their latest AI models.",
+   "visual": "Textbook",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 1,
+   "text": "This project highlights how far tech giants will go to secure high-quality training data.",
+   "visual": "Data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Our read: When physical books become fuel for software, the value of human knowledge is being fundamentally redefined.",
+   "visual": "Library",
+   "visual_kind": "place"
+  }
+ ],
+ "short_cta": "Is destroying books to train AI worth the cost? Comment below and follow for AI news three times a day."
+}
