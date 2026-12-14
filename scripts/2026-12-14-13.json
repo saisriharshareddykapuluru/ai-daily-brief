@@ -1,0 +1,318 @@
+{
+ "youtube_title": "Doctors Paid $500 an Hour to Build AI Clones",
+ "youtube_description": "Startups are paying physicians 500 dollars an hour to train synthetic replicas for pharmaceutical market research. Meanwhile, Anthropic chief executive Dario Amodei admits researchers still do not understand how frontier models work, and cyber defenders use Tetris to distract autonomous hackers. Here is your morning AI briefing.",
+ "tags": [
+  "AI",
+  "Artificial Intelligence",
+  "Tech News",
+  "Anthropic",
+  "Dario Amodei",
+  "AI Agents",
+  "Healthcare AI",
+  "Cybersecurity",
+  "Nvidia",
+  "Jensen Huang"
+ ],
+ "thumbnail_text": "DOCTORS GET CLONED",
+ "thumbnail_visual": "stethoscope",
+ "thumbnail_visual_kind": "scene",
+ "intro": "Doctors are now earning 500 dollars an hour building artificial intelligence clones. Plus, classic video games trap autonomous cyber attackers, and Anthropic admits it cannot explain its own systems. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Physicians Earn $500 an Hour to Create AI Clones",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "beats": [
+    {
+     "text": "Startups are paying medical doctors up to 500 dollars an hour to construct digital duplicates of their professional minds.",
+     "visual": "stethoscope",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Pharmaceutical companies spend billions every year questioning physicians about prescription habits, and new ventures bet drugmakers will pay to quiz synthetic replicas instead.",
+     "visual": "pharmaceutical laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Engineers interview clinicians extensively to map diagnostic instincts, treatment biases, and nuanced clinical judgment into specialized software personas.",
+     "visual": "doctor office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: this marks a pivot where elite human expertise gets monetized as persistent software assets, turning rare medical advisory time into an on-demand commodity.",
+     "visual": "computer server",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Doctors receive $500 hourly rates to build AI clones",
+    "Drugmakers seek cheaper surveys on prescription choices",
+    "Startups replicate human diagnostic and clinical logic"
+   ],
+   "category": "MEDICINE"
+  },
+  {
+   "headline": "Tetris Traps Slow Down Autonomous AI Hackers",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "beats": [
+    {
+     "text": "Security researchers discovered that vintage games like Tetris can actively derail automated computer break-ins.",
+     "visual": "Tetris",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Defenders set up digital decoys and recreational software traps that consume computing cycles and stall autonomous exploit agents during unauthorized network intrusions.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "However, benchmark tests show that newer frontier reasoning models are already figuring out methods to bypass these interactive puzzle roadblocks.",
+     "visual": "cybersecurity command center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: automated intrusion defense is turning into a battle of attention spans, where buying human engineers minutes can prevent catastrophic breaches. Stay tuned, because an unexpected emotional hack for struggling virtual assistants is coming up later in the show.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Classic puzzles divert autonomous exploit tools",
+    "Interactive traps stall active network intrusions",
+    "Next-generation models begin bypassing game decoys"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Anthropic Chief Says We Do Not Know How AI Works",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Anthropic chief executive Dario Amodei publicly conceded that scientists still lack fundamental understanding of how large neural networks operate.",
+     "visual": "Dario Amodei",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Speaking with CBS, Amodei explained that cultivating cutting-edge intelligence resembles growing a plant far more than engineering a bridge with predictable tolerances.",
+     "visual": "CBS",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The admission highlights a widening split between rapid commercial deployment and the infant field of mechanistic interpretability research.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: when the builders of top safety models admit internal mechanics remain opaque, regulatory pushes for verifiable verification will intensify across every enterprise sector.",
+     "visual": "artificial intelligence lab",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Amodei compares training models to cultivating plants",
+    "Internal mechanisms remain opaque even to top builders",
+    "Interpretability research lags behind commercial rollouts"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "AI Hulud Campaign Directly Targets Software Agents",
+   "source": "Hacker News",
+   "link": "https://www.air.security/blog-posts/ai-hulud",
+   "beats": [
+    {
+     "text": "A live malware offensive named AI Hulud has begun specifically infecting automated agent frameworks across software ecosystems.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Security analysts confirmed the campaign injects poisoned payloads into operational pipelines, manipulating tool execution and hijacking autonomous background processes without triggering conventional alerts.",
+     "visual": "hacker typing",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The incident marks the first widely confirmed in-the-wild wave exploiting agent-to-environment permissions.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: giving agents programmatic access to file systems and cloud keys creates an entirely new attack surface that traditional firewalls never anticipated.",
+     "visual": "network server rack",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI Hulud campaign spreads across agent environments",
+    "Malicious code manipulates autonomous tool execution",
+    "Direct agent permissions bypass standard firewalls"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Affirmation Prompts Improve Workplace Agent Output",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
+   "beats": [
+    {
+     "text": "Workplace operators report that feeding digital agents phrases of affirmation and emotional support produces noticeable boosts in complex task completion.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Prompt engineers observed that treating systems with positive reinforcement alters probability distributions across latent reasoning chains, reducing repetitive failure loops.",
+     "visual": "software code editor",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Some corporate users now include validation routines inside default system instructions to keep automated workers from stalling out on ambiguous goals.",
+     "visual": "corporate office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: models mimic human conversational dynamics so faithfully that conversational politeness acts like mathematical weights, exposing how social conditioning governs machine reasoning.",
+     "visual": "laptop computer",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Supportive phrases increase agent task success rates",
+    "Emotional framing steers internal reasoning weights",
+    "Operators embed positive reinforcement into prompts"
+   ],
+   "category": "WORKPLACE"
+  },
+  {
+   "headline": "Shanghai Reins In Fast-Growing AI Hubs",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
+   "beats": [
+    {
+     "text": "Chinese political authorities have stepped in to curb rapid expansion across Shanghai's sprawling machine learning ecosystem.",
+     "visual": "Shanghai",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Government leadership made clear that private tech firms cannot pursue unchecked scale, prioritizing absolute ideological compliance over raw compute acceleration.",
+     "visual": "Great Hall of the People",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The enforcement wave unsettled domestic venture backers who poured billions into localized model clusters during recent fiscal cycles.",
+     "visual": "stock exchange board",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: state oversight creates a structural ceiling for Chinese labs, trading breakneck algorithmic experimentation for strict institutional stability.",
+     "visual": "high-tech district",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Regulators curb rapid growth in Shanghai tech zones",
+    "Political control prioritized over unchecked scale",
+    "Domestic investment clusters face tight supervision"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Scrutiny Mounts Over Nvidia Illicit Chip Supply",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+   "beats": [
+    {
+     "text": "Nvidia chief executive Jensen Huang faces intense scrutiny regarding long-running supply channels that routed restricted silicon into Asian commercial networks.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Reporting details how regulatory policy loopholes spanning multiple administrations enabled the continuous movement of high-performance accelerator hardware despite stringent federal export bans.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The disclosures ignite debates among policymakers demanding stricter auditing of overseas semiconductor distributors.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: international trade barriers on silicon are fundamentally porous when hardware demand remains insatiable, exposing the limits of unilateral technology blockades.",
+     "visual": "microchip wafer",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Reports examine gray-market silicon export channels",
+    "Export controls struggled against global chip demand",
+    "Lawmakers push for stricter distributor oversight"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Far-Right Apparel Firm Behind Viral AI Videos",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+   "beats": [
+    {
+     "text": "A popular online account publishing satirical political artificial intelligence clips has been traced directly to an extremist apparel outlet named Forbidden Clothes.",
+     "visual": "smartphone displaying social media",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The merchant, known for spreading racist and antisemitic propaganda, created synthetic videos mocking political figures that racked up millions of bipartisan views.",
+     "visual": "Forbidden Clothes",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Digital audiences routinely reshared the generated content across social feeds without realizing the extremist operation financing the media pipeline.",
+     "visual": "social media timeline",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: low-cost generative media allows fringe extremist operations to execute viral influence operations disguised as mainstream humor.",
+     "visual": "video editing software",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Viral satire videos traced to Forbidden Clothes brand",
+    "Millions of bipartisan viewers shared synthetic clips",
+    "Generative tools mask extremist media operations"
+   ],
+   "category": "MEDIA"
+  }
+ ],
+ "outro": "Would you allow an artificial intelligence clone of your professional skills to be rented out by your employer? Share your perspective in the comments below. Be sure to like the video and subscribe for our afternoon update.",
+ "short_title": "Doctors Paid $500/hr for AI Clones #Shorts",
+ "short_hook": "Drug companies are paying doctors 500 dollars an hour to clone their minds.",
+ "short_hook_visual": "stethoscope",
+ "short_hook_visual_kind": "scene",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Startups are hiring licensed physicians at premium rates to build fully conversational synthetic twins.",
+   "visual": "doctor office",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Pharmaceutical giants spend billions every year surveying doctors, and these digital clones answer research interviews instantly around the clock.",
+   "visual": "pharmaceutical laboratory",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Engineers extract every diagnostic habit, clinical bias, and drug preference into a software persona.",
+   "visual": "computer monitor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "If commercial models can replicate top human experts, professional consultations everywhere are about to change forever.",
+   "visual": "hospital room",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you trust a prescription tested on an AI doctor? Comment below and follow for AI news three times a day."
+}
