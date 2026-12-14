@@ -1,0 +1,286 @@
+{
+ "youtube_title": "OpenAI Launches Skydive to Control Your Mac in Real Time",
+ "youtube_description": "OpenAI releases Skydive, a new desktop capability enabling ChatGPT to control macOS computers through real-time video feeds. Meanwhile, Apple abruptly delays Siri Recap and Live Rewind following feedback, while Perplexity secures a thirty-five billion dollar valuation backed by Nvidia. We count down the top eight artificial intelligence stories shaping the industry today.",
+ "tags": [
+  "OpenAI",
+  "ChatGPT",
+  "Skydive",
+  "Apple",
+  "Siri",
+  "Perplexity",
+  "Nvidia",
+  "Anthropic",
+  "Claude",
+  "ByteDance",
+  "Artificial Intelligence",
+  "Tech News"
+ ],
+ "thumbnail_text": "AI TAKES CONTROL",
+ "thumbnail_visual": "ChatGPT",
+ "thumbnail_visual_kind": "product",
+ "intro": "OpenAI now lets ChatGPT hijack your computer screen through live video. Plus, Apple pulls its controversial audio features, and South Korea rolls out a free national model. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Stack Overflow CEO Insists Platform Will Survive Coding Agents",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+   "beats": [
+    {
+     "text": "Number 8: Stack Overflow Chief Executive Officer Prashanth Chandrasekar insists the developer platform is not dying despite the surge of automated coding tools.",
+     "visual": "Prashanth Chandrasekar",
+     "visual_kind": "person"
+    },
+    {
+     "text": "As tools like Codex and Claude Code write an enormous volume of code, the purpose of developer forums has shifted dramatically. Chandrasekar argues the platform remains vital, yet developer workflows are moving directly into automated editors.",
+     "visual": "Stack Overflow",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: when coding models answer questions instantly, community Q and A platforms face shrinking relevance. Verdict: autonomous coding agents win developer workflow, while traditional question forums lose.",
+     "visual": "computer programming code",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Prashanth Chandrasekar defends developer platform",
+    "Agents like Codex write huge volumes of code",
+    "Forums face traffic pressure from AI answers"
+   ],
+   "category": "DEVELOPMENT"
+  },
+  {
+   "headline": "Linus Torvalds Advises Developers to Ignore LLM Noise",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/",
+   "beats": [
+    {
+     "text": "Number 7: Linus Torvalds says software developers should ignore large language model noise until at least 2027.",
+     "visual": "Linus Torvalds",
+     "visual_kind": "person"
+    },
+    {
+     "text": "While announcing the massive Linux 7.4-rc7 kernel update, the operating system creator dismissed the prevailing hype around generative assistants as a distraction for serious engineers. Torvalds remains focused on shipping the next kernel release right on schedule for Christmas.",
+     "visual": "Linux kernel",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: the most critical software infrastructure on Earth still refuses to outsource core architecture to generative models. Verdict: pragmatic systems programmers win stability, while generative hype promoters lose. Later tonight, wait until you see the radical new way one lab takes over your desktop.",
+     "visual": "computer server rack",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Linus Torvalds says ignore LLM noise until 2027",
+    "Linux 7.4-rc7 kernel remains on track for Christmas",
+    "Focus remains on traditional human engineering"
+   ],
+   "category": "OPEN SOURCE"
+  },
+  {
+   "headline": "South Korea Launches Free Sovereign AI Service to Rival ChatGPT",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "beats": [
+    {
+     "text": "Number 6: South Korea has launched a free, government-backed artificial intelligence service to rival foreign tools like ChatGPT.",
+     "visual": "Seoul",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The state-supported platform offers citizens an alternative to overseas proprietary models, aiming to safeguard national digital independence. As major American labs dominate commercial adoption, South Korea is treating advanced intelligence as public infrastructure rather than a corporate utility.",
+     "visual": "South Korea flag",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: national governments now view domestic AI capabilities as critical sovereign defenses against Silicon Valley dominance. Verdict: South Korean taxpayers win free sovereign compute, while foreign subscription platforms lose exclusive market control.",
+     "visual": "government data center",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "South Korea rolls out free state-backed AI service",
+    "Designed as domestic alternative to foreign tools",
+    "Sovereign compute treated as public utility"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Claude Can Now Generate Mobile Widgets for iOS and Android",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+   "beats": [
+    {
+     "text": "Number 5: Claude can now generate interactive widgets directly for Apple iOS and Google Android devices.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The experimental beta feature allows the assistant to assemble functional on-screen mobile tools, though Anthropic notes utility varies depending on your plan limits. Rather than merely answering questions or writing code snippets in a sandbox, Claude outputs usable mini-applications for everyday phone screens.",
+     "visual": "smartphone home screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: the boundary between chatting with an AI and generating custom software on the fly has officially vanished. Verdict: mobile power users win on-demand custom software, while traditional single-purpose utility apps lose.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Claude builds native mobile widgets in beta",
+    "Supports both Apple iOS and Google Android",
+    "Utility scales based on account plan limits"
+   ],
+   "category": "MOBILE"
+  },
+  {
+   "headline": "ByteDance Launches Seed3D 3.0 for High-Precision 3D Geometry",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+   "beats": [
+    {
+     "text": "Number 4: ByteDance has released Seed3D 3.0, an AI system that generates 3D objects with 4K geometry and 8K textures.",
+     "visual": "ByteDance",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Users can toggle across five precision settings, scaling from rapid design sketches all the way to physical 3D printing. The model splits complex objects into individually editable components and produces simulation-ready models specifically for training autonomous robots.",
+     "visual": "3D printer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: spatial generation has evolved beyond gaming novelties into the foundational pipeline for physical automation and robotics. Verdict: robotic simulation researchers win rapid physical modeling, while manual digital design workflows lose ground.",
+     "visual": "robotics laboratory",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Seed3D 3.0 outputs 4K geometry and 8K textures",
+    "Offers five precision levels including 3D printing",
+    "Creates simulation assets for robotic testing"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Perplexity Secures $35 Billion Valuation With Nvidia Backing",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "beats": [
+    {
+     "text": "Number 3: Perplexity has secured a massive thirty-five billion dollar valuation in a fresh funding round backed by Nvidia.",
+     "visual": "Perplexity AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The search engine startup achieved the milestone as its strategic shift toward enterprise artificial intelligence customers delivers strong commercial traction. Backing from Nvidia signals deep alignment between specialized compute and next-generation corporate search tools.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: business intelligence and paid enterprise search are proving far more lucrative than traditional consumer ad-supported engines. Verdict: Perplexity and corporate AI providers win massive private capital, while legacy advertising search models lose.",
+     "visual": "corporate office building",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Perplexity valuation climbs to $35 billion",
+    "Nvidia participates in latest funding round",
+    "Enterprise pivot drives revenue growth"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Apple Delays Siri Recap and Live Rewind to Address Feedback",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+   "beats": [
+    {
+     "text": "Number 2: Apple has abruptly delayed its controversial Siri Recap and Live Rewind features to address incoming feedback.",
+     "visual": "Apple Park",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The audio intelligence tools, which were designed to constantly listen to ambient audio and summarize daily conversations, will not ship this year. Although Apple released iOS 27.3 to expand Siri capabilities across Safari, Health, and Apple TV, it chose to hold back its ambient recall tech.",
+     "visual": "Siri",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: user resistance against ambient microphone tracking is forcing hardware giants to slow down invasive features. Verdict: device privacy advocates win a major pause, while Apple's ambient roadmap loses ground.",
+     "visual": "Apple iPhone",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Siri Recap and Live Rewind delayed past 2026",
+    "Apple cites need to address user feedback",
+    "iOS 27.3 ships other Siri tools without recall"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "OpenAI Unveils Skydive for Real-Time Mac Desktop Control",
+   "source": "The Verge",
+   "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+   "beats": [
+    {
+     "text": "And number one: OpenAI has launched Skydive, an upgrade to ChatGPT that directly controls Mac computers in real time.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Operating on the new GPT-6.1 Terra model, Skydive abandons slow periodic screenshot analysis to watch a continuous live video feed of your screen. OpenAI claims the software completes desktop tasks in a fraction of human time, accepting typed or spoken voice commands as you watch.",
+     "visual": "Apple MacBook Pro",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: AI agents are transitioning from conversational advisors into autonomous operators that sit directly behind your keyboard. Verdict: OpenAI wins absolute dominance over desktop workflows, while manual operating system navigation loses.",
+     "visual": "computer desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Skydive controls macOS desktops via live video",
+    "Powered by new GPT-6.1 Terra model",
+    "Accepts typed or voice instructions in real time"
+   ],
+   "category": "LAUNCH"
+  }
+ ],
+ "outro": "Would you let ChatGPT take full control of your Mac screen through live video? Share your thoughts below, hit like, and subscribe for our morning edition. See you tomorrow!",
+ "short_title": "ChatGPT Can Now Control Your Mac #Shorts",
+ "short_hook": "OpenAI can now control your Mac faster than a human.",
+ "short_hook_visual": "ChatGPT",
+ "short_hook_visual_kind": "product",
+ "short_beats": [
+  {
+   "story_index": 8,
+   "text": "OpenAI just launched Skydive, a major upgrade rolling out to the ChatGPT desktop app for macOS.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 8,
+   "text": "Instead of snapping slow static screenshots, it watches a continuous live video feed of your monitor using the GPT-6.1 Terra model.",
+   "visual": "Apple MacBook Pro",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 8,
+   "text": "You give it spoken voice instructions or typed prompts, and it clicks buttons, types text, and navigates software in real time.",
+   "visual": "computer desk",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 8,
+   "text": "OpenAI claims the agent finishes multi-step computer tasks in a fraction of the time it takes a person.",
+   "visual": "computer monitor display",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 8,
+   "text": "Our take: this officially turns artificial intelligence from an advisory chatbot into an autonomous worker sitting behind your keyboard.",
+   "visual": "software engineer desk",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you trust an AI with your screen? Follow for AI news three times a day."
+}
