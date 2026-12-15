@@ -1,0 +1,352 @@
+{
+ "youtube_title": "Anthropic Defies UK Parliament over Redacted Safety Report",
+ "youtube_description": "Anthropic has rejected a second formal request from the United Kingdom Parliament to disclose its unredacted model safety findings. Meanwhile, The New York Times has inked a multiyear content licensing agreement with Google to train models and summarize news. Plus, enterprise data reveals the top ten percent of AI-enabled companies generate over eight times more tokens than median peers.",
+ "tags": [
+  "Anthropic",
+  "UK Parliament",
+  "Google",
+  "The New York Times",
+  "OpenAI",
+  "Kling AI",
+  "Meta Muse",
+  "Tuesday Labs",
+  "AI Safety",
+  "AI News",
+  "Daily Token AI"
+ ],
+ "thumbnail_text": "ANTHROPIC DEFIES PARLIAMENT",
+ "thumbnail_visual": "Anthropic",
+ "thumbnail_visual_kind": "company",
+ "intro": "Anthropic has refused the UK Parliament access to unredacted safety reports. Plus, The New York Times licenses content to Google, and a new virus targets coding agents. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "AI Predicts Rheumatoid Arthritis Years Before Joint Pain",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+   "beats": [
+    {
+     "text": "Number eight: artificial intelligence may soon detect rheumatoid arthritis years before patients feel any joint pain.",
+     "visual": "rheumatoid arthritis",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Researchers revealed that the autoimmune condition silently develops long before painful joint inflammation emerges, leaving behind subtle biological clues.",
+     "visual": "medical laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Scientists are now using predictive models to connect these hidden signals, aiming to identify at-risk patients and intervene early.",
+     "visual": "ScienceDaily",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: this proves medical machine learning delivers its biggest value not by diagnosing existing symptoms, but by catching chronic illnesses before damage occurs.",
+     "visual": "hospital",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today, preventative medicine wins a major breakthrough, while traditional reactive healthcare loses its grip.",
+     "visual": "physician",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "AI spots rheumatoid arthritis before joint pain",
+    "Identifies subtle biological clues years in advance"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Meta Muse AI Assistant Arrives on Windows PC",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "beats": [
+    {
+     "text": "Number seven: Meta has officially launched its desktop assistant Muse directly onto Windows PCs through the Microsoft Store.",
+     "visual": "Meta Platforms",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Following its initial Mac debut in September, the native Windows application gives millions of desktop users direct access to Meta's conversational workspace helper.",
+     "visual": "Microsoft Store",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: Meta wants Muse embedded directly into operating systems so people use its agent instead of opening competing browser tabs.",
+     "visual": "The Verge",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Today, desktop multitaskers win faster native tools, while stand-alone web bots lose ground. Stay tuned to discover which frontier AI company just flatly defied a national government.",
+     "visual": "desktop computer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Meta Muse desktop assistant arrives on Windows",
+    "Available through the Microsoft Store"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Novel Malware Targets AI Coding Agents via Config Files",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "beats": [
+    {
+     "text": "Number six: a new cyberattack is directly targeting autonomous coding agents by silently infecting their local configuration files.",
+     "visual": "computer hacker",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Because autonomous software bots read these internal configuration files every time they start a session, altered files hijack their instructions immediately.",
+     "visual": "TechCrunch",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Security researchers warn that this tactic lets attackers turn automated developer tools into unwitting entry points across private software repositories.",
+     "visual": "source code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: when companies grant agents direct system access, configuration files become the ultimate unmonitored backdoor.",
+     "visual": "server room",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today, stealthy malicious actors win, while development teams relying on unprotected agents lose.",
+     "visual": "cybersecurity",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Malware targets coding agents via configuration files",
+    "Hijacks bots automatically every session start"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Tuesday Labs Debuts Friendly Robot for Domestic Tasks",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "beats": [
+    {
+     "text": "Number five: robotics startup Tuesday Labs has revealed a cute domestic robot designed to make household physical machines welcoming.",
+     "visual": "Tuesday Labs",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company argues that deploying relatable, charming machines will bring embodied intelligence into living rooms much faster than intimidating humanoids.",
+     "visual": "robot",
+     "visual_kind": "product"
+    },
+    {
+     "text": "By focusing on approachable aesthetics and household chores, the hardware startup aims to normalize robotic helpers for everyday families.",
+     "visual": "living room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: consumer trust is the biggest bottleneck for physical robotics, and charming design solves social resistance before mechanical perfection does.",
+     "visual": "smart home",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today, consumer-friendly domestic robots win hearts, while aggressive industrial humanoids lose consumer momentum.",
+     "visual": "humanoid robot",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Tuesday Labs unveils friendly domestic robot",
+    "Aims to normalize physical AI in living rooms"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Kling 4.5 Generates 45-Second AI Videos in a Single Pass",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+   "beats": [
+    {
+     "text": "Number four: Kling AI has released Kling 4.5 Preview, generating complete forty-five-second video clips in a single pass.",
+     "visual": "Kling AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The updated video generator produces clips from three to forty-five seconds long, featuring lip-synced dialogue across dozens of languages, stereo audio, and sound effects.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Generating long scenes with matching audio all at once eliminates the tedious work of stitching short snippets and dubbing tracks manually.",
+     "visual": "video editing software",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: video models are rapidly moving from raw visual rendering engines into end-to-end automated production studios.",
+     "visual": "film studio",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today, independent video creators win massive time savings, while fragmented generation tools lose their appeal.",
+     "visual": "video camera",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Kling 4.5 generates 45-second video clips in one pass",
+    "Includes lip-synced multi-language dialogue and audio"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Top Ten Percent of Firms Generate 8.1x More AI Output",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+   "beats": [
+    {
+     "text": "Number three: enterprise AI adoption has more than doubled in 2026, but the top ten percent of companies are pulling dramatically ahead.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "New enterprise data shows frontier businesses generate 8.1 times more output tokens per user than average firms, up from 4.9 times in May.",
+     "visual": "office building",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Automated agents like Codex and Dots fueled that surge, expanding from thirty-eight percent of corporate output to seventy-six percent.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: basic chat tools create linear productivity gains, but autonomous agent swarms create exponential operational divides.",
+     "visual": "data center",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today, hyper-automated enterprise leaders win huge operational leverage, while slower corporate adopters lose competitive ground.",
+     "visual": "stock exchange",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Top 10% of firms produce 8.1x more AI tokens",
+    "AI agents drive 76% of frontier enterprise output"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "The New York Times Strikes Multiyear AI Deal with Google",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "beats": [
+    {
+     "text": "Number two: The New York Times has officially signed a multiyear AI content licensing partnership with Google.",
+     "visual": "The New York Times",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Under the agreement, Google secures rights to train its generative models on the publisher's articles and display summaries across its products.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This landmark commercial pact arrives even as the newspaper continues its aggressive copyright litigation against other leading artificial intelligence labs.",
+     "visual": "The Verge",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: premium publishers are abandoning total resistance and choosing preferred tech titans to monetize their journalistic archives.",
+     "visual": "newspaper press",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today, Google wins high-quality training text and legal clarity, while unlicensed artificial intelligence developers lose safe access to news data.",
+     "visual": "courtroom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "The New York Times signs multiyear AI deal with Google",
+    "Google receives rights to train models on NYT articles"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Anthropic Rejects UK Parliament Demand for Safety Report",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/",
+   "beats": [
+    {
+     "text": "And number one: Anthropic has rejected a second formal request from the United Kingdom Parliament to view its unredacted safety report.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The artificial intelligence lab refused even confidential review by British lawmakers, offering an informal briefing instead.",
+     "visual": "House of Commons of the United Kingdom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Safety evaluation organization METR confirmed that the redacted sections hold its most crucial discoveries regarding Anthropic's technical model capabilities.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: sovereign governments are realizing they have zero legal leverage when private frontier labs choose to shield their most sensitive benchmarks.",
+     "visual": "Palace of Westminster",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today, frontier lab autonomy wins complete secrecy, while democratic government oversight loses authority.",
+     "visual": "United Kingdom Parliament",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Anthropic rejects UK Parliament request twice",
+    "Refused confidential review of METR safety findings"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Should private artificial intelligence labs be legally required to hand unredacted safety reports to elected lawmakers? Drop your answer in the comments, hit like, and subscribe to catch our next update tomorrow morning.",
+ "short_title": "Anthropic Rejects UK Parliament Safety Probe #Shorts",
+ "short_hook": "Anthropic just refused to let the UK government see its safety tests.",
+ "short_hook_visual": "Anthropic",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 8,
+   "text": "British lawmakers formally asked the artificial intelligence lab twice for unredacted results from evaluation group METR.",
+   "visual": "House of Commons of the United Kingdom",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 8,
+   "text": "Anthropic declined even to let members of Parliament review the findings in confidence behind closed doors.",
+   "visual": "The Decoder",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 8,
+   "text": "METR confirmed the blacked-out passages contain the most critical discoveries about how powerful these models actually are.",
+   "visual": "computer server",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 8,
+   "text": "Instead of regulatory compliance, Anthropic merely offered lawmakers an informal private meeting to discuss their concerns.",
+   "visual": "Palace of Westminster",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 8,
+   "text": "Our read: tech companies still hold all the cards when national governments try to inspect frontier systems.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Should safety reports stay secret? Answer below, and follow for AI news three times a day."
+}
