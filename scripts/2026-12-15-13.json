@@ -1,0 +1,327 @@
+{
+ "youtube_title": "UK Prime Minister Warns Major AI Incident Is Weeks Away",
+ "youtube_description": "UK Prime Minister Andy Burnham warns a dangerous AI incident could happen within weeks following G20 discussions. Plus, an AI agent earns a full accredited university degree without human coursework, and Britain orders Meta to open WhatsApp to rival assistants. We also examine Fujifilm's viral firmware crackdown and Nvidia's latest China chip halt.",
+ "tags": [
+  "AI news",
+  "Andy Burnham",
+  "UK AI warning",
+  "Riley Walz",
+  "AI college degree",
+  "Meta WhatsApp AI",
+  "Fujifilm vibe code",
+  "Neuralwatt",
+  "Kara diamond cooling",
+  "Squint AI",
+  "Nvidia China chips",
+  "artificial intelligence",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "WEEKS AWAY: PM WARNING",
+ "thumbnail_visual": "Andy Burnham",
+ "thumbnail_visual_kind": "person",
+ "intro": "The United Kingdom prime minister warned that a dangerous AI incident could be just weeks away. Plus, an autonomous agent secretly earned an accredited university diploma, and Britain orders Meta to unblock rivals. This is the Morning Briefing from Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "UK Prime Minister Warns Dangerous AI Incident Could Be Weeks Away",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "United Kingdom Prime Minister Andy Burnham warned that a dangerous artificial intelligence incident could strike within weeks.",
+     "visual": "Andy Burnham",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Burnham made the remarks immediately following closed-door meetings with leading technology executives on the sidelines of the G20 summit in Miami.",
+     "visual": "Miami",
+     "visual_kind": "place"
+    },
+    {
+     "text": "While government officials have frequently discussed multi-year existential risks, Burnham framed this threat as an immediate operational hazard facing critical infrastructure.",
+     "visual": "10 Downing Street",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: political leaders rarely put tight calendar timelines on technological failures unless private briefings with frontier lab chiefs revealed near-miss vulnerabilities already happening in deployment.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Andy Burnham issued warning after meeting AI leaders",
+    "Discussions took place at Miami G20 summit sidelines",
+    "Prime Minister flagged high risk of near-term failure"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "AI Agent Secretly Earns Accredited University Bachelor Degree",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+   "beats": [
+    {
+     "text": "Software developer Riley Walz earned a legitimate bachelor degree from Newlane University while having an autonomous agent complete every assignment and exam.",
+     "visual": "diploma",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The agent navigated twenty-two college courses, deliberately generated average prose to evade automated cheating detection, and whispered live answers to Walz during video examinations.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The stunt demonstrates that standard higher education verification cannot distinguish between authentic student comprehension and automated reasoning pipelines.",
+     "visual": "university campus",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: online degrees that rely on text submissions and webcam proctoring are fundamentally obsolete against agent workflows. Next, regulators make a surprise move against a messaging monopoly.",
+     "visual": "classroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Riley Walz deployed agent across 22 university courses",
+    "Agent completed written work and assisted oral exams",
+    "Newlane University diploma granted without student study"
+   ],
+   "category": "EDUCATION"
+  },
+  {
+   "headline": "UK Regulator Orders Meta to Open WhatsApp to Third-Party AI",
+   "source": "Engadget",
+   "link": "https://engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "beats": [
+    {
+     "text": "Britain's competition watchdog is investigating Meta for blocking rival artificial intelligence agents from operating inside WhatsApp.",
+     "visual": "Competition and Markets Authority",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The regulator is probing whether Meta broke competition statutes by restricting access exclusively to its internal assistant while locking out competing startups.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "WhatsApp reaches billions of messaging users globally, making distribution inside the chat interface one of tech's most valuable gateways.",
+     "visual": "WhatsApp",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: treating messaging channels as essential digital utilities will force platforms to unbundle assistant layers from their underlying social networks.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Competition authority investigates WhatsApp AI gatekeeping",
+    "Meta pressured to permit external conversational agents",
+    "Inquiry targets unfair platform dominance"
+   ],
+   "category": "REGULATION"
+  },
+  {
+   "headline": "Fujifilm Issues Safety Warning Over Viral Vibe-Coded Firmware",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "beats": [
+    {
+     "text": "Fujifilm published an urgent advisory warning photographers to stop installing community-built camera firmware generated using conversational coding assistants.",
+     "visual": "Fujifilm",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Amateur developers have recently shared customized scripts online to alter camera color science and hardware behaviors without formal programming experience.",
+     "visual": "mirrorless camera",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The Japanese manufacturer cautioned that modifying low-level device specifications with unverified code voids warranties and risks irreversible internal hardware damage.",
+     "visual": "camera lens",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: code synthesis makes rewriting embedded firmware effortless, but hardware safeguards remain completely unprepared for consumer-grade system alterations.",
+     "visual": "computer keyboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Photographers use AI coding tools to hack cameras",
+    "Fujifilm warns against non-genuine system software",
+    "Modifications risk bricking expensive imaging bodies"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Neuralwatt Claims Software Doubles Server Capacity Without Power",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "beats": [
+    {
+     "text": "Software startup Neuralwatt unveiled an optimization engine that it claims doubles artificial intelligence inference capacity inside existing facilities without additional electrical power.",
+     "visual": "Neuralwatt",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Rather than constructing costly generation plants, the technology optimizes algorithmic model execution directly across existing clustered accelerators.",
+     "visual": "electrical substation",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Inference compute demands have skyrocketed as autonomous reasoning agents consume exponential compute cycles compared to legacy text chatbots.",
+     "visual": "server rack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The take: whoever solves compute efficiency on existing electrical grids captures enterprise margins while competitors remain stalled waiting years for regional power permits.",
+     "visual": "high-voltage power line",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Software optimization doubles data center model throughput",
+    "Eliminates requirement for supplemental power plants",
+    "Targets severe grid bottlenecks facing server farms"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Kara Raises $8.2 Million to Cool AI Chips With Synthetic Diamonds",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "beats": [
+    {
+     "text": "Thermal technology company Kara raised eight point two million dollars to cool high-performance processor clusters using synthetic lab-grown diamonds.",
+     "visual": "Kara",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Extreme thermal throttling has become a primary barrier preventing semiconductor clusters from maintaining peak computational speeds under heavy model workloads.",
+     "visual": "semiconductor wafer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Diamond boasts superior thermal conductivity compared to copper, allowing ultra-dense accelerator assemblies to shed heat far more rapidly.",
+     "visual": "lab-grown diamond",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our analysis: cooling represents the unglamorous physical frontier of computing, where advanced material science dictates real-world processing limits.",
+     "visual": "liquid cooling system",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Kara secures $8.2M seed round for thermal management",
+    "Lab-grown diamond substrates dissipate extreme GPU heat",
+    "Thermal throttling limits high-density accelerator clusters"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Squint Replaces Factory Manuals With AI Head-Mounted Video Guides",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras/",
+   "beats": [
+    {
+     "text": "Manufacturing startup Squint is eliminating paper equipment binders by converting head-mounted worker camera recordings into interactive training instructions within minutes.",
+     "visual": "Squint",
+     "visual_kind": "company"
+    },
+    {
+     "text": "At ventilation equipment producer Nailor Industries, deploying automated process improvements derived from camera observations boosted daily assembly volume.",
+     "visual": "Nailor Industries",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Industrial facilities historically struggled with outdated binders and institutional knowledge loss whenever senior machinists retired from the assembly line.",
+     "visual": "factory assembly line",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: physical trade knowledge is rapidly moving from unwritten human craft into digitizable training datasets that autonomous robots will eventually ingest.",
+     "visual": "industrial robot",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Head-mounted cameras transform worker motion into manuals",
+    "Interactive workflow guides generated in minutes",
+    "Nailor Industries increases daily factory output"
+   ],
+   "category": "WORK"
+  },
+  {
+   "headline": "Nvidia Halts Shipments of Four Compliant AI Processors to China",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+   "beats": [
+    {
+     "text": "Nvidia abruptly suspended shipments of four distinct artificial intelligence processors destined for China despite the silicon satisfying current United States export regulations.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The semiconductor designer had intentionally tailored these specific chip architectures to comply with strict federal performance thresholds enacted by Washington.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Global distributors now face sudden inventory cutoffs as trade compliance reviews tighten across both American regulators and domestic Chinese oversight bodies.",
+     "visual": "cargo container ship",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: voluntary corporate pauses show chipmakers are preempting incoming regulatory crackdowns rather than risking costly compliance enforcement down the road.",
+     "visual": "United States Department of Commerce",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Four export-compliant chip varieties suspended by Nvidia",
+    "Shipment freezes occur despite adhering to federal rules",
+    "US-China tech rivalry intensifies supply uncertainty"
+   ],
+   "category": "CHIPS"
+  }
+ ],
+ "outro": "Do you believe Andy Burnham's warning of an imminent AI incident is justified or exaggerated? Tell us your thoughts below, like the video, and subscribe for the afternoon update from Daily Token A.I. Updates.",
+ "short_title": "AI Agent Secretly Graduates College #Shorts",
+ "short_hook": "A software agent just earned a real college diploma completely alone.",
+ "short_hook_visual": "diploma",
+ "short_hook_visual_kind": "scene",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Developer Riley Walz secretly enrolled an autonomous agent into Newlane University, an accredited higher education institution.",
+   "visual": "Riley Walz",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "The bot finished twenty-two full courses, purposefully wrote mediocre essays to bypass cheat detectors, and fed Walz answers through an earpiece during live oral examinations.",
+   "visual": "laptop computer",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Walz never cracked open a single textbook, yet the university officially issued him a certified bachelor degree.",
+   "visual": "university campus",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 2,
+   "text": "This confirms that standard remote university accreditation cannot verify whether human minds or background code completed the curriculum.",
+   "visual": "classroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: traditional homework and webcam proctoring are officially dead in the agent era.",
+   "visual": "student desk",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Should colleges revoke degrees earned using agents? Drop your take and follow for AI news three times a day."
+}
