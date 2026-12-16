@@ -1,0 +1,275 @@
+{
+ "youtube_title": "Google Lyria 4 Lets Musicians Edit AI Songs Stem by Stem",
+ "youtube_description": "Google DeepMind has released Lyria 4, an artificial intelligence music model capable of editing stems and generating five-minute songs from outlines and hummed melodies. Adobe is introducing a master toggle across Creative Cloud to let users shut off all generative artificial intelligence features, starting with Photoshop and Lightroom. Meanwhile, an AI audit by Blacklight Science exposed more than five hundred published research papers using random number generators instead of real lab data.",
+ "tags": [
+  "Google DeepMind",
+  "Lyria 4",
+  "AI music",
+  "Adobe Photoshop",
+  "Adobe Creative Cloud",
+  "Blacklight Science",
+  "Cloudflare",
+  "OpenAI",
+  "Mira Murati",
+  "Thinking Machines",
+  "Jack Clark",
+  "Anthropic",
+  "British Sign Language"
+ ],
+ "thumbnail_text": "EDIT EVERY STEM",
+ "thumbnail_visual": "Google DeepMind",
+ "thumbnail_visual_kind": "company",
+ "intro": "Google DeepMind just released an AI music model generating five-minute songs. Plus, Adobe adds a complete AI killswitch, and peer-reviewed studies get caught faking data. This is Daily Token A.I. Updates, and today's Deep Dive explores Google Lyria 4.",
+ "stories": [
+  {
+   "headline": "Google DeepMind Releases Lyria 4 Music Model With Stems",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+   "beats": [
+    {
+     "text": "Google DeepMind has officially released Lyria 4, a major upgrade to its artificial intelligence music generation architecture. The new system produces complete songs up to five minutes in length and is available through the Gemini Application Programming Interface at ten cents per request.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Previous generative audio models forced users to accept a single flat audio file with no control over how it was assembled. If one section sounded off or the vocals drifted out of key, users had no choice but to discard the song and re-roll the prompt.",
+     "visual": "audio waveform",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Lyria 4 completely redesigns that workflow by building a comprehensive structural outline before generating any audio. The model first maps out chronological song sections, planning the introduction, build-up, verse, chorus, bridge, and outro alongside exact tempo settings in beats per minute.",
+     "visual": "digital audio workstation",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "That blueprint assigns specific instrumentation, styling, and vocal lyrics to timestamped cues across the track. Because each segment is mapped out in advance, creators can adjust the timing of the chorus or change the instrumentation of the bridge without touching the rest of the song.",
+     "visual": "sound mixing console",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Users can then edit individual stems, specific sections, or written lyrics purely through text prompts without regenerating the surrounding music. This granular control allows producers to tweak a bassline or rewrite a verse while keeping the original performance intact.",
+     "visual": "recording studio",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The model also accepts direct audio inputs from the user, turning real-world recordings into finished compositions. Musicians can upload hummed vocal melodies or plug in their own electric guitar riffs, which Lyria 4 weaves directly into the final multi-instrument track.",
+     "visual": "electric guitar",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This technical leap lands amid mounting industry friction, as major music streaming platforms begin banning fully artificial intelligence-generated tracks from their libraries. Distributors are cracking down on synthetic songs, creating intense pressure on developers to prove their tools assist human artists rather than replacing them.",
+     "visual": "music streaming app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Google is now rolling out Lyria 4 across multiple products and expanding developer access via the Gemini platform. The key test over the coming months will be whether working musicians integrate these stems into professional workflows or if streaming restrictions stifle adoption.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Lyria 4 signals a crucial pivot from novelty song generators to genuine studio utilities. By preserving uploaded human riffs and offering stem-level surgical editing, Google is shifting the conversation away from disposable automated tracks and toward functional creative collaboration.",
+     "visual": "music producer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Creates structured songs up to five minutes long",
+    "Costs $0.10 per request via Gemini API",
+    "Allows stem, lyric, and section text editing"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Adobe Adds Generative AI Killswitch to Photoshop",
+   "source": "The Verge",
+   "link": "https://www.verge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "beats": [
+    {
+     "text": "Adobe is rolling out a new master toggle that lets users completely disable all generative artificial intelligence features across Creative Cloud. The opt-out switch debuts first in Photoshop and Lightroom before expanding to Illustrator, InDesign, Premiere, and After Effects.",
+     "visual": "Adobe Photoshop",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The company introduced the setting following persistent pushback from creative professionals who wanted an untouched workspace free of automated prompts. Coming up, an artificial intelligence audit catches hundreds of peer-reviewed science papers faking their core data.",
+     "visual": "graphic designer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Disables all generative AI across Creative Cloud",
+    "Launches first in Photoshop and Lightroom"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "AI Flags 500 Science Papers Using Random Number Data",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/blacklight-science-uses-ai-to-flag-500-research-papers-with-random-number-generator-data-presented-as-real-measurements/",
+   "beats": [
+    {
+     "text": "Scientific integrity startup Blacklight Science used artificial intelligence to uncover more than five hundred research papers that presented data from random number generators as real experimental measurements. The flagged publications even include a study published in Nature by Nobel laureate David Baker.",
+     "visual": "Blacklight Science",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Blacklight Science estimates that more than one percent of all published empirical studies contain simulated numbers passed off as physical findings. The discovery reveals how automated inspection tools are exposing widespread fabrication that human peer reviewers completely missed.",
+     "visual": "laboratory research",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Identified over 500 papers using random number data",
+    "Flagged study co-authored by Nobelist David Baker"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Cloudflare Finds Bot Traffic Rose 94% in 2026",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude/",
+   "beats": [
+    {
+     "text": "Automated bot traffic across the internet surged ninety-four percent during 2026 according to a new annual infrastructure report from Cloudflare. Web crawlers used to train frontier models now generate as much network load as traditional search engine indexers.",
+     "visual": "Cloudflare",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Cloudflare also revealed a major platform shift in agent workloads, reporting that Claude has officially surpassed ChatGPT in total automated artificial intelligence agent requests. The trend demonstrates how rapidly autonomous scripts are replacing human-driven web browsing.",
+     "visual": "server room",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Bot traffic grew 94% across the internet in 2026",
+    "Claude surpassed ChatGPT in AI agent requests"
+   ],
+   "category": "INFRASTRUCTURE"
+  },
+  {
+   "headline": "OpenAI Policy Paper Warns AI May Erode Human Agency",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+   "beats": [
+    {
+     "text": "OpenAI has published a policy paper warning that over-reliance on artificial intelligence risks eroding human agency, cautioning that people could gradually lose the ability to think and act independently. The laboratory argued developers should deliberately slow progress if necessary to ensure humans maintain genuine understanding.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The internal warning comes as OpenAI itself struggles with bloated, low-quality automated writing circulating within its own teams. The findings highlight a growing fear that excessive model assistance might degrade critical human reasoning.",
+     "visual": "office worker",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Warns relying on AI could erode human agency",
+    "Calls for slowing development to preserve thinking"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Mira Murati Details Open-Weight AI at Thinking Machines",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+   "beats": [
+    {
+     "text": "Former OpenAI Chief Technology Officer Mira Murati broke her silence in a new interview, discussing her startup Thinking Machines and its mission to build open-weight frontier artificial intelligence. Murati pushed back against criticism surrounding her departure, stating that she did not betray anyone when leaving to launch the venture.",
+     "visual": "Mira Murati",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Murati outlined more modest fundraising targets compared to earlier industry rumors while pursuing open-weight architectures designed to challenge proprietary frontier labs. Her strategy represents a direct bet that open developer ecosystems will outpace closed proprietary services.",
+     "visual": "venture capital meeting",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Murati building open-weight models at new startup",
+    "Targeting humbler fundraising ambitions"
+   ],
+   "category": "STARTUPS"
+  },
+  {
+   "headline": "British Sign Language Adds 100 New AI Signs",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Linguists and deaf community leaders have developed one hundred official new terms in British Sign Language to represent modern artificial intelligence concepts. The specialized additions establish formal visual signs for complex technical phrases including deepfake.",
+     "visual": "British Sign Language",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The initiative aims to eliminate language barriers across classrooms, laboratories, and technology workplaces where deaf professionals previously lacked standardized vocabulary for cutting-edge computing. The new vocabulary ensures technical discussions remain accessible across the deaf community.",
+     "visual": "sign language interpreter",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Created 100 dedicated AI terms in BSL",
+    "Introduced official sign for deepfake"
+   ],
+   "category": "SOCIETY"
+  },
+  {
+   "headline": "Anthropic Co-Founder Warns Singularity Has Begun",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Anthropic co-founder Jack Clark stated that humanity has officially reached the point where people can no longer keep pace with artificial intelligence development. Clark warned that the long-predicted technological singularity is no longer a distant theoretical milestone, but is actively under way right now.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Clark pointed to the sheer velocity of model improvements and autonomous system outputs as evidence that human oversight is falling behind. His remarks underscore an intensifying debate among lab leaders over whether frontier systems are slipping beyond human ability to monitor and govern.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Jack Clark warns humans cannot keep pace with AI",
+    "States technological singularity is now under way"
+   ],
+   "category": "FRONTIER"
+  }
+ ],
+ "outro": "Will stem-level editing tools like Google Lyria 4 make you more likely to use AI music in real projects? Share your thoughts below, hit like, and subscribe for our evening edition.",
+ "short_title": "AI Catches 500 Science Papers Faking Data #Shorts",
+ "short_hook": "Over five hundred peer-reviewed science papers just got caught using fake numbers.",
+ "short_hook_visual": "laboratory research",
+ "short_hook_visual_kind": "scene",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Integrity startup Blacklight Science deployed an artificial intelligence system to audit published academic studies for fabricated laboratory results.",
+   "visual": "Blacklight Science",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "The audit discovered more than five hundred published studies that took figures from basic random number generators and presented them as genuine physical measurements.",
+   "visual": "computer screen code",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "The flagged list even included a study published in Nature co-authored by Nobel Prize winner David Baker.",
+   "visual": "scientific journal",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "Blacklight Science now calculates that over one percent of all empirical science research contains simulated data that passed peer review.",
+   "visual": "peer review report",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "This shows how machine learning is finally exposing scientific misconduct that human peer reviewers overlooked for years.",
+   "visual": "laboratory research",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Should journals mandate AI fraud scans on every submission? Follow for AI news three times a day."
+}
