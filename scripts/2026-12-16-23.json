@@ -1,0 +1,318 @@
+{
+ "youtube_title": "Ramp Reaches $78B Valuation in Huge $3B AI Capital Surge",
+ "youtube_description": "Fintech platform Ramp secures three billion dollars in fresh funding, catapulting its corporate valuation to seventy-eight billion dollars. Google commits to a historic one billion dollar FTC settlement over mandatory AI summaries in classrooms. Four state attorneys general file legal actions classifying frontier artificial intelligence as an ultrahazardous activity.",
+ "tags": [
+  "Ramp",
+  "Google FTC",
+  "AI Lawsuit",
+  "Anthropic Jobs",
+  "Meta Muse",
+  "Cyera Funding",
+  "Cognition Devin",
+  "Strava AI",
+  "Artificial Intelligence",
+  "AI Regulation"
+ ],
+ "thumbnail_text": "$78B VALUATION",
+ "thumbnail_visual": "Ramp",
+ "thumbnail_visual_kind": "company",
+ "intro": "A corporate finance giant just nearly doubled its valuation to seventy-eight billion dollars. Plus, Google's record school penalty and fresh employment data. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Strava Launches Ask Strava Conversational Fitness Chatbot",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/health/ask-strava-beta-chat-data-insights/",
+   "beats": [
+    {
+     "text": "Number 8: Fitness tracking network Strava is expanding beyond social feeds by rolling out a dedicated artificial intelligence chatbot.",
+     "visual": "Strava",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The beta feature, named Ask Strava, allows athletes to query their historical activity logs and receive conversational breakdowns of workout trends.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "ZDNET reports that the system analyzes personal fitness records directly, answering questions about pacing and endurance without forcing users through complex visual graphs.",
+     "visual": "smartwatch",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: athletic software is evolving from passive tracking journals into interactive coaching assistants. Today's winner is the everyday runner wanting quick insights, while traditional static sports dashboards lose.",
+     "visual": "running shoes",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Strava releases Ask Strava chatbot in beta",
+    "Tool parses workout logs through direct conversation",
+    "Replaces manual chart analysis with AI coaching"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Cognition Acquires Security Startup Zellic for Devin Expansion",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "beats": [
+    {
+     "text": "Number 7: Artificial intelligence coding provider Cognition has completed the acquisition of cybersecurity firm Zellic.",
+     "visual": "Cognition",
+     "visual_kind": "company"
+    },
+    {
+     "text": "According to TechCrunch, this transaction marks Cognition's second major cybersecurity acquisition across the past two months as it expands its autonomous engineering system Devin.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "By incorporating Zellic's security expertise, Cognition seeks to give autonomous agents the ability to audit software code and remediate system vulnerabilities automatically.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: software engineering agents must master defensive security before enterprises allow them deep repository access. Today's winner is autonomous code verification, while unmonitored development scripts lose.",
+     "visual": "cybersecurity lock",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Cognition acquires security firm Zellic",
+    "Second cyber acquisition in two months for Devin",
+    "Focuses on autonomous code auditing and patching"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Cyera Secures $1B at $20B Valuation for Agent Security",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "beats": [
+    {
+     "text": "Number 6: Enterprise cybersecurity startup Cyera has raised one billion dollars in new financing, pushing its valuation to twenty billion dollars.",
+     "visual": "Cyera",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Reported by TechCrunch, the company builds governance software designed to supervise, verify, and authorize actions taken by autonomous artificial intelligence agents across enterprise environments.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "As businesses deploy software agents to handle sensitive databases, Cyera's tools provide corporate IT departments with monitoring dashboards and approval checkpoints.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our analysis: massive venture funding follows enterprise anxiety over uncontrolled software agents executing administrative actions. Today's winner is agent compliance infrastructure, while unvetted workflow automation loses.",
+     "visual": "corporate office",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Cyera collects $1B at a $20B valuation",
+    "Platform monitors and validates AI agent actions",
+    "Targets enterprise security risks in agent workflows"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Meta Rolls Out Muse Assistant on Smart Glasses in US Beta",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "beats": [
+    {
+     "text": "Number 5: Meta has begun deploying its Muse assistant onto its connected smart glasses for select beta users in the United States.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The Verge reports that wearers can activate the glasses by calling their custom assistant's name, triggering visual lookups for retail items and shopping reminders.",
+     "visual": "smart glasses",
+     "visual_kind": "product"
+    },
+    {
+     "text": "However, Engadget notes that Muse operates separately from the existing Meta AI engine and does not yet support the full range of voice commands.",
+     "visual": "retail store",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The takeaway: hardware makers are testing parallel assistants to see whether personal agent personas beat generic voice helpers. Today's winner is hands-free ambient computing, while unified software interfaces lose.",
+     "visual": "Meta Ray-Ban smart glasses",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Meta launches Muse beta on US smart glasses",
+    "Supports custom wake names and visual shopping prompts",
+    "Runs separately from primary Meta AI software"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Anthropic Study Finds AI Has Not Displaced US Jobs Yet",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-isnt-killing-us-jobs-yet-anthropic-says/",
+   "beats": [
+    {
+     "text": "Number 4: A new economic investigation from Anthropic reveals that large language models have not caused measurable increases in United States unemployment.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Covered by The Decoder, the study analyzed labor statistics across industries heavily exposed to software automation four years after frontier models emerged.",
+     "visual": "United States Department of Labor",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The findings show accelerated worker productivity alongside stable wages, though Anthropic observes subtle reorganizations in company hiring patterns and everyday job duties.",
+     "visual": "office workers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here's what most coverage misses: macroeconomic disruption arrives on a delay as organizations slowly adjust workflows. Today's winner is workplace productivity data, while rapid displacement predictions lose.",
+     "visual": "stock market chart",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Anthropic study finds no rise in US unemployment",
+    "Highly exposed sectors show accelerated productivity",
+    "Wages remain stable as hiring patterns quietly shift"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "State AGs Sue AI Giants Under Ultrahazardous Liability Laws",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Number 3: Four state attorneys general have launched a coordinated lawsuit against OpenAI, Anthropic, Google, and Meta over frontier model development.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Reporting from the BBC and TechCrunch confirms the prosecutors are bypassing traditional legislative gridlock by invoking longstanding public nuisance and negligence statutes.",
+     "visual": "state capitol building",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The lawsuit claims frontier model training constitutes an ultrahazardous activity, demanding mandatory developer liability and strict operating safeguards for model deployments.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: regulators are dusting off century-old liability doctrine to bypass stalled legislatures and penalize foundation model builders. Today's winner is aggressive state enforcement, while unchecked model training loses.",
+     "visual": "gavel",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Four state AGs sue OpenAI, Google, Meta, and Anthropic",
+    "Lawsuit applies negligence and ultrahazardous doctrine",
+    "Demands strict liability and mandated safety controls"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Google Settles FTC School AI Case for Record $1B",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Number 2: Google has agreed to pay a record one billion dollars to resolve Federal Trade Commission charges regarding automated tools in classrooms.",
+     "visual": "Federal Trade Commission",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The BBC and The Verge report the agreement settles allegations that Google forced artificial intelligence summaries and student tracking tools into school environments.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In a major policy reversal, Google confirmed school administrators will now be allowed to use standard Google search services while disabling all artificial intelligence overviews.",
+     "visual": "classroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: regulators are penalizing big tech for bundling artificial intelligence into public education without administrator consent. Today's winner is local school control, while mandatory software bundling loses. Still ahead: the corporate finance giant that just stunned Silicon Valley with a massive valuation jump.",
+     "visual": "school building",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Google pays $1B to settle FTC classroom AI inquiry",
+    "Settlement reverses policy forcing AI overviews on kids",
+    "Schools can keep search engine with AI turned off"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Ramp Secures $3B Investment at $78B Corporate Valuation",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+   "beats": [
+    {
+     "text": "And number one: Financial operations company Ramp has raised three billion dollars in fresh capital, lifting its valuation to seventy-eight billion dollars.",
+     "visual": "Ramp",
+     "visual_kind": "company"
+    },
+    {
+     "text": "TechCrunch reports that this deal represents Ramp's third fundraising round this year, almost doubling the company's private market valuation in just six months.",
+     "visual": "Wall Street",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The startup plans to pour the capital into expanding its platform of automated accounting tools and corporate expense workflows powered by artificial intelligence.",
+     "visual": "corporate office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our analysis: software that directly saves corporate spending is drawing massive institutional money even as speculative labs face legal scrutiny. Today's winner is applied financial automation, while legacy enterprise accounting vendors lose.",
+     "visual": "bank building",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Ramp collects $3B in third funding round this year",
+    "Valuation reaches $78B, nearly doubling in six months",
+    "Capital funds expansion of automated financial tools"
+   ],
+   "category": "FUNDING"
+  }
+ ],
+ "outro": "Should federal regulators let schools ban AI tools entirely, or does that hold students back? Share your thoughts below, like the video, and subscribe to catch our morning update tomorrow.",
+ "short_title": "Google Fined $1B Over School AI #Shorts",
+ "short_hook": "Google just agreed to pay a record one billion dollars.",
+ "short_hook_visual": "Google",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 7,
+   "text": "The Federal Trade Commission hit Google over how it pushed artificial intelligence tools and summaries into American classrooms.",
+   "visual": "Federal Trade Commission",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "Google had previously claimed that search and artificial intelligence were bundled together so tightly that schools could never turn the automated summaries off.",
+   "visual": "classroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 7,
+   "text": "Under the new settlement, school administrators will finally have the power to shut off automated overviews while keeping the search engine active.",
+   "visual": "school building",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "Our read: regulators are drawing a hard boundary around forcing unvetted algorithms onto children.",
+   "visual": "gavel",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Should public schools turn off AI summaries completely? Comment below and follow for AI news three times a day."
+}
