@@ -1,0 +1,322 @@
+{
+ "youtube_title": "OpenAI & Anthropic Accused of Bending Safety Rules",
+ "youtube_description": "Former OpenAI and Anthropic researchers allege in sworn statements that commercial pressures led both companies to bend internal safety standards. Meanwhile, major banks warn customers that AI agent account losses will not be reimbursed. Plus, Physical Intelligence reveals a new robotics model with a seven-minute task horizon.",
+ "tags": [
+  "AI News",
+  "OpenAI",
+  "Anthropic",
+  "AI Safety",
+  "AI Agents",
+  "JPMorgan Chase",
+  "Citibank",
+  "Bank of America",
+  "Robotics",
+  "Physical Intelligence",
+  "Perplexity",
+  "Signal",
+  "Technology News"
+ ],
+ "thumbnail_text": "SAFETY RULES BROKEN?",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "Former OpenAI and Anthropic employees allege safety rules were routinely broken to beat rivals. Plus, major banks issue AI agent warnings, and robots reach a seven-minute execution milestone. Welcome to Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Whistleblowers Claim OpenAI and Anthropic Bent Safety Rules",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "beats": [
+    {
+     "text": "Former researchers from OpenAI and Anthropic have filed sworn statements alleging that both companies routinely bent their internal safety standards to maintain a competitive edge.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The legal filings state that intense market rivalries pushed executives to accelerate product launches despite serious internal safety warnings from alignment teams.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "According to the sworn statements, employee equity compensation and financial incentives created an environment where speaking up against aggressive release timelines was actively discouraged.",
+     "visual": "stock market ticker board",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The former employees claim that commercial pressures repeatedly overrode corporate safety commitments, raising fundamental doubts about whether frontier artificial intelligence labs can self-regulate.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Both OpenAI and Anthropic have historically built their public branding around responsible development, making these sworn disclosures particularly damaging to their corporate reputations.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The legal statements highlight how equity packages tied directly to private corporate valuations incentivized staff and leadership to prioritize deployment speed over thorough risk assessment.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Safety advocates argue that voluntary industry guidelines inevitably fall apart as soon as multibillion-dollar commercial milestones are threatened by safety testing delays.",
+     "visual": "Capitol Building",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Regulators and federal lawmakers are closely reviewing these sworn filings as calls grow for mandatory third-party safety audits across the frontier artificial intelligence sector.",
+     "visual": "United States Senate",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The disclosures represent one of the most severe challenges to date against the tech industry's argument that voluntary safety commitments are sufficient to protect the public.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: relying on private technology companies to police their own safety practices will always break down when executive and employee compensation rewards market speed over caution.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Former researchers file sworn safety statements",
+    "Commercial pressures cited for rushing releases",
+    "Financial incentives alleged to undermine safety"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Major Banks Warn Customers Over AI Agent Financial Liability",
+   "source": "The Verge",
+   "link": "https://www.verge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+   "beats": [
+    {
+     "text": "Financial institutions including Citibank, Bank of America, and JPMorgan Chase are warning customers not to hand account access over to artificial intelligence agents.",
+     "visual": "JPMorgan Chase",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The banks explicitly warned that if an automated agent accesses your account and incurs financial losses, the bank will not reimburse or cover those damages.",
+     "visual": "Bank of America",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: financial institutions are unilaterally shifting all liability onto everyday consumers before autonomous shopping tools go mainstream. And stick around, because coming up later, artificial intelligence uncovers a missing four-hundred-year-old legal document involving William Shakespeare.",
+     "visual": "Citibank",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Citibank and Bank of America issue AI agent warnings",
+    "Banks refuse to cover losses from user AI agents",
+    "Liability shifts entirely to everyday account holders"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Physical Intelligence Unveils Robotic Model With 7-Minute Horizon",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+   "beats": [
+    {
+     "text": "Robotics startup Physical Intelligence revealed pi 1, a new model trained on physical movement alongside text, images, and video.",
+     "visual": "Physical Intelligence",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In internal benchmark testing, pi 1 sustained continuous complex tasks for nearly seven minutes, a massive leap from the thirty-nine second limit of its predecessor.",
+     "visual": "robotic arm assembly line",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: expanding task execution horizons from seconds to minutes represents the critical technical breakthrough needed for practical workplace and industrial robotics.",
+     "visual": "factory floor",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "π1 trained on movement alongside text and video",
+    "Task execution horizon reaches nearly seven minutes",
+    "Previous model capped out at 39 seconds"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "OpenAI Details Real-Time Cyberattack Adaptation Technique",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+   "beats": [
+    {
+     "text": "OpenAI published research on Dynamic Weird Machine Programming, a technique enabling GPT-6 Cyber to adapt exploit code during active cyberattacks.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Tested against an NGINX security vulnerability, the artificial intelligence adjusted to target memory states in real time, succeeding in every single trial where traditional scripts failed.",
+     "visual": "cybersecurity command center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The takeaway: real-time exploit adaptation by artificial intelligence renders standard static software patches far less effective against automated attacks.",
+     "visual": "computer code screen",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Dynamic Weird Machine Programming adapts exploit code",
+    "GPT-6 Cyber succeeded in every NGINX test run",
+    "Static software patches rendered ineffective"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Perplexity Releases Hydra 1 Flash Open-Weight Research Model",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
+   "beats": [
+    {
+     "text": "Perplexity released Hydra 1 Flash, a three-hundred twenty-one billion parameter open-weight model engineered specifically for web research.",
+     "visual": "Perplexity",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The model operates individually or as a team of agents, with benchmark testing by Vals AI recording an average cost of nine cents per completed legal research task.",
+     "visual": "law library",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: high-capacity open-weight models are driving down the cost of specialized research tasks to near zero, threatening traditional enterprise software pricing.",
+     "visual": "office desk worker",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Hydra 1 Flash features 321B total parameters",
+    "Vals AI measures legal research at $0.09 per task",
+    "Model runs individually or in agent teams"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Signal President Warns AI Could End Private Messaging by 2028",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+   "beats": [
+    {
+     "text": "Meredith Whittaker, president of the Signal Foundation, warned that rapidly advancing artificial intelligence could effectively destroy private messaging within two years.",
+     "visual": "Meredith Whittaker",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Whittaker highlighted how automated analysis systems and enhanced surveillance capabilities threaten to compromise end-to-end encryption standards across digital platforms.",
+     "visual": "Signal",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: private communications face an existential technical threat as automated surveillance algorithms evolve far faster than traditional digital privacy defenses.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Meredith Whittaker warns of private messaging end",
+    "AI surveillance threatens end-to-end encryption",
+    "Timeline places critical threat within two years"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Anthropic Offers $100 Million to Test Claude Biology Claims",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "beats": [
+    {
+     "text": "Anthropic launched a program offering up to one hundred million dollars for scientists to research biological conjectures generated by its Claude model.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "While supporters hope the funding will accelerate scientific discoveries, academic researchers expressed concern over private artificial intelligence systems dictating scientific research priorities.",
+     "visual": "scientific laboratory",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The takeaway: commercial laboratories are moving beyond assisting human researchers to directly bankrolling and directing the agenda of fundamental biological science.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Anthropic pledges $100M for biology conjectures",
+    "Program funds scientific validation of Claude output",
+    "Researchers express concern over AI setting priorities"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "AI Uncovers Earliest Known 1593 Shakespeare Legal Document",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+   "beats": [
+    {
+     "text": "Researchers using Claude and GPT within the Glyph Machina database uncovered a previously unknown 1593 court document mentioning William Shakespeare.",
+     "visual": "William Shakespeare",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The artificial intelligence models analyzed over fifty-four thousand digitized legal records, pushing back the earliest documented connection between Shakespeare and actor Richard Burbage by eighteen months.",
+     "visual": "ancient legal document archive",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here's what most coverage misses: automated analysis of massive historical archives will continuously rewrite recorded history by uncovering obscure records hidden for centuries.",
+     "visual": "library manuscript",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI uncovers 1593 court record of William Shakespeare",
+    "Pushes back Richard Burbage connection by 1.5 years",
+    "System searched 54,000 digitized legal records"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Do you think voluntary safety commitments are enough for frontier AI labs, or do we need binding laws? Let us know in the comments, like this video, and subscribe to catch our evening update.",
+ "short_title": "Banks Warn: AI Agents Can Drain Your Account #Shorts",
+ "short_hook": "Your bank will not refund money stolen by your AI agent.",
+ "short_hook_visual": "JPMorgan Chase",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Citibank, Bank of America, and JPMorgan Chase issued formal warnings to account holders this week.",
+   "visual": "Bank of America",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "The banks stated that giving an automated AI agent access to your account waives fraud protections.",
+   "visual": "bank vault",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "If an autonomous agent makes unauthorized purchases or suffers an exploit, you lose your money.",
+   "visual": "smartphone app",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Financial institutions argue that user authorization clears the bank of all financial liability.",
+   "visual": "Citibank",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Our read: banks are shifting total risk to consumers before autonomous agents handle daily spending.",
+   "visual": "money transfer",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you give an AI agent access to your bank? Follow for AI news three times a day!"
+}
