@@ -1,0 +1,293 @@
+{
+ "youtube_title": "Banned Nvidia Chips Funneled Through $1.2B Pipeline",
+ "youtube_description": "Internal documents reveal a 1.2 billion dollar smuggling network routed banned Nvidia Blackwell Ultra chips into China through Taiwan. Meanwhile, the Department of Justice confirms an AI-powered breach, and Microsoft and Amazon join a new federal AI pact. We also break down new releases from Perplexity, Meta, and OpenAI.",
+ "tags": [
+  "Nvidia",
+  "Blackwell Ultra",
+  "AI chips",
+  "OpenAI",
+  "ChatGPT Skydive",
+  "Department of Justice",
+  "Microsoft",
+  "Perplexity AI",
+  "Meta Muse",
+  "Cybersecurity",
+  "AI news",
+  "Tech news"
+ ],
+ "thumbnail_text": "$1.2B CHIP PIPELINE",
+ "thumbnail_visual": "Nvidia",
+ "thumbnail_visual_kind": "company",
+ "intro": "A 1.2 billion dollar pipeline funneled banned Nvidia Blackwell Ultra processors straight into China. Plus, an AI cyberattack strikes the Justice Department, and Microsoft signs a new White House tech pact. You are watching Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Taiwan Pipeline Diverted $1.2B in Nvidia Chips to China",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+   "beats": [
+    {
+     "text": "Internal United States documents reveal a smuggling network routed at least 1.2 billion dollars worth of banned artificial intelligence chips to China through Taiwan.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The diverted shipments included Nvidia Blackwell Ultra processors, cutting-edge hardware currently placed under strict American export controls.",
+     "visual": "Taiwan",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Reports indicate the United States Commerce Department under Howard Lutnick investigated how shell companies managed to slip past customs monitoring.",
+     "visual": "United States Department of Commerce",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: export restrictions on silicon are running into the reality of global supply chains, where billion-dollar arbitrage profits easily overpower administrative bans.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "$1.2B in banned AI hardware diverted to China",
+    "Shipments included Nvidia Blackwell Ultra chips",
+    "Commerce Department investigating Taiwan network"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Justice Department Hit by AI-Powered Cyberattack",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+   "beats": [
+    {
+     "text": "The United States Department of Justice has confirmed that an artificial intelligence-driven cyberattack successfully breached its digital infrastructure.",
+     "visual": "United States Department of Justice",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Officials stated the intrusion hit a legacy system that was actively being decommissioned by federal technical staff.",
+     "visual": "computer keyboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The department is working to determine what specific data might have been exposed during the unauthorized access.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: automated offensive tools are relentlessly targeting forgotten legacy endpoints that federal agencies fail to retire quickly enough. Stay tuned, because later we will see how internet creators are weaponizing synthetic media for cold hard cash.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "DOJ breached in an AI-powered cyberattack",
+    "Hackers infiltrated a legacy system being retired",
+    "Scope of compromised records under review"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Microsoft and Amazon Join Federal AI Cyber Pact",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Microsoft and Amazon have formally agreed to join an artificial intelligence pact coordinated with President Donald Trump's administration.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Speaking to the BBC, Microsoft President Brad Smith warned that the technology sector is currently struggling to defend against mounting cyber intrusions.",
+     "visual": "Brad Smith",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The alliance seeks to establish shared standards and rapid threat response channels between tech titans and federal agencies.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: commercial rivals are setting competition aside because defensive automation requires unified real-time telemetry from every major cloud infrastructure operator.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Microsoft and Amazon join White House AI pact",
+    "Brad Smith warns industry is struggling with attacks",
+    "Pact establishes coordinated cyber defense"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Perplexity Releases Guardian 1 Decider for Security",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/",
+   "beats": [
+    {
+     "text": "Perplexity has launched Guardian 1 Decider, a specialized decision model built to analyze network logs and autonomous agent sessions.",
+     "visual": "Perplexity AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The system processes entire sessions in a single forward pass, scoring 0.923 on the company's internal SecDetect benchmark.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Perplexity is pricing input usage at just two cents per one million tokens to encourage high-volume deployment.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: as software agents take actions across enterprise networks, low-cost checkpoint models will become standard gatekeepers alongside traditional corporate firewalls.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Guardian 1 Decider scores agent sessions in one pass",
+    "Achieves 0.923 score on SecDetect benchmark",
+    "Priced at $0.02 per million input tokens"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "ChatGPT Skydive Debuts Direct Computer Voice Control",
+   "source": "The Verge",
+   "link": "https://www.verge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "beats": [
+    {
+     "text": "OpenAI has rolled out Skydive, a voice control feature inside the ChatGPT desktop application that operates your computer hands-free.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The tool functions as an active desktop assistant, executing tasks across applications while maintaining conversational voice communication with the user.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Early testing highlights its rapid reaction speeds, though cybersecurity researchers caution that giving models direct desktop control creates new privacy vulnerabilities.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: voice-driven operating systems are finally arriving, but granting an assistant access to your mouse and keyboard raises massive permission hurdles.",
+     "visual": "computer keyboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Skydive brings voice-driven computer use to ChatGPT",
+    "Runs tasks across applications inside desktop app",
+    "Security researchers raise computer access concerns"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Nigerian Creators Monetize AI Celebrity Gossip",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+   "beats": [
+    {
+     "text": "Content creators in Nigeria are running networks of social media accounts that publish synthetic celebrity gossip to generate rage clicks.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "These publishers fabricate dramatic rumors about famous figures using artificial intelligence tools to maximize platform engagement and advertising revenue.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "One creator admitted to Wired that he feels conflicted, while another argued that audience members are responsible for fact-checking what they consume.",
+     "visual": "Nigeria",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: cheap generative models have turned misinformation into a low-overhead gig economy that social platforms struggle to curb without choking engagement.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Creators publish synthetic celebrity gossip accounts",
+    "AI stories designed to harvest viral rage clicks",
+    "Publishers cite lack of viewer fact-checking"
+   ],
+   "category": "MEDIA"
+  },
+  {
+   "headline": "Herizon Linux Runs Local AI Distro Without a GPU",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/tech/herizon-linux-distro-ai-assistant-local/",
+   "beats": [
+    {
+     "text": "Developers have released Herizon Linux, a Debian-based operating system engineered to execute local artificial intelligence workloads entirely on standard processors.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The lightweight distribution comes equipped with a preconfigured offline chatbot that answers technical questions and assists with operating system troubleshooting.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Because it runs without requiring expensive graphics cards, older laptops and budget desktops can host private assistant software locally.",
+     "visual": "computer keyboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: pushing capable offline assistants onto consumer hardware proves that smart software optimization can bypass the hardware compute bottleneck for everyday utility.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Herizon Linux executes local models without a GPU",
+    "Debian-based distro includes offline assistant",
+    "Brings local AI utility to budget and older PCs"
+   ],
+   "category": "SOFTWARE"
+  }
+ ],
+ "outro": "Can government export bans ever truly stop the flow of advanced artificial intelligence chips into foreign hands? Let us know in the comments below. Like this video and subscribe for our afternoon update.",
+ "short_title": "Can ChatGPT Control Your Entire Computer? #Shorts",
+ "short_hook": "ChatGPT now has voice control over your entire computer.",
+ "short_hook_visual": "ChatGPT",
+ "short_hook_visual_kind": "product",
+ "short_beats": [
+  {
+   "story_index": 5,
+   "text": "OpenAI launched Skydive inside its desktop application, allowing the chatbot to run apps directly.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 5,
+   "text": "Instead of typing instructions, you speak aloud and watch the system execute actions across your screen.",
+   "visual": "laptop computer",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 5,
+   "text": "That means an artificial intelligence assistant can browse files, manage software, and type on your behalf.",
+   "visual": "computer keyboard",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 5,
+   "text": "Security analysts warn that granting autonomous tools operating system privileges creates huge privacy risks if a session gets compromised.",
+   "visual": "computer monitor",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 5,
+   "text": "It is an exciting productivity leap, but giving software total machine control requires caution.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  }
+ ],
+ "short_cta": "Would you let an assistant control your PC? Tell us below, and follow for AI news three times a day."
+}
