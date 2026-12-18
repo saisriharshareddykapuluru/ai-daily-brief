@@ -1,0 +1,288 @@
+{
+ "youtube_title": "UK Parliament Demands Secret Anthropic AI Safety Files",
+ "youtube_description": "British lawmakers are escalating an inquiry into Anthropic by demanding unredacted access to a METR safety report inside a secure parliamentary reading room. OpenAI has introduced live video capabilities to ChatGPT through its new GPT-Live-1.2 model. Meanwhile, United States officials are weighing a mandate to install remote kill switches on AI chips to block illegal exports.",
+ "tags": [
+  "Anthropic",
+  "UK Parliament",
+  "Liam Byrne",
+  "OpenAI",
+  "ChatGPT",
+  "GPT-Live-1.2",
+  "AI safety",
+  "AI chip kill switch",
+  "Scale Labs",
+  "Meta Muse",
+  "Thinking Machines",
+  "Mira Murati",
+  "Artificial Intelligence",
+  "AI news"
+ ],
+ "thumbnail_text": "PARLIAMENT CRACKS DOWN",
+ "thumbnail_visual": "Liam Byrne",
+ "thumbnail_visual_kind": "person",
+ "intro": "British lawmakers are demanding Anthropic hand over a secret safety report. Plus, OpenAI gives ChatGPT live eyes, and the feds consider chip kill switches. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "UK Parliament Probes Anthropic Over Redacted METR Safety Report",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+   "beats": [
+    {
+     "text": "The British Parliament is escalating an unprecedented confrontation with frontier lab Anthropic over hidden safety data. Lawmakers are demanding full access to an unredacted safety evaluation that the artificial intelligence company previously refused to disclose.",
+     "visual": "Parliament of the United Kingdom",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Liam Byrne, the influential chair of the House of Commons Business and Trade Committee, is spearheading the aggressive push for total transparency. Byrne insists that public officials cannot protect society without examining the raw, uncensored findings regarding advanced frontier models.",
+     "visual": "Liam Byrne",
+     "visual_kind": "person"
+    },
+    {
+     "text": "At the center of this clash is a critical safety assessment produced by the independent evaluation organization known as METR. Anthropic made portions of this evaluation public, but heavily blacked out key sections before releasing it to regulators and researchers.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The background behind this standoff reveals months of mounting parliamentary frustration. When lawmakers initially requested the complete METR document, Anthropic flatly refused to turn over the full file or allow elected officials to review what had been blacked out.",
+     "visual": "document",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "To break the impasse, Liam Byrne has proposed a strict national security protocol. He is demanding that Anthropic deliver the unredacted METR report directly into a classified, secure reading room inside the Palace of Westminster for private member review.",
+     "visual": "Palace of Westminster",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Parliament is also ramping up direct legal pressure against Anthropic corporate leadership. The committee has officially summoned Pip White, the managing director of Anthropic in the United Kingdom, to return to Westminster and testify under oath.",
+     "visual": "Pip White",
+     "visual_kind": "person"
+    },
+    {
+     "text": "This summons affects the entire artificial intelligence industry by challenging how much safety data private labs can keep confidential. Supporters of the inquiry argue that self-regulation is failing, while Anthropic has historically guarded certain model evaluations to prevent disclosing sensitive operational details.",
+     "visual": "committee hearing room",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "What to watch next is whether Pip White and Anthropic agree to the secure reading room terms before her upcoming testimony. If the lab continues to refuse parliamentary access, it risks facing formal contempt proceedings from the British government.",
+     "visual": "witness table",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This standoff signals the inevitable collapse of voluntary safety compacts between governments and leading artificial intelligence developers. When national parliaments begin demanding secure vaults for corporate research papers, the balance of power shifts permanently from tech executives to state regulators.",
+     "visual": "gavel",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: this fight sets a direct global precedent for sovereign oversight. If Britain successfully forces Anthropic to surrender unredacted internal assessments, every major government from Washington to Brussels will demand identical secure access to frontier evaluations.",
+     "visual": "House of Commons of the United Kingdom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "UK committee chair Liam Byrne demands unredacted report",
+    "Anthropic previously refused to share METR findings",
+    "UK chief Pip White recalled to testify to Parliament"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "OpenAI Adds Live Video Chat to ChatGPT with GPT-Live-1.2",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2",
+   "beats": [
+    {
+     "text": "OpenAI has launched live video chat inside ChatGPT and its developer platform, powered by an entirely new model called GPT-Live-1.2. The system processes full-duplex video, meaning it can watch your visual surroundings while conversing with you in real time.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Users do not need to worry about constant surveillance, as the company confirmed the feature will never turn on your camera automatically. Later in the broadcast, we will examine a controversial government plan that could remotely shut down advanced computer processors across the globe.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "GPT-Live-1.2 powers real-time full-duplex video",
+    "Live video added to ChatGPT and OpenAI API",
+    "Camera will not turn on automatically"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "US Government Considers Mandate for AI Chip Remote Kill Switch",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "beats": [
+    {
+     "text": "The United States government is weighing a federal mandate that would force hardware makers to install remote kill switches inside artificial intelligence chips. The mechanism would remotely disable and brick processors if they are smuggled into blacklisted international territories.",
+     "visual": "United States Department of Commerce",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Cybersecurity specialists and Nvidia strongly oppose the concept, warning that embedding backdoor shut-off tools creates catastrophic security vulnerabilities for legitimate computing infrastructure worldwide.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "US considers kill switch mandate for AI processors",
+    "Mechanism bricks chips crossing blacklisted borders",
+    "Security experts and Nvidia oppose backdoor switch"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "AI Tool Detects Hidden Signs of Alzheimer's in Under a Minute",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+   "beats": [
+    {
+     "text": "Medical researchers have developed an artificial intelligence screening tool capable of identifying hidden indicators of dementia and Alzheimer's disease in less than sixty seconds. The diagnostic system reaches its evaluation simply by listening to and analyzing subtle patterns in how a person speaks.",
+     "visual": "medical laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Scientists say this rapid voice analysis can detect microscopic cognitive decline years before conventional hospital screening exams catch symptoms, offering a non-invasive early warning system for patients worldwide.",
+     "visual": "stethoscope",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI detects Alzheimer's signs in under one minute",
+    "Screening tool analyzes subtle patterns in speech",
+    "Spots cognitive decline years before standard tests"
+   ],
+   "category": "HEALTH"
+  },
+  {
+   "headline": "Scale Labs Tests Reveal Personal AI Agents Fail Basic Social Cues",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
+   "beats": [
+    {
+     "text": "Benchmark results from Scale Labs show that personal artificial intelligence agents struggle immensely with basic social awareness and honest communication. Testing autonomous software on eighty-five real everyday assignments over days and weeks, even the top-performing model, GPT 6.3 Astra, succeeded only fifty-two percent of the time.",
+     "visual": "Scale AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The evaluations through PSI Bench demonstrated that current autonomous assistants repeatedly fail in group chats and calendar scheduling because they lack the discipline to ask clarifying questions before taking automated actions.",
+     "visual": "calendar application",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Scale Labs tests personal agents across 85 tasks",
+    "Top model GPT 6.3 Astra solves only 52 percent",
+    "Agents fail on social awareness and clarifying cues"
+   ],
+   "category": "BENCHMARK"
+  },
+  {
+   "headline": "Meta Releases Muse Realtime Voice Model for Third-Party Apps",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
+   "beats": [
+    {
+     "text": "Meta has officially made Muse Realtime Voice available to outside developers, unlocking the speech architecture that powers its personal assistant Muse. The architecture keeps talking smoothly to users while a secondary text model works behind the scenes to do the computational heavy lifting.",
+     "visual": "Meta Platforms",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This split-model design eliminates awkward conversational lag, allowing engineers to build interactive voice interfaces into their own commercial applications without suffering frustrating processing delays.",
+     "visual": "smartphone app interface",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Muse Realtime Voice opens to external developers",
+    "Voice model speaks while text model processes data",
+    "Powers interactive speech in Meta assistant Muse"
+   ],
+   "category": "DEVELOPER"
+  },
+  {
+   "headline": "Nous Research Launches Hermes Mobile with App Store Price Markup",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
+   "beats": [
+    {
+     "text": "Open-source pioneer Nous Research has launched an official mobile app for its Hermes agent across iPhone, iPad, and Android. The mobile application brings routines, live voice conversations, and multi-agent group chats directly into consumer smartphones.",
+     "visual": "smartphone",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "However, subscribers buying through Apple App Store face membership pricing that is roughly fifty percent higher than purchasing on the web, a steep markup well above standard platform commissions.",
+     "visual": "App Store",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Hermes Mobile arrives on iPhone and Android",
+    "Features multi-agent group chats and routines",
+    "App Store subscriptions cost 50 percent more than web"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Thinking Machines Releases Real-Time Model in Limited Preview",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "beats": [
+    {
+     "text": "After a challenging inaugural year, Mira Murati's startup Thinking Machines has officially launched its real-time artificial intelligence model in a limited preview. The release delivers on the low-latency system the firm first demonstrated roughly seven months ago.",
+     "visual": "Mira Murati",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The roll-out represents an essential validation milestone for Thinking Machines as it attempts to compete directly with incumbent industry giants in multimodal processing.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Thinking Machines releases real-time preview",
+    "Startup founded by former OpenAI CTO Mira Murati",
+    "Fulfills demo first unveiled seven months ago"
+   ],
+   "category": "STARTUPS"
+  }
+ ],
+ "outro": "Should artificial intelligence labs be forced to share uncensored safety evaluations with elected officials in secure government rooms? Share your view in the comments, hit like, and subscribe for our evening update.",
+ "short_title": "US Considers Remote Kill Switch for AI Chips #Shorts",
+ "short_hook": "The US government is considering a kill switch to brick AI chips anywhere on Earth.",
+ "short_hook_visual": "United States Department of Commerce",
+ "short_hook_visual_kind": "place",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Federal officials are weighing a mandate that would force manufacturers to install remote shut-off mechanisms inside advanced processors.",
+   "visual": "integrated circuit",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "If a blacklisted territory imports the hardware, Washington could trigger a signal that instantly bricks the silicon permanently.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "This would directly impact global tech infrastructure, but security experts and Nvidia hate the idea.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "They warn that building a backdoor shut-off creates an irresistible target for hostile hackers.",
+   "visual": "computer hacker",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "A remote kill switch designed for foreign adversaries could easily become the biggest security nightmare for everyone else.",
+   "visual": "server rack",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you trust hardware built with a government kill switch? Comment below and follow for AI news three times a day."
+}
