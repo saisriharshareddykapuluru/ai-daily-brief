@@ -1,0 +1,194 @@
+{
+ "youtube_title": "FAA Whistleblower: Rushed AI Causes Air Traffic Chaos",
+ "youtube_description": "An air traffic controller whistleblower warns that the Federal Aviation Administration's hasty rollout of the SMART AI system is causing confusion and frustration in control towers. Meanwhile, technical analysis reveals how Amazon Ergo activates just fifty-five billion of its one point one trillion parameters. Plus, The Verge highlights Mira Murati's push into dedicated artificial intelligence computers and Wired revisits Dune's ban on thinking machines.",
+ "tags": [
+  "Federal Aviation Administration",
+  "FAA",
+  "SMART AI",
+  "Air Traffic Control",
+  "Amazon Ergo",
+  "Mixture of Experts",
+  "Mira Murati",
+  "AI Computers",
+  "Wired Dune",
+  "AI Weapons",
+  "Daily Token AI Updates",
+  "Artificial Intelligence"
+ ],
+ "thumbnail_text": "FAA AI WARNING",
+ "thumbnail_visual": "Federal Aviation Administration",
+ "thumbnail_visual_kind": "company",
+ "intro": "An FAA whistleblower says rushed AI is leaving air traffic controllers frustrated. Plus, Amazon Ergo slashes model computation while Mira Murati explores dedicated artificial intelligence computers. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Wired Highlights Dune Warning Over Thinking Machines",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "beats": [
+    {
+     "text": "Number 4: Author Frank Herbert created a science fiction universe where thinking machines were completely banned, and modern defense strategists are suddenly treating it like a roadmap. A report from Wired examines the lasting lessons of the classic Dune saga.",
+     "visual": "Frank Herbert",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The novels describe a civilization that revolted against intelligent machines after humans surrendered their critical thinking to automated systems. As modern militaries deploy autonomous weapons, observers argue that handing life-and-death targeting choices to algorithms risks creating the exact dystopian trap Herbert imagined decades ago.",
+     "visual": "military drone",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: science fiction often identifies societal vulnerabilities long before standard policy frameworks react. The rush toward battlefield automation is forcing defense planners to define where automated computation must yield entirely to human command.",
+     "visual": "military command center",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Today's verdict: military planners pushing fully autonomous weapons lose moral authority when code replaces human accountability.",
+     "visual": "The Pentagon",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Frank Herbert novels outlawed thinking machines",
+    "Wired explores lessons for autonomous AI weapons",
+    "Military automation sparks human control debate"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "The Verge Spotlights Mira Murati AI Computer Push",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "beats": [
+    {
+     "text": "Number 3: Former OpenAI technology chief Mira Murati is focusing fresh attention on dedicated artificial intelligence computers, according to The Verge. In its Installer issue number one hundred fifty-six, the publication spotlighted growing interest around next-generation personal devices built specifically to run advanced models.",
+     "visual": "Mira Murati",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The tech industry is increasingly looking past standard desktop software toward custom hardware designed from scratch for neural agents. By pairing specialized processors with dedicated local software, innovators hope to solve latency bottlenecks and rethink how users physically interact with everyday computing gear.",
+     "visual": "computer motherboard",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: standalone artificial intelligence hardware has historically struggled against smartphones, but prominent founders entering the arena raises the stakes. If dedicated computers handle personal models locally, cloud subscriptions could soon face serious enterprise competition.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's verdict: legacy personal computer platforms lose momentum as specialized artificial intelligence hardware captures developer imagination.",
+     "visual": "laptop computer",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Mira Murati explores dedicated AI computers",
+    "The Verge Installer highlights new hardware ideas",
+    "Specialized systems aim to replace standard PCs"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Amazon Ergo 1.1T Model Uses Just 55B Parameters",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+   "beats": [
+    {
+     "text": "Number 2: Amazon Ergo packs one point one trillion parameters, yet only fires fifty-five billion parameters for every single token. Technical reporting from MarkTechPost details how mixture of experts architectures make giant enterprise models shockingly efficient to execute.",
+     "visual": "Amazon",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The system uses dedicated routers, shared experts, and active load balancing to send calculations strictly to the most relevant sub-networks. While token generation requires only fifty-five billion parameters at inference, hardware memory must still hold the entire one point one trillion parameters to stay ready.",
+     "visual": "computer processor",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: mixture of experts solves the computation bottleneck for massive foundation models, but memory capacity remains a brutal physical constraint. Companies running enterprise-scale clusters will still spend fortunes on high-bandwidth memory chips even when compute utilization drops dramatically.",
+     "visual": "server rack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's verdict: enterprise cloud providers win major efficiency gains as mixture of experts models slash per-token running expenses. But up next, our top story exposes a federal safety controversy inside America's critical transport infrastructure.",
+     "visual": "cloud computing center",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Amazon Ergo holds 1.1 trillion parameters",
+    "Runs just 55 billion parameters per token",
+    "Full memory capacity still required on hardware"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "FAA Whistleblower Warns SMART AI System Sows Chaos",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "beats": [
+    {
+     "text": "And number one: an active air traffic controller has blown the whistle on a rushed federal artificial intelligence deployment. According to reporting from TechCrunch, the Federal Aviation Administration pushed an automated platform called the SMART system into towers, leaving controllers confused and frustrated.",
+     "visual": "Federal Aviation Administration",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The whistleblower warns that the hasty integration of the SMART system forced veteran controllers to navigate unvetted software updates while handling crowded skies. In commercial aviation where seconds determine safety, controllers say unreliable recommendations and sudden interface shifts create dangerous friction during peak traffic hours.",
+     "visual": "air traffic control tower",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: deploying unpolished machine learning into high-stakes physical infrastructure is vastly different from releasing experimental chat software. If front-line operators lose confidence in automated systems, technological intervention creates cognitive distraction instead of preventing operational accidents.",
+     "visual": "cockpit instrument panel",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Today's verdict: bureaucratic technology rollouts lose big when government agencies mandate artificial intelligence tools before establishing field-tested operator confidence.",
+     "visual": "airport runway",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "FAA whistleblower flags SMART AI integration",
+    "Controllers report confusion and frustration",
+    "Hasty rollout impacts airspace operations"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Should federal aviation authorities halt artificial intelligence deployments until every controller signs off on safety? Drop your thoughts in the comments below, like this video, subscribe for the latest coverage, and we will see you tomorrow.",
+ "short_title": "FAA Whistleblower Warns of AI Flight Danger #Shorts",
+ "short_hook": "The FAA just deployed an AI system that confused its own controllers.",
+ "short_hook_visual": "Federal Aviation Administration",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 4,
+   "text": "A Federal Aviation Administration controller blew the whistle after leadership rushed an unvetted system into service.",
+   "visual": "Federal Aviation Administration",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 4,
+   "text": "The agency mandated a software tool called SMART to assist with critical flight tracking across busy corridors.",
+   "visual": "air traffic control tower",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 4,
+   "text": "Instead of helping, staff report that the abrupt rollout left air traffic specialists confused and deeply frustrated.",
+   "visual": "radar screen",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 4,
+   "text": "When controllers managing crowded skies face sudden digital glitches, routine passenger flight safety faces unnecessary extra pressure.",
+   "visual": "airplane landing",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 4,
+   "text": "Our take: aviation safety requires proven reliability, not rushed artificial intelligence experiments pushed from administrative offices.",
+   "visual": "airport runway",
+   "visual_kind": "place"
+  }
+ ],
+ "short_cta": "Trust flights monitored by unvetted software? Comment below and follow for AI news three times a day."
+}
