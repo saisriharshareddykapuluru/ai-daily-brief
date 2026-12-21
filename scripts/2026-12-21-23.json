@@ -1,0 +1,358 @@
+{
+ "youtube_title": "Anthropic Launches Claude 5.6 But Bans Pretraining Rivals",
+ "youtube_description": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 while imposing strict new rules against using model outputs to train competitor models. New York Governor Kathy Hochul signs landmark AI data transparency legislation into law. Meanwhile, a prominent Google DeepMind researcher resigns over safety concerns regarding rapid AI pacing.",
+ "tags": [
+  "AI news",
+  "Anthropic",
+  "Claude 5.6",
+  "Google DeepMind",
+  "AI safety",
+  "New York AI law",
+  "Samsung ChatGPT",
+  "Epic Games AI",
+  "Proton Translate",
+  "Earendil Pi Roam",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "CLAUDE 5.6 LOCKDOWN",
+ "thumbnail_visual": "Anthropic",
+ "thumbnail_visual_kind": "company",
+ "intro": "Anthropic launched Claude 5.6 today while officially banning developers from using it to train rival models. Plus, New York enacts AI data laws and a DeepMind researcher quits. Welcome to Daily Token A.I. Updates: The Countdown.",
+ "stories": [
+  {
+   "headline": "94 Percent of SMBs Say AI Saves Meaningful Time",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/business/smbs-ai-agents-stronger-growth-2027-salesforce-report/",
+   "beats": [
+    {
+     "text": "Number eight: Ninety-four percent of small and medium business leaders using artificial intelligence say the technology saves their teams meaningful time during daily operations.",
+     "visual": "office desk worker using laptop",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "New research reveals that eighty-three percent of small and medium enterprises utilizing autonomous artificial intelligence agents expect business growth over the next twelve months.",
+     "visual": "Salesforce",
+     "visual_kind": "company"
+    },
+    {
+     "text": "By comparison, only sixty-seven percent of businesses operating without autonomous agents project growth during that exact same timeframe.",
+     "visual": "small business storefront",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The study demonstrates that artificial intelligence agents are quickly shifting from experimental software into essential operational drivers for small commercial organizations.",
+     "visual": "Salesforce",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Agile small businesses win significant productivity gains by delegating tasks, while hesitant firms lose market share to automated competitors.",
+     "visual": "office desk worker using laptop",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "94 percent of small businesses report AI time savings",
+    "83 percent with AI agents forecast growth next year"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Proton Launches Privacy-Focused Translation Service",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "beats": [
+    {
+     "text": "Number seven: Proton has officially launched an artificial intelligence translation tool designed to take on incumbent platforms like Google Translate.",
+     "visual": "Proton",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The new privacy-focused utility delivers fast translation for written text, images, and full documents across seventy-five different languages.",
+     "visual": "smartphone displaying translation app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Proton guarantees that user content is never retained on servers and will never be used to train future artificial intelligence models.",
+     "visual": "Proton",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This provides a direct privacy alternative for enterprise professionals and individuals handling sensitive documents who cannot risk external model scraping.",
+     "visual": "smartphone displaying translation app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Here is what most coverage misses: Privacy-focused users win guaranteed confidentiality for sensitive files, while data-harvesting search platforms lose market share. Still ahead, one frontier lab just triggered the biggest open-source developer backlash of the year.",
+     "visual": "Google Translate",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Proton launches private AI translation in 75 languages",
+    "User data and documents are never used for training"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Epic Games Bans Code and Content for AI Training",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-AI-training/",
+   "beats": [
+    {
+     "text": "Number six: Epic Games has updated its commercial terms to explicitly ban the use of its game code and creative assets for artificial intelligence training.",
+     "visual": "Epic Games",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The video game publisher and Unreal Engine creator wants to prevent external artificial intelligence developers from scraping proprietary content without authorization.",
+     "visual": "Fortnite",
+     "visual_kind": "product"
+    },
+    {
+     "text": "However, Epic Games confirmed it will continue developing and deploying internal artificial intelligence tools to build its own commercial gaming products.",
+     "visual": "Epic Games",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The policy creates a firm boundary between proprietary in-house machine learning and external data collection across its software ecosystem.",
+     "visual": "Fortnite",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Creative studios win protective legal moats around proprietary code, while third-party model scrapers lose access to rich virtual world assets.",
+     "visual": "Epic Games",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Epic Games bans external AI training on game code",
+    "Internal AI tool development continues at Epic Games"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Samsung Phones Testing Hey ChatGPT Wake Word",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
+   "beats": [
+    {
+     "text": "Number five: Samsung appears to be planning a major artificial intelligence voice upgrade for its upcoming flagship Galaxy smartphones.",
+     "visual": "Samsung",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Technical teardowns reveal Samsung is testing a dedicated Hey ChatGPT wake word to activate OpenAI's assistant directly from the lock screen.",
+     "visual": "Samsung Galaxy S24",
+     "visual_kind": "product"
+    },
+    {
+     "text": "If released, Galaxy owners could bypass default system menus entirely to trigger conversational artificial intelligence tasks using hands-free voice commands.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This signals deeper hardware integration between consumer phone manufacturers and third-party artificial intelligence engines across the mobile ecosystem.",
+     "visual": "Samsung Galaxy S24",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our analysis: OpenAI wins frictionless access to hundreds of millions of Android pockets, while legacy voice assistants lose everyday user relevance.",
+     "visual": "Samsung",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Samsung testing Hey ChatGPT wake word for Galaxy phones",
+    "Hands-free voice access to OpenAI assistant coming soon"
+   ],
+   "category": "MOBILE"
+  },
+  {
+   "headline": "Earendil Launches Pi Roam Agentic Operating System",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "beats": [
+    {
+     "text": "Number four: Artificial intelligence software startup Earendil has secured twenty-five million dollars in seed funding from investors.",
+     "visual": "Earendil",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Earendil previously developed the coding harness known as Pi, designed to streamline agentic programming workflows for modern software engineers.",
+     "visual": "computer monitor showing software code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Alongside the seed round, Earendil launched Pi Roam, an open-source agentic operating system built specifically for autonomous computational agents.",
+     "visual": "Earendil",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Pi Roam provides foundational infrastructure for autonomous systems to navigate desktop environments, execute tasks, and interact directly with file directories.",
+     "visual": "desktop computer screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The take: Open-source software engineers win an extensible operating system for autonomous agents, while closed proprietary platforms lose ecosystem leverage.",
+     "visual": "Earendil",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Earendil raises 25 million dollars in seed funding",
+    "Pi Roam open-source agentic OS released to developers"
+   ],
+   "category": "FUNDING"
+  },
+  {
+   "headline": "Google DeepMind Researcher Resigns Over Pacing Concerns",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "beats": [
+    {
+     "text": "Number three: Prominent Google DeepMind interpretability researcher Neel Nanda has officially resigned from his position at the company.",
+     "visual": "Neel Nanda",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Neel Nanda cited serious concerns regarding the breakneck speed and rapid pacing of frontier artificial intelligence development across the technology industry.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The departing researcher warned that existing safety mechanisms risk becoming obsolete as frontier models advance without adequate oversight.",
+     "visual": "Neel Nanda",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Neel Nanda is now publicly calling for direct government intervention to slow down frontier artificial intelligence model development before risks escalate.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: Independent safety advocates win a respected technical champion demanding regulatory slowdowns, while commercial frontier labs lose a key alignment researcher.",
+     "visual": "Neel Nanda",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Neel Nanda resigns from Google DeepMind over safety",
+    "Researcher calls for government intervention to slow AI"
+   ],
+   "category": "SAFETY"
+  },
+  {
+   "headline": "New York Enacts Training Data Transparency Laws",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+   "beats": [
+    {
+     "text": "Number two: New York Governor Kathy Hochul has officially signed two major artificial intelligence regulation bills into law.",
+     "visual": "Kathy Hochul",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The first statute mandates that developers must publish comprehensive summaries detailing all copyright and proprietary data used to train artificial intelligence models.",
+     "visual": "New York State Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The companion bill requires visible and machine-readable metadata identifying the synthetic origins of artificial intelligence-generated media content.",
+     "visual": "digital watermark code visualization",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Industry observers note it remains uncertain whether high-level summaries will provide sufficient legal proof for creators alleging copyright infringement in court.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: Creative copyright holders win valuable visibility into model training sets, while commercial artificial intelligence builders lose data secrecy.",
+     "visual": "Kathy Hochul",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Governor Kathy Hochul signs two NY AI disclosure laws",
+    "Developers must publish training data summaries and metadata"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Anthropic Debuts Claude 5.6 Models and Blocks Pretraining",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "beats": [
+    {
+     "text": "And number one: Anthropic has launched Claude Opus 5.6 and Sonnet 5.6, featuring major improvements in spatial reasoning, design, and 3D skills.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Both models keep identical per-token pricing to their predecessors, with Sonnet 5.6 now serving as the default model for free users.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "However, Anthropic sparked fierce controversy by introducing strict rules prohibiting developers from using Claude to pretrain competing artificial intelligence models.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The restrictive policy triggered unprecedented developer pushback, officially breaking the record for the most negative repository reaction in GitHub history.",
+     "visual": "GitHub",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our verdict: Anthropic wins fortified defensive walls around its proprietary architectures, while open-source researchers lose valuable synthetic data for future training.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Anthropic launches Claude Opus 5.6 and Sonnet 5.6",
+    "Sonnet 5.6 becomes default for free Claude users",
+    "New terms ban using Claude outputs to pretrain rival AI"
+   ],
+   "category": "BIG TECH"
+  }
+ ],
+ "outro": "Will Anthropic's new restrictions harm the open-source AI community? Drop your thoughts in the comments below, like this video, and subscribe for tomorrow morning's update on Daily Token A.I. Updates.",
+ "short_title": "DeepMind Researcher Quits Over AI Safety #Shorts",
+ "short_hook": "A top Google AI researcher just quit to stop artificial intelligence.",
+ "short_hook_visual": "Neel Nanda",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 6,
+   "text": "Google DeepMind interpretability researcher Neel Nanda officially resigned from his position at the company.",
+   "visual": "Neel Nanda",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 6,
+   "text": "He announced he stepped down because frontier artificial intelligence models are advancing far faster than existing safety mechanisms can handle.",
+   "visual": "Google DeepMind",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 6,
+   "text": "Neel Nanda is now publicly urging governments to intervene directly and mandate artificial intelligence labs slow their pace.",
+   "visual": "Neel Nanda",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 6,
+   "text": "He warns that current alignment techniques will become completely obsolete if frontier research continues without regulatory speed limits.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 6,
+   "text": "Our take: safety scientists are losing confidence in corporate self-regulation, shifting the entire AI safety fight toward government halls.",
+   "visual": "Google DeepMind",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Should governments cap AI development speed? Tell us below and follow for AI news three times daily."
+}
