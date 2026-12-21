@@ -105,15 +105,13 @@ def main():
     news_file = day_dir / "news.json"
     items = json.loads(news_file.read_text()) if news_file.exists() else []
     images.save_used(today)  # the next editions pick other photos
-    credits_url = ""
     if credits:
         page = config.ROOT / "scripts" / "credits" / f"{name}.md"
         page.parent.mkdir(parents=True, exist_ok=True)
         page.write_text(describe.credits_page(credits, episode.youtube_title, today))
-        credits_url = f"{config.REPO_URL}/blob/main/scripts/credits/{name}.md"
-    description = describe.episode(episode, out["chapters"], items, credits_url, today)
+    description = describe.episode(episode, out["chapters"], items, credits, today)
     short_title = episode.short_title if "#shorts" in episode.short_title.lower() else episode.short_title + " #Shorts"
-    short_desc = describe.short(episode, "{EPISODE_URL}", credits_url)
+    short_desc = describe.short(episode, "{EPISODE_URL}", bool(credits))
     post = {
         "status": "awaiting_approval",
         "episode": {"file": str(out["video"]), "thumbnail": str(out["thumbnail"]), "title": episode.youtube_title,

@@ -51,7 +51,7 @@ def upload(video: Path, thumb: Path | None, title: str, description: str, tags: 
         "status": {
             "privacyStatus": "private" if (publish_at or private) else config.UPLOAD_PRIVACY,
             "selfDeclaredMadeForKids": config.MADE_FOR_KIDS,
-            "containsSyntheticMedia": True,  # YouTube's disclosure for AI voice / generated content
+            "containsSyntheticMedia": False,  # real photos + a generic narrator voice: no realistic altered or generated people or events
             **({"publishAt": publish_at} if publish_at and not private else {}),
         },
     }

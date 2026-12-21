@@ -3,11 +3,10 @@
     summary
     chapters (clickable timestamps)
     sources (each story's headline + link)
-    subscribe / AI voice / photo-credits link
     hashtags
+    photo credits (required by the photos' free licences), short, at the very end
 
-The photo credits (required by the photos' free licences) are on a page in the public repo,
-linked in one line, instead of a long list in every description.
+Only the content: nothing about how the video is made.
 """
 import re
 from datetime import date
@@ -107,15 +106,21 @@ def credits_page(credits: list[str], title: str, today: date) -> str:
             f"Photos from Wikimedia Commons and Openverse, used under their free licences:\n\n{lines}\n")
 
 
-def _footer(credits_url: str) -> str:
-    out = [f"🔔 Subscribe to {config.CHANNEL_NAME}: the biggest AI news, three times a day.",
-           "🤖 Narrated by an AI voice. Facts come from the sources above."]
-    if credits_url:
-        out.append(f"📷 Photo credits: {credits_url}")
-    return "\n".join(out)
+def _footer() -> str:
+    return f"🔔 Subscribe to {config.CHANNEL_NAME}: the biggest AI news, three times a day."
 
 
-def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits_url: str, today: date) -> str:
+def _credit_lines(credits: list[str]) -> str:
+    """'"File.jpg" by Name (CC BY-SA 4.0) https://...' -> 'Name, CC BY-SA 4.0: https://...'
+    (author, licence and source: what the free licences ask for)."""
+    out = []
+    for c in credits:
+        m = re.match(r'^".*?" by (.+) \(([^()]+)\) ?(\S*)$', c)
+        out.append(f"{m[1]}, {m[2]}" + (f": {m[3]}" if m[3] else "") if m else c)
+    return "📷 Photos\n" + "\n".join(out) if out else ""
+
+
+def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits: list[str], today: date) -> str:
     """Summary, chapters, sources, a three-line footer and hashtags. Nothing else."""
     parts = [_summary(ep.youtube_description)]
 
@@ -130,16 +135,17 @@ def episode(ep, chapters: list[tuple[float, str]], items: list[dict], credits_ur
         link = _link(s, items)
         lines.append(f"{i}. {s.headline} ({s.source})" + (f"\n{link}" if link else ""))
     parts.append("📰 Sources\n" + "\n".join(lines))
-    parts.append(_footer(credits_url))
+    parts.append(_footer())
     parts.append(_hashtags(ep.tags, names(ep)))
+    parts.append(_credit_lines(credits))
     return "\n\n".join(p for p in parts if p)[:LIMIT]
 
 
-def short(ep, episode_url: str, credits_url: str) -> str:
+def short(ep, episode_url: str, has_credits: bool) -> str:
     stories = "\n".join(f"• {ep.stories[b.story_index - 1].headline}"
                         for b in ep.short_beats if 0 < b.story_index <= len(ep.stories))
     stories = "\n".join(dict.fromkeys(stories.splitlines()))  # each story once, in order
     text = (f"{ep.short_hook}\n\n{stories}\n\n▶ Full episode with all the sources: {episode_url}\n\n"
-            + (f"📷 Photo credits: {credits_url}\n\n" if credits_url else "")
+            + ("📷 Photo credits are in the full episode's description.\n\n" if has_credits else "")
             + f"#Shorts {_hashtags(ep.tags, names(ep))}")
     return text[:LIMIT]
