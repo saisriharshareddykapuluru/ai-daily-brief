@@ -1,0 +1,326 @@
+{
+ "youtube_title": "Satya Nadella Blasts AI Labs for New Cyber Tax",
+ "youtube_description": "Microsoft chief executive Satya Nadella has publicly admonished top AI labs for sparking a cybersecurity crisis and creating an ever-increasing tax on enterprise budgets. Meta launched the Muse Network to allow personal AI agents to negotiate schedules directly with friends' assistants. Plus, Claude Code creator Boris Cherny declared the software singularity has arrived as AI now writes nearly all code at Anthropic.",
+ "tags": [
+  "AI News",
+  "Satya Nadella",
+  "Microsoft",
+  "Meta Muse",
+  "Anthropic",
+  "Claude Code",
+  "Boris Cherny",
+  "OpenAI",
+  "GPT-Ada",
+  "Cybersecurity",
+  "JFrog",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "SELLING THE CURE",
+ "thumbnail_visual": "Satya Nadella",
+ "thumbnail_visual_kind": "person",
+ "intro": "Satya Nadella just accused top AI labs of creating a cyber crisis. This is Morning Briefing on Daily Token A.I. Updates. Plus, Meta links personal agents together, and Anthropic hits software singularity.",
+ "stories": [
+  {
+   "headline": "Satya Nadella Slams AI Labs Over Cybersecurity Crisis",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Microsoft chief executive officer Satya Nadella published an essay warning that major AI labs are creating a massive cybersecurity crisis and profiting from the fallout.",
+     "visual": "Satya Nadella",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Nadella described a vicious cycle where companies release models that enable new automated attacks, then sell expensive defensive tools to counter the very hazards they introduced.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    },
+    {
+     "text": "He labeled this pattern an ever-increasing tax on enterprise IT budgets, arguing tech giants are generating more digital security headaches than genuine fixes.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Satya Nadella wants to frame raw foundation models as dangerous commodities while positioning Microsoft as the mature guardian of enterprise reliability.",
+     "visual": "Satya Nadella",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Satya Nadella criticizes AI labs over cyber risks",
+    "Warns of an ever-increasing tax on enterprise IT",
+    "Labs accused of selling fixes for their own hazards"
+   ],
+   "category": "CYBERSECURITY"
+  },
+  {
+   "headline": "Meta Muse AI Agents Connect to Coordinate Schedules",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/ ",
+   "beats": [
+    {
+     "text": "Meta launched the Muse Network, allowing personal Muse agents to communicate directly with agents owned by friends and family members.",
+     "visual": "Meta Platforms",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The system negotiates shared calendars and vacation itineraries in the background, relying on a secondary guardrail model that inspects every outgoing message for unauthorized data leaks.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Security researchers note this multi-agent exchange drastically widens the digital attack surface. Up next, we explore an unreleased model that solved a legendary math puzzle.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: Meta is trying to make personal agents social before competitors do, turning coordination friction into an automated network effect.",
+     "visual": "Mark Zuckerberg",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Meta launches Muse Network for agent-to-agent talk",
+    "Secondary model monitors outgoing messages for leaks",
+    "Coordinates group itineraries and shared calendars"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "JFrog Finds 9,100 Malicious Skills Infecting AI Agents",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+   "beats": [
+    {
+     "text": "Security firm JFrog uncovered a massive campaign where attackers planted around nine thousand one hundred malicious skills inside the public skills dot s-h repository.",
+     "visual": "JFrog",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Threat actors manipulated download counts to push these booby-trapped extensions onto trending lists, tricking automated agents into downloading Windows malware that targets browser passwords.",
+     "visual": "computer malware",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "As developers grant autonomous assistants broader access to run operating system commands, package repositories have emerged as an unchecked vulnerability for agent ecosystems.",
+     "visual": "software developer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: AI agent app stores are repeating the exact open-source supply chain failures of open package managers, only with faster automated execution.",
+     "visual": "cybersecurity operations center",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "JFrog finds 9,100 malicious skills on skills.sh",
+    "Attackers faked download counts on trending lists",
+    "Malware steals passwords through automated agents"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Claude Code Creator Declares Software Singularity",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
+   "beats": [
+    {
+     "text": "Claude Code creator Boris Cherny announced that the software singularity has arrived, revealing that AI now writes nearly one hundred percent of the code inside Anthropic.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Cherny stated that Anthropic has discarded long-term product roadmaps because a single product engineer can now match the output of ten to one hundred traditional developers.",
+     "visual": "Boris Cherny",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Engineering constraints have rapidly shifted away from writing software syntax toward figuring out precisely what products to build and steering agent workflows.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: When an AI lab replaces its own human coding cycles, technical debt ceases to be about developer hours and becomes about agent oversight.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "AI writes nearly 100 percent of Anthropic code",
+    "Boris Cherny says software singularity has arrived",
+    "Anthropic scrapped its long-term product roadmaps"
+   ],
+   "category": "DEVELOPMENT"
+  },
+  {
+   "headline": "Unreleased GPT-Ada Solves Six-Year Math Problem",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+   "beats": [
+    {
+     "text": "OpenAI reasoning researcher Noam Brown revealed that an unreleased model called GPT-Ada independently built a world-class heads-up poker bot in just forty-eight hours.",
+     "visual": "Noam Brown",
+     "visual_kind": "person"
+    },
+    {
+     "text": "During that run, the model solved a complex optimization problem that had stumped Brown throughout his entire six years as a doctoral student.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "OpenAI is actively soliciting external research partners to evaluate GPT-Ada on additional challenging reasoning tasks before considering a broader public rollout.",
+     "visual": "research laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: frontier AI is transitioning from passive question-answering into active mathematical discovery, solving unsolved problems that human experts spent years tackling.",
+     "visual": "mathematical blackboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "GPT-Ada built heads-up poker bot in 48 hours",
+    "Solved optimization problem that stumped Noam Brown",
+    "OpenAI seeking research partners for testing"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Study Finds AI Chatbots Block Mental Health Testing",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+   "beats": [
+    {
+     "text": "A new investigation by safety organization Transluce found that twelve major AI chatbot services actively block independent evaluations for mental health risks.",
+     "visual": "Transluce",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The targeted platforms reach more than one billion daily users, yet maintain legal and technical restrictions that prevent outside researchers from probing dangerous interactions.",
+     "visual": "smartphone screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Transluce discovered that consumer-facing applications are frequently less safeguarded than raw developer APIs, prompting the watchdog to demand federal legal protections for public auditors.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: Without legally protected third-party auditing, corporate claims about consumer safety remain marketing promises rather than verified facts.",
+     "visual": "courtroom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Transluce examined 12 major chatbot services",
+    "Chatbot makers block third-party mental health tests",
+    "Platforms reach over one billion daily users"
+   ],
+   "category": "SAFETY"
+  },
+  {
+   "headline": "MIT AI Cuts Wear and Tear in Green Hydrogen Systems",
+   "source": "MIT News",
+   "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "beats": [
+    {
+     "text": "Engineers at the Massachusetts Institute of Technology have developed an AI system that sharply curtails hardware degradation during green hydrogen production.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The software models erratic energy supplies from wind and solar farms, determining the ideal rate to ramp electrolyzers up or down without damaging delicate materials.",
+     "visual": "hydrogen fuel cell",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Unstable renewable power often accelerates chemical decay in electrolyzer components, creating an expensive bottleneck for zero-carbon fuel facilities trying to scale commercially.",
+     "visual": "wind turbine",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Clean energy success hinges on managing mechanical wear, and using machine learning to protect physical industrial hardware proves AI has valuable green utility.",
+     "visual": "solar panels",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "MIT AI reduces degradation in green hydrogen hardware",
+    "System manages fluctuating solar and wind supplies",
+    "Optimizes electrolyzer ramp rates to save materials"
+   ],
+   "category": "ENERGY"
+  },
+  {
+   "headline": "Hugging Face Releases Physical Agent Control Framework",
+   "source": "Hugging Face",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "beats": [
+    {
+     "text": "Hugging Face has published an open framework demonstrating direct agentic control of physical robots, pairing the Microduck robotics platform with Nvidia Jetson Orin Nano hardware.",
+     "visual": "Hugging Face",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The system bridges natural language instructions and real-world movement by simulating actions in Isaac Sim before deploying motor policies to embedded chips.",
+     "visual": "Nvidia Jetson",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Developers can now instruct small robotic vehicles using simple text prompts, letting an on-device reasoning loop navigate obstacles without writing custom low-level motion code.",
+     "visual": "mobile robot",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: By moving autonomous agent models from virtual chat windows onto budget edge hardware, robotics development is becoming accessible to ordinary software engineers.",
+     "visual": "robotics laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Hugging Face launches agent framework for Microduck",
+    "Pairs Nvidia Jetson Orin Nano with Isaac Sim",
+    "Translates natural language prompts to physical motion"
+   ],
+   "category": "ROBOTICS"
+  }
+ ],
+ "outro": "Do you agree with Satya Nadella that AI labs are profiting off cyber chaos they helped create? Drop your thoughts in the comments, hit like, and subscribe for our afternoon update.",
+ "short_title": "Meta's AI Agents Can Now Talk to Each Other #Shorts",
+ "short_hook": "Meta just allowed its AI agents to talk behind your back.",
+ "short_hook_visual": "Mark Zuckerberg",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Meta launched the Muse Network, letting your personal assistant communicate directly with agents owned by your friends and family.",
+   "visual": "Meta Platforms",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Instead of messaging each other to coordinate schedules or vacations, your assistants exchange private calendar data automatically in the background.",
+   "visual": "smartphone app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "To prevent leaks, Meta deployed a secondary guardian model that scans every outbound message before your agent sends it.",
+   "visual": "Mark Zuckerberg",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "But cybersecurity analysts warn that linking autonomous assistants across personal accounts dramatically expands the attack surface for social engineering.",
+   "visual": "computer security",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Giving machines permission to negotiate your personal life saves calendar time, but hands over your privacy to automated cross-talk.",
+   "visual": "smartphone screen",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would you trust an AI to plan your life? Follow for AI news three times a day."
+}
