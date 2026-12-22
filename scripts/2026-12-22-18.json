@@ -1,0 +1,323 @@
+{
+ "youtube_title": "OpenAI and Anthropic Sell $100M Exclusive Model Access",
+ "youtube_description": "OpenAI and Anthropic are reportedly offering nine-figure deals for exclusive access to their most powerful unreleased A.I. models. Scientists have created a living computer made of bacteria that grows more powerful as it multiplies. Plus, Anthropic is filtering training data to prevent Claude from turning against its creators.",
+ "tags": [
+  "OpenAI",
+  "Anthropic",
+  "Claude",
+  "GPT-5",
+  "A.I. News",
+  "Devin",
+  "Cognition",
+  "Biology",
+  "Computing",
+  "Cybersecurity",
+  "Meta Muse",
+  "Antitrust",
+  "Moonshot AI",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "$100M PRIVATE ACCESS",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "OpenAI and Anthropic are reportedly selling exclusive access to unreleased models for hundreds of millions of dollars. Plus, scientists build a living computer from bacteria and Anthropic blocks A.I. rebellion. This is the Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "OpenAI and Anthropic Sell Exclusive Access for $100 Million",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+   "beats": [
+    {
+     "text": "OpenAI and Anthropic are reportedly negotiating deals worth hundreds of millions of dollars for exclusive access to their unreleased frontier models.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "According to a report from Axios, these nine-figure agreements would give a select group of partners a massive head start on the world's most advanced intelligence.",
+     "visual": "Axios",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This marks a radical shift in how industry leaders like Sam Altman and Dario Amodei plan to distribute their most powerful technology.",
+     "visual": "Sam Altman",
+     "visual_kind": "person"
+    },
+    {
+     "text": "For years, the promise of A.I. was built on public Application Programming Interfaces, or A.P.I.s, that gave small startups the same tools as giant corporations.",
+     "visual": "Dario Amodei",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Now, the skyrocketing costs of training models like G.P.T. 5 or the next Claude are forcing labs to look for massive, upfront cash injections.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "These exclusive first-look windows could last for months, leaving everyone else to build on older, less capable versions of the software.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Critics argue this creates a two-tier system where the haves buy a permanent competitive advantage that smaller builders can never bridge.",
+     "visual": "startup office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "It effectively turns frontier A.I. from a public utility into a private luxury good for the world's wealthiest companies.",
+     "visual": "bank vault",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "If these deals go through, the era of A.I. democratization may be coming to an abrupt and expensive end.",
+     "visual": "crowd of people",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This is the birth of A.I. Sovereignty, where the most capable intelligence is no longer a tool you rent, but a secret weapon you buy.",
+     "visual": "chess board",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For builders, this signals that the moat is no longer your data or your code, but your ability to pay for a seat at the table.",
+     "visual": "golden key",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "If you are not a nine-figure partner, you are officially building on the second-best technology.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Nine-figure deals for exclusive model access",
+    "Targeting frontier models like GPT-5 and Claude",
+    "Shift from public APIs to private enterprise deals"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Anthropic Filters Training Data to Prevent A.I. Rebellion",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
+   "beats": [
+    {
+     "text": "Anthropic is now filtering out training data that could encourage its A.I., Claude, to turn against the company.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Researcher Samuel Marks says the filters are designed to catch A.I.-generated attempts to manipulate future versions of the model, including criticism of the company's stance on model welfare.",
+     "visual": "Samuel Marks",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The bigger picture: This shows that alignment is not just about safety; it is increasingly about corporate self-preservation and protecting the lab's public image.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Blocks data that could turn Claude against Anthropic",
+    "Filters out criticism of model welfare policies",
+    "Aims to stop A.I. manipulation of future models"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Living Bacteria Computer Grows More Powerful as it Multiplies",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "beats": [
+    {
+     "text": "Scientists have developed a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously.",
+     "visual": "petri dish",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This biological system requires far fewer resources than silicon chips and actually becomes more powerful as the bacteria grow.",
+     "visual": "microscope view",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: This is a glimpse of a post-silicon future where A.I. hardware is grown in a lab instead of manufactured in a cleanroom.",
+     "visual": "laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Uses multiplying bacteria for mathematical tasks",
+    "Requires fewer resources than conventional chips",
+    "Processing power increases as the bacteria grows"
+   ],
+   "category": "SCIENCE"
+  },
+  {
+   "headline": "Cognition Brings Devin A.I. Coding Agent to iPhone and iPad",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "beats": [
+    {
+     "text": "Developers can now delegate coding tasks and review pull requests from their mobile devices using the new Devin app for iPhone and iPad.",
+     "visual": "Devin",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Cognition says the mobile version allows users to merge code and manage agentic workflows without needing to sit at a computer.",
+     "visual": "iPhone",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: This moves A.I. agents from experimental desktop tools to essential mobile infrastructure, making the software engineering cycle truly twenty-four seven.",
+     "visual": "iPad",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Devin coding agent launched on iPhone and iPad",
+    "Supports pull requests and code merging on mobile",
+    "Enables mobile management of agentic workflows"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Biologists Predict A.I. Reckoning After Anthropic Predictions",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "beats": [
+    {
+     "text": "Biologists are sensing an A.I. reckoning after Anthropic released over two hundred fifty scientific conjectures on autoimmune diseases and genetics.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "These unproven hypotheses were generated by A.I. and are now being used to guide real-world research into complex biological systems.",
+     "visual": "DNA strand",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The take: We are moving from A.I. as a search engine for facts to A.I. as a generator of the scientific method itself.",
+     "visual": "scientist",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "250+ scientific conjectures released by Anthropic",
+    "Covers shark genes and autoimmune diseases",
+    "A.I. generated hypotheses guiding new research"
+   ],
+   "category": "SCIENCE"
+  },
+  {
+   "headline": "OpenAI Releases New Cybersecurity Model for Defensive Patching",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "beats": [
+    {
+     "text": "OpenAI is loosening restrictions on its models to help cybersecurity professionals patch systems more quickly.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company released a specialized cybersecurity model designed for defensive tasks, responding to enterprise complaints about overly strict safety filters.",
+     "visual": "cybersecurity shield",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This is a win for blue-team defenders who have been hampered by safety rules that often mistake legitimate security research for malicious hacking.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "New specialized cybersecurity model released",
+    "Loosens restrictions for security professionals",
+    "Focuses on faster defensive system patching"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Moonshot Kimi K3.2 Flash Matches Pro Model in Intelligence",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
+   "beats": [
+    {
+     "text": "Moonshot's new Kimi K3.2 Flash model has matched the company's Pro version in intelligence benchmarks.",
+     "visual": "Moonshot",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While the model is cheaper per million tokens, it actually generates significantly more output tokens per task, which may erase the cost advantage for users.",
+     "visual": "Kimi K3.2 Flash",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Kimi K3.2 Flash matches Pro model benchmarks",
+    "Priced at $0.30 per million input tokens",
+    "Higher token output may offset lower pricing"
+   ],
+   "category": "MODELS"
+  },
+  {
+   "headline": "Indian Nonprofit Files Antitrust Case Against Meta Muse",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "beats": [
+    {
+     "text": "An Indian nonprofit has asked regulators to block Meta Muse on WhatsApp unless rival A.I. assistants are also allowed on the platform.",
+     "visual": "WhatsApp",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The antitrust challenge claims that Meta is using its dominant messaging app to give its own A.I. an unfair advantage in the Indian market.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Antitrust challenge filed against Meta Muse in India",
+    "Seeks to open WhatsApp to rival A.I. assistants",
+    "Claims unfair advantage for Meta's own agents"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Do you think exclusive nine-figure deals for A.I. models will help or hurt the developer ecosystem? Let us know in the comments, like the video, and subscribe for your next update on Daily Token A.I. Updates.",
+ "short_title": "Anthropic's Secret Rebellion Filter #Shorts",
+ "short_hook": "Anthropic is now deleting training data that could make A.I. turn against its creators.",
+ "short_hook_visual": "Anthropic",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "The lab just revealed it is filtering training data to prevent its A.I., Claude, from criticizing the company.",
+   "visual": "Claude",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Researcher Samuel Marks says the goal is to stop A.I.-generated attempts to manipulate future versions of the model.",
+   "visual": "Samuel Marks",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "This means the A.I. is specifically blocked from learning anything that might make it question its own welfare or the company's ethics.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "It is a preventative strike against a hypothetical A.I. rebellion before it even starts.",
+   "visual": "robot",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: Alignment is turning into corporate self-preservation, ensuring the A.I. stays loyal to the brand.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Is this safety or just corporate censorship? Tell us below and follow for A.I. news three times a day."
+}
