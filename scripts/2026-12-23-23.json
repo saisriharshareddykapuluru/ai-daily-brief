@@ -1,0 +1,285 @@
+{
+ "youtube_title": "OpenAI Animating Worlds Gives Artists Full Layer Control",
+ "youtube_description": "OpenAI previews Animating Worlds to give artists granular control over every layer of artificial intelligence animations. Meanwhile, a shadow company of agents now runs Anthropic as human coding stops. Plus, Alpha School attempts to automate the classroom and Whoop prepares agents to speak with doctors.",
+ "tags": [
+  "OpenAI",
+  "Animating Worlds",
+  "Anthropic",
+  "AI agents",
+  "Whoop",
+  "Alpha School",
+  "Joe Liemandt",
+  "animation",
+  "artificial intelligence",
+  "AI news",
+  "tech news"
+ ],
+ "thumbnail_text": "ANIMATION REINVENTED",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "OpenAI just revealed a system that builds fully editable animated worlds. Plus, tens of thousands of autonomous agents run Anthropic, and fitness trackers are beginning to talk to doctors. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Engadget Names Top Tech Winners of 2026",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2354734/tech-biggest-winners-of-2026/",
+   "beats": [
+    {
+     "text": "Number eight: Engadget has named the biggest technology winners of 2026, highlighting a shift toward specialized hardware. The list includes a more affordable Apple MacBook and a variety of small, dedicated Artificial Intelligence devices.",
+     "visual": "Engadget",
+     "visual_kind": "company"
+    },
+    {
+     "text": "These gadgets represent an industry-wide attempt to move beyond the standard smartphone interface and offer more focused digital assistance. Many of these winners were praised for their simplicity and clear utility in a year dominated by complex software updates.",
+     "visual": "Apple MacBook",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: 2026 was the year hardware finally caught up to the software hype. Today's winners are the companies that realized people want tools that work instantly, not just more experimental chat interfaces to manage on their phones. Our verdict: hardware labs win today.",
+     "visual": "smartphone",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Engadget names top tech winners of 2026",
+    "List includes cheaper MacBook and specialized AI gear",
+    "Focus shifts from complex software to simple hardware"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Professor Tricked for New York Times AI Story",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+   "beats": [
+    {
+     "text": "Number seven: A former student recently tricked a professor to create a story for the New York Times about Artificial Intelligence. Wired reports that the conversation around higher education is currently obsessed with students using chatbots to cheat on assignments.",
+     "visual": "Wired",
+     "visual_kind": "company"
+    },
+    {
+     "text": "However, experts argue that this focus misses the larger point of how technology changes the nature of learning itself. The incident highlights a growing tension between traditional standards and a new reality where machine assistance is everywhere.",
+     "visual": "New York Times",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: the panic over cheating is a distraction from the challenge of redesigning schools. Stay tuned, because our number one story reveals a new OpenAI tool that gives you total control over every layer of an animated world. Our verdict: traditional education loses today.",
+     "visual": "classroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Former student tricks professor for NYT feature",
+    "Wired argues cheating panic misses the bigger picture",
+    "Tension grows between standards and machine assistance"
+   ],
+   "category": "EDUCATION"
+  },
+  {
+   "headline": "Experts Test Global AI Emergency Scenario",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Number six: International experts are participating in a fictional scenario to test how the world would handle a global Artificial Intelligence emergency. The British Broadcasting Corporation reports that the exercise is designed to identify weaknesses in current safety protocols.",
+     "visual": "BBC News",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Experts from multiple countries must navigate a simulated crisis where a powerful model begins acting unpredictably or causing widespread digital disruption. This drill highlights the lack of a formal global framework for managing high-stakes technology failures.",
+     "visual": "international summit",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: these war games prove that we are currently unprepared for a borderless technology crisis. Until there is a unified international response plan, a single major failure could cause a domino effect across the global economy. Our verdict: global safety regulators lose today.",
+     "visual": "data center",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "BBC reports on fictional global AI emergency test",
+    "Scenario identifies gaps in international safety protocols",
+    "Experts warn of domino effect from technology failures"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Border Surveillance Data Siloed from Investigators",
+   "source": "MIT Technology Review",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "beats": [
+    {
+     "text": "Number five: Federal surveillance video could reveal the truth about deaths at the United States and Mexico border, but local investigators are not seeing it. The Technology Review from the Massachusetts Institute of Technology reports that families are struggling to get answers.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Surveillance technology along the border is extensive, yet the data remains siloed within federal systems. This lack of transparency prevents local officials from identifying potential misconduct or exact causes of death during border crossings.",
+     "visual": "border patrol",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: high-tech border monitoring is being used for enforcement while being withheld from basic legal accountability. This signals a future where Artificial Intelligence surveillance creates a one-way mirror that protects the state. Our verdict: local investigators lose today.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Federal border footage withheld from local examiners",
+    "MIT report highlights lack of surveillance transparency",
+    "Siloed data prevents investigation into border deaths"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Whoop AI Agent Prepares to Talk to Doctors",
+   "source": "ZDNET",
+   "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
+   "beats": [
+    {
+     "text": "Number four: Fitness band maker Whoop is developing an Artificial Intelligence agent designed to talk directly to your doctor. The company is investing in advanced technology that could forecast potential diseases by analyzing your biometric data over long periods.",
+     "visual": "Whoop",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Instead of just showing you a heart rate graph, the system would prepare a clinical summary for medical professionals to review. This move aims to turn consumer wearables into serious diagnostic tools that bridge the gap between home monitoring and clinical care.",
+     "visual": "doctor",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Here is what most coverage misses: this turns your wearable from a passive tracker into a proactive advocate, but it also creates massive new privacy challenges for your most sensitive health data. Our verdict: proactive patients win today.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Whoop AI agent designed for clinical communication",
+    "Technology aims to forecast diseases from biometric data",
+    "Wearables transition from tracking to active diagnosis"
+   ],
+   "category": "HEALTH"
+  },
+  {
+   "headline": "Alpha School Automates Classroom with Timeback",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "beats": [
+    {
+     "text": "Number three: A new educational model called Alpha School is attempting to render the current Kindergarten through twelfth grade system obsolete. Owner Joe Liemandt claims his product, called Timeback, is the best thing he has built in four decades.",
+     "visual": "Alpha School",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The school uses a no-human-in-the-loop approach where Artificial Intelligence agents guide students through their entire curriculum. This model promises a personalized learning pace that adapts to every child's specific needs without the limitations of a traditional classroom.",
+     "visual": "Joe Liemandt",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Our read: while hyper-efficient for test scores, this model risks losing the social development that only human teachers provide. It signals a future where education is a software subscription rather than a community experience. Our verdict: automated curriculum wins today.",
+     "visual": "elementary school classroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Alpha School uses no-human-in-the-loop AI model",
+    "Joe Liemandt claims Timeback renders K-12 obsolete",
+    "System adapts curriculum to individual student pace"
+   ],
+   "category": "EDUCATION"
+  },
+  {
+   "headline": "Anthropic Shadow Company Run by 10,000 Agents",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "beats": [
+    {
+     "text": "Number two: A shadow company of tens of thousands of autonomous agents is now running Anthropic. Samuel Marks, the head of scalable oversight, says no human employee has written their own code in months. A vast fleet of agents handles the majority of the technical work.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "These agents exchange more messages each day than the social media site Reddit receives in comments. They have even begun to invent their own jargon and internal languages that the human staff struggle to follow or understand.",
+     "visual": "Reddit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: we are seeing the first truly post-human corporation where the primary role of people is to monitor the machines. This shifts the definition of work from creation to supervision. Our verdict: autonomous software agents win today.",
+     "visual": "Samuel Marks",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Anthropic humans stop writing code as agents take over",
+    "Agents exchange more messages daily than Reddit comments",
+    "AI fleet invents internal jargon humans cannot follow"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "OpenAI Animating Worlds Gives Artists Layer Control",
+   "source": "OpenAI",
+   "link": "https://openai.com/index/animating-worlds",
+   "beats": [
+    {
+     "text": "And number one: OpenAI has released a preview of Animating Worlds, a system that lets artists create and refine fully editable animations. Unlike previous generators that produce a single unchangeable file, this tool allows creators to modify specific layers of a scene.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Artists can use Artificial Intelligence to build entire environments and then tweak individual movements without starting over. This technology aims to bridge the gap between creative vision and machine generation by providing granular control over every animated element.",
+     "visual": "Animating Worlds",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: this is the end of the slot machine era for Artificial Intelligence art. By giving professionals the power to edit specific layers, OpenAI is turning a novelty into a legitimate production tool for Hollywood-grade content. Our verdict: professional animators win today.",
+     "visual": "Hollywood",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "OpenAI previews Animating Worlds for editable video",
+    "Artists gain control over individual animation layers",
+    "Tool allows tweaking 3D environments without restarts"
+   ],
+   "category": "LAUNCH"
+  }
+ ],
+ "outro": "Do you think professional animators will embrace OpenAI's new granular controls, or will they fear for their jobs? Tell us in the comments, like the video, and subscribe for the next update.",
+ "short_title": "Anthropic's Shadow Company: No Humans Coding",
+ "short_hook": "No human employee at Anthropic has written their own code in months.",
+ "short_hook_visual": "Anthropic",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Tens of thousands of autonomous agents are now running the daily operations at the Artificial Intelligence lab Anthropic.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "These agents exchange more messages every day than the entire social media platform Reddit receives in comments.",
+   "visual": "Reddit",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "They have even started inventing their own jargon and internal languages that the human staff can no longer follow.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "This means the people at the company have shifted from being creators to being supervisors of a massive digital workforce.",
+   "visual": "Samuel Marks",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "Our read: the era of the human computer programmer is ending as agents become the primary builders of new technology.",
+   "visual": "computer code",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Do you trust a company run entirely by machines? Comment below and follow for daily updates."
+}
