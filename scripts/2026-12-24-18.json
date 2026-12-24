@@ -1,0 +1,257 @@
+{
+ "youtube_title": "Meta Employees Secretly Admitted AI Harms Creators",
+ "youtube_description": "Unredacted court filings from an ongoing copyright lawsuit reveal Meta employees privately admitted their AI tools benefit from publisher content without sharing revenue. Meanwhile, Claude Code creator Boris Cherny delegates 95 percent of his workload to cloud autonomous sessions. Plus, Google DeepMind releases Gemini Helium with a 1M context window.",
+ "tags": [
+  "Meta AI",
+  "Artificial Intelligence",
+  "Meta Lawsuit",
+  "Entrepreneur Magazine",
+  "Claude Code",
+  "Boris Cherny",
+  "Anthropic",
+  "Google DeepMind",
+  "Gemini Helium",
+  "Things App",
+  "ChatGPT",
+  "AI News"
+ ],
+ "thumbnail_text": "LEAKED META EMAILS",
+ "thumbnail_visual": "Meta",
+ "thumbnail_visual_kind": "company",
+ "intro": "Unredacted court filings reveal Meta employees secretly admitted AI models take publisher content without sharing revenue. Plus, Google DeepMind drops Gemini Helium and Claude Code moves to cloud auto mode. This is our afternoon Deep Dive on Meta internal legal disclosures from Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Meta Employees Admitted AI Answers Harm News Publisher Traffic",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "beats": [
+    {
+     "text": "Unredacted court filings from an ongoing copyright lawsuit reveal Meta employees privately admitted their artificial intelligence models extract financial value from digital content creators without sharing revenue.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The unsealed internal quotes surfaced in legal documents filed as part of a high-profile copyright lawsuit brought against Meta by Entrepreneur magazine.",
+     "visual": "Entrepreneur",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Internal communications quoted in the unredacted court filing demonstrate that Meta staff held explicit discussions regarding the direct economic risk their AI models posed to online publishers.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "In one unredacted quote from the legal filing, a Meta employee candidly admitted, quote, we are benefitting from their content without sharing the benefits, end quote, specifically adding dollar sign symbols in reference to revenue.",
+     "visual": "Mark Zuckerberg",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Multiple Meta employees voiced serious concerns internally that generating direct artificial intelligence answers for users would drive web traffic away from digital publishers.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Staff members recognized that when AI models summarize articles directly, web users lose the incentive to click through to source websites, depriving original publishers of vital web visits.",
+     "visual": "Entrepreneur",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Entrepreneur magazine presents these newly unredacted quotes to support its legal claims that platform operators intentionally built generative products that exploit publisher content.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The lawsuit highlights how platform companies leveraged massive scale web scraping to power commercial AI applications while acknowledging the harm to underlying publications.",
+     "visual": "Mark Zuckerberg",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Media rights attorneys expect these internal communications to serve as key evidence in evaluating whether scraping copyrighted web content for commercial AI outputs constitutes fair use.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The legal dispute underscores mounting friction between big tech companies developing summary AI tools and news organizations struggling to protect their readership traffic.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: when unsealed internal records show corporate staff explicitly acknowledging uncompensated value extraction, tech companies lose their primary defense of inadvertent market disruption, creating massive legal exposure in copyright litigation.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Unredacted lawsuit reveals Meta staff warnings on AI",
+    "Employee admitted benefiting without sharing revenue",
+    "Concerns grew over AI driving traffic away from sites"
+   ],
+   "category": "LEGAL"
+  },
+  {
+   "headline": "Claude Code Creator Delegates 95 Percent of Work to Cloud",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+   "beats": [
+    {
+     "text": "Boris Cherny, the creator of Claude Code, has radically transformed his personal development workflow by moving ninety-five percent of his daily work into the cloud.",
+     "visual": "Boris Cherny",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Rather than manually spelling out step-by-step instructions, Cherny delegates entire chunks of work to independent agent sessions running in auto mode.",
+     "visual": "Claude Code",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Stick around to see which popular task manager app just linked directly with ChatGPT.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Inside Anthropic, Claude now handles the majority of internal code reviews and routinely approves pull requests autonomously.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: moving developer workflows into cloud auto mode signals a fundamental shift where software engineers act as high-level managers overseeing teams of synthetic coders.",
+     "visual": "Boris Cherny",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Boris Cherny conducts 95 percent of coding in cloud",
+    "Tasks delegated to independent sessions in auto mode",
+    "Claude handles code reviews and pull requests"
+   ],
+   "category": "DEVELOPMENT"
+  },
+  {
+   "headline": "Google Releases Gemini Helium Model with 1M Context Window",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+   "beats": [
+    {
+     "text": "Google DeepMind has officially released Gemini Helium, a fast new artificial intelligence model built with a one-million token context window tailored for coding and subagents.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Helium scores fifty-five on the Artificial Analysis Index and retains Hydrogen pricing at one dollar fifty cents per million input tokens and seven dollars fifty cents per million output tokens.",
+     "visual": "Gemini Helium",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Google DeepMind noted that Helium's extra-high thinking mode is particularly verbose during complex task execution.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: keeping massive context windows affordable is crucial for complex agentic workflows, even if extra reasoning steps produce longer output text.",
+     "visual": "Gemini Helium",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Gemini Helium features 1M context window",
+    "Priced at 1.50 dollars input and 7.50 dollars output",
+    "Scores 55 on Artificial Analysis Index"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Things App Integrates Direct Support for ChatGPT and Claude",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "beats": [
+    {
+     "text": "Popular task management application Things has added direct integration with both ChatGPT and Claude.",
+     "visual": "Things app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Users can now prompt their preferred artificial intelligence assistant to create to-do items, structure complex project plans, and manage daily schedules directly inside the app interface.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: bringing conversational assistants into dedicated organization software moves artificial intelligence out of standalone chat prompts and directly into everyday task management.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Things task app connects to ChatGPT and Claude",
+    "Assistants can generate tasks and schedule projects",
+    "Integrates conversational AI into daily planning"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "Tech Frustration Escalates as AI Features Expand Offline",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "beats": [
+    {
+     "text": "A new report from TechCrunch highlights how the eccentricities of the tech industry are becoming significantly less amusing to everyday consumers each year.",
+     "visual": "TechCrunch",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The friction is escalating rapidly as artificial intelligence tools move out of desktop web browsers and become ubiquitous across offline environments and hardware.",
+     "visual": "consumer technology",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: software glitches are easy to ignore on screen, but pushing unproven AI into physical offline products creates real-world frustration that rapidly erodes consumer trust.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Consumer annoyance grows over tech eccentricities",
+    "AI features expand rapidly into offline hardware",
+    "Physical product failures strain user trust"
+   ],
+   "category": "INDUSTRY"
+  }
+ ],
+ "outro": "Should tech platforms pay news publishers when AI answers replace website clicks? Share your thoughts in the comments below, hit the like button, and subscribe to join us for our next update.",
+ "short_title": "Meta Secretly Admitted AI Harms Creators #Shorts",
+ "short_hook": "Unredacted court files just exposed what Meta employees secretly said about AI.",
+ "short_hook_visual": "Meta",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Internal legal filings in an ongoing copyright lawsuit reveal Meta employees knew their AI models posed direct risks to publishers.",
+   "visual": "courtroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "One employee directly admitted that Meta was benefiting from publisher content without sharing financial proceeds.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "Staff warned in private messages that AI-generated summaries would drive online web traffic away from news sites.",
+   "visual": "Mark Zuckerberg",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 1,
+   "text": "Entrepreneur magazine is using these unsealed admissions to show platforms built AI tools at publisher expense.",
+   "visual": "Entrepreneur",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 1,
+   "text": "The bigger picture: explicit internal warnings make it much harder for platforms to claim fair use in court.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Do AI platforms owe money to original publishers? Comment below and follow for AI updates three times a day."
+}
