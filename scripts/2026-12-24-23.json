@@ -1,0 +1,166 @@
+{
+ "youtube_title": "AI Flips 1 in 3 Minds in Just 5 Minutes",
+ "youtube_description": "New research published in ScienceDaily reveals a five-minute conversation with an AI chatbot convinced nearly one in three people to abandon a false belief. Surprisingly, the chatbot was most persuasive when participants believed they were speaking with a human expert. Plus, Rabbit launches its OS3 software overhaul to attempt a rebirth for the R1 hardware.",
+ "tags": [
+  "AI research",
+  "artificial intelligence",
+  "chatbots",
+  "Rabbit R1",
+  "Rabbit OS3",
+  "misinformation",
+  "persuasion AI",
+  "tech news",
+  "Daily Token AI Updates",
+  "science news"
+ ],
+ "thumbnail_text": "MINDS CHANGED FAST",
+ "thumbnail_visual": "ScienceDaily",
+ "thumbnail_visual_kind": "company",
+ "intro": "An artificial intelligence chatbot just changed one in three human minds. Plus, one of tech's most criticized standalone gadgets attempts a major software rebirth. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Rabbit R1 Overhauled with OS3 Agentic Software",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "beats": [
+    {
+     "text": "Number 2: Rabbit has officially released a comprehensive software update called OS3 for the R1, attempting what the company describes as a rebirth for its poorly received hardware.",
+     "visual": "Rabbit R1",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The R1 launched as one of the very first dedicated artificial intelligence gadgets to arrive on the consumer market, but it faced immediate skepticism and widespread negative reviews.",
+     "visual": "Rabbit R1",
+     "visual_kind": "product"
+    },
+    {
+     "text": "To rescue the physical device, Rabbit is introducing OS3, an overhaul that the startup explicitly brands as an agentic operating system designed to handle complex user actions.",
+     "visual": "Rabbit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "This software is not entirely new across the tech landscape, as OS3 originally launched across desktop platforms including macOS, Windows, and Linux back in September.",
+     "visual": "operating system",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "By porting this operating system over to the R1, Rabbit is attempting to prove that software alone can salvage a product whose hardware was widely dismissed upon launch.",
+     "visual": "Rabbit R1",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: this software deployment highlights the fundamental dilemma facing modern device makers, because an agentic operating system that works on ordinary computers makes carrying a separate piece of plastic completely redundant.",
+     "visual": "laptop computer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Tonight's verdict: Rabbit wins a second chance to prove its software, but early hardware adopters lose when desktop platforms get the exact same capabilities first.",
+     "visual": "Rabbit",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Coming up next at number one: a startling study reveals how quickly automated dialogue can dismantle human certainty, and the psychological twist that makes it work.",
+     "visual": "ScienceDaily",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Rabbit releases OS3 software update for R1",
+    "OS3 is branded as an agentic operating system",
+    "Software debuted on macOS, Windows, and Linux"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "5-Minute AI Chats Convince Nearly 1 in 3 People",
+   "source": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+   "beats": [
+    {
+     "text": "And number one: a five-minute conversation with an artificial intelligence chatbot convinced nearly one in three participants to abandon a false belief, according to newly published research in ScienceDaily.",
+     "visual": "ScienceDaily",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The study evaluated how effectively an automated conversational system can challenge and dismantle misconceptions when engaging directly with everyday people in rapid, real-time dialogue.",
+     "visual": "chatbot app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In just three hundred seconds of back-and-forth interaction, nearly thirty-three percent of participants completely walked away from beliefs they previously thought were true.",
+     "visual": "smartphone screen",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Surprisingly, researchers discovered that the chatbot demonstrated its highest level of persuasion specifically when participants believed they were interacting with a qualified human expert rather than automated software.",
+     "visual": "laboratory",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "When people believed a real human specialist was on the other side of the screen, their cognitive resistance evaporated far more quickly during the conversation.",
+     "visual": "office desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The results demonstrate that an artificial intelligence model does not simply convince users through pure information, but through the psychological weight and perceived credibility assigned to the speaker.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: this experiment proves automated systems can serve as powerful tools for correcting widespread factual errors, but that exact same mechanism provides bad actors with an unprecedented blueprint for convincing psychological manipulation.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Tonight's final verdict: conversational artificial intelligence wins an astonishing persuasion victory today, while everyday human cognitive defenses suffer a massive defeat in the face of machine dialogue.",
+     "visual": "ScienceDaily",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "AI changed 1 in 3 people's minds in 5 minutes",
+    "Participants abandoned previous false beliefs",
+    "Persuasion peaked when users assumed human expert"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Could a five-minute chat with an artificial intelligence convince you to drop one of your core beliefs? Let us know your thoughts in the comments, hit like and subscribe, and see you tomorrow morning for the next update.",
+ "short_title": "AI Changed 1 in 3 Minds in 5 Minutes #Shorts",
+ "short_hook": "An AI chatbot just flipped one in three human minds.",
+ "short_hook_visual": "ScienceDaily",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Scientists tested an AI chatbot to determine whether a brief conversation could dismantle entrenched false beliefs.",
+   "visual": "chatbot app",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "In just five minutes, nearly one out of every three participants completely abandoned what they previously believed.",
+   "visual": "ScienceDaily",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "The system proved most persuasive when participants mistakenly believed they were speaking with a qualified human expert.",
+   "visual": "laboratory",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Perceived human authority apparently stripped away normal skepticism much faster than standard automated factual corrections.",
+   "visual": "office desk",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Our read: conversational models can effectively correct misconceptions, but that exact authority mechanism makes automated deception terrifyingly scalable.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Would an AI change your mind? Comment below, and follow for AI news three times a day."
+}
