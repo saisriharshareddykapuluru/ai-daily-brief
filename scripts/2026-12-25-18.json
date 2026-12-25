@@ -1,0 +1,185 @@
+{
+ "youtube_title": "OpenAI Tracks Your Web Searches Even With Memory Off",
+ "youtube_description": "OpenAI has confirmed that ChatGPT actively personalizes web search results using location and message history even when Memory is turned off. Meanwhile, Nvidia's board has brought Jensen Huang back as leader following his previous resignation. Plus, a Dutch court has ordered Meta to immediately halt sales of its AI smart glasses over privacy violations.",
+ "tags": [
+  "OpenAI",
+  "ChatGPT",
+  "ChatGPT Search",
+  "Artificial Intelligence",
+  "AI News",
+  "Jensen Huang",
+  "Nvidia",
+  "Meta",
+  "Meta Smart Glasses",
+  "AI Privacy",
+  "GDPR",
+  "Tech News"
+ ],
+ "thumbnail_text": "SEARCH STILL TRACKS YOU",
+ "thumbnail_visual": "ChatGPT",
+ "thumbnail_visual_kind": "product",
+ "intro": "OpenAI confirmed ChatGPT personalizes web searches even with Memory switched off. Plus, Jensen Huang takes back Nvidia, and a court bans Meta smart glasses. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "OpenAI Reveals Personal Data Shapes ChatGPT Web Searches",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "beats": [
+    {
+     "text": "OpenAI has officially confirmed that ChatGPT actively personalizes web search results using your personal data, even after you have intentionally switched off the platform's built-in Memory feature.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "According to a report published by The Decoder, OpenAI published details explaining how individual user data quietly dictates which web sources the chatbot consults and how it formulates answers.",
+     "visual": "The Decoder",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company explained that your geographic location serves as a primary data signal, directly steering which regional websites ChatGPT selects and how it contextualizes answers to your prompts.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Earlier messages in your ongoing conversation also steer the retrieval process, meaning previous questions and topics reshape the citations and web data you receive during that session.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In addition to direct user signals, OpenAI revealed that other search engines connected to the service can also influence the specific sources and information ChatGPT pulls from the open web.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This dynamic impacts everyone relying on the tool for neutral research, because two people entering the exact same query will often see contrasting sources based on their private digital footprint.",
+     "visual": "laptop computer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "For users seeking completely neutral, objective search results, OpenAI stated that regular chat windows will not work, even with standard tracking toggles disabled.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The company explained that the only way to obtain unbiased search results is to manually start a temporary chat session before typing your question.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In temporary chat mode, the artificial intelligence operates in isolation, preventing earlier prompts, ongoing conversational cues, and external search engine history from shaping your answers.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "As millions of people shift from conventional search engines to conversational chatbots, the transparency of automated source selection will face growing scrutiny from researchers and regulators worldwide.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: Disabling headline privacy toggles like Memory creates a false sense of neutrality. Even when the model does not permanently store your data, passive contextual signals like location and recent chat history still construct an invisible filter bubble.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "ChatGPT personalizes web search with Memory off",
+    "Location and past messages alter chosen web sources",
+    "OpenAI says temporary chats are needed for neutrality"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Nvidia Board Reinstates Jensen Huang as Leader",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "beats": [
+    {
+     "text": "Nvidia's board has officially put Jensen Huang back in charge of the company, reversing his previous resignation.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "According to reporting from The Verge, Huang himself pushed for the return after publishing a post signaling regret over stepping down, a leadership reversal that critics blasted as an unhealthy reliance on founder mythology.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "But while chip leadership realigns, European regulators are cracking down elsewhere: coming up next, a major court has ordered a tech giant to immediately pull its artificial intelligence hardware from store shelves.",
+     "visual": "European Parliament",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Nvidia board reinstates Jensen Huang as leader",
+    "Huang signaled regret over previous resignation"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Dutch Court Halts Meta AI Smart Glasses Sales",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-AI-smart-glasses-immediately/",
+   "beats": [
+    {
+     "text": "A Dutch court has ordered Meta to immediately halt sales of its artificial intelligence smart glasses across the Netherlands.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The Decoder reports that judges also barred Meta from processing any glass recordings for artificial intelligence training, finding that the discreet camera design enables filming bystanders without their consent.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The court ruled that Meta is in direct violation of the General Data Protection Regulation, creating a major legal roadblock for wearable computer vision across Europe.",
+     "visual": "European Parliament",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Dutch court halts Meta AI smart glasses sales",
+    "Meta barred from using recordings for AI training",
+    "Court rules discreet camera design violates GDPR"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Does ChatGPT personalizing search results even when Memory is off bother you, or do you prefer tailored answers? Let us know below, hit like, and subscribe for our evening update.",
+ "short_title": "Dutch Court Halts Meta AI Glasses Sales #Shorts",
+ "short_hook": "Meta was just ordered to immediately pull its smart glasses from shelves.",
+ "short_hook_visual": "Meta",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 3,
+   "text": "Judges in the Netherlands ordered Meta to halt all sales of its artificial intelligence glasses right away.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 3,
+   "text": "The court found the discreet design makes it too easy to film people in public without anyone ever knowing.",
+   "visual": "courtroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "On top of that, the ruling strictly banned Meta from feeding any recorded video into its artificial intelligence models.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 3,
+   "text": "The judges declared the hardware violates European privacy laws, creating a massive legal roadblock.",
+   "visual": "European Parliament",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 3,
+   "text": "This signals that wearable cameras cannot easily bypass public consent rules in the name of innovation.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Ban smart glasses or not? Vote below and follow for AI news three times a day."
+}
