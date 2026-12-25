@@ -1,0 +1,191 @@
+{
+ "youtube_title": "CMU FlashCUA Hits 100ms Desktop AI Agent Control",
+ "youtube_description": "Carnegie Mellon University researchers have released FlashCUA, an open-source toolkit that enables open AI models to operate computers in real time with 100-millisecond response speeds. Nvidia open-sourced nano-code2video, a 3D scene generation agent for Blender that required 515 agents and $4,500 for a single demo. Apple updated iOS 27 accessibility features with new AI capabilities designed to assist disabled users.",
+ "tags": [
+  "FlashCUA",
+  "Carnegie Mellon University",
+  "OpenAI Skydive",
+  "Nvidia",
+  "nano code2video",
+  "Blender",
+  "Apple",
+  "iOS 27",
+  "AI News",
+  "Daily Token AI Updates",
+  "Computer Use AI",
+  "AI Agents"
+ ],
+ "thumbnail_text": "100MS AI CONTROL",
+ "thumbnail_visual": "Carnegie Mellon University",
+ "thumbnail_visual_kind": "place",
+ "intro": "An open-source AI agent can now operate computers in one hundred milliseconds. Plus, Nvidia spends thousands on a single video demo, and Apple upgrades iOS twenty-seven. Welcome to The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Apple Enhances iOS 27 Accessibility Features with AI",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+   "beats": [
+    {
+     "text": "Number 3: Apple is using artificial intelligence to supercharge its accessibility features in the newly updated iOS 27 operating system.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Apple has long maintained a strong set of accessibility tools built for persons with disabilities, but this latest software release brings dedicated AI capabilities directly into those systems.",
+     "visual": "iOS",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The new upgrades focus on helping users navigate daily tasks with less effort, using intelligent automation to assist people with vision, motor, and cognitive impairments.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: accessibility innovations are consistently the early preview of how everyone will interact with smartphones next. Features tested here inevitably become standard user interface defaults across mobile platforms.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: disabled users win big today as mobile operating systems finally deploy AI where it creates immediate, tangible daily impact.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: Apple wins by setting the standard for inclusive mobile hardware.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "iOS 27 integrates AI into accessibility tools",
+    "Features aim to assist users with disabilities",
+    "Enhancements target daily user task automation"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Nvidia Releases Nano-Code2Video Agent for Blender 3D Scenes",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "beats": [
+    {
+     "text": "Number 2: Nvidia's Nanolize team has open-sourced nano-code2video, an AI agent system that turns code into fully editable three-dimensional scenes directly inside Blender.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "To showcase the system, researchers generated a rally racing animation complete with tire physics. Creating that single demo required five hundred fifteen AI agents running for thirty-three hours, costing approximately four thousand five hundred dollars.",
+     "visual": "Blender",
+     "visual_kind": "product"
+    },
+    {
+     "text": "To tackle those steep operational costs, Nvidia is developing a new nano-skill feature intended to bring down future execution expenses.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: automated code-to-video systems promise to revolutionize graphics pipelines, but these massive resource requirements prove that agentic rendering remains far out of reach for individual developers today.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Before we reveal our top story, a new open-source breakthrough is bringing real-time computer control to everyday hardware.",
+     "visual": "Carnegie Mellon University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Verdict: Nvidia wins on research progress, but budget-conscious developers lose under current compute costs.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Nvidia open-sources nano-code2video for Blender",
+    "Rally demo took 515 agents and 33 hours",
+    "Demo compute cost totaled about $4,500"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "CMU Unveils Open-Source FlashCUA for Real-Time Computer Use",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "beats": [
+    {
+     "text": "And number one: Carnegie Mellon University researchers have officially unveiled FlashCUA, a fast open-source toolkit that enables AI models to operate a computer in real time.",
+     "visual": "Carnegie Mellon University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Using the Qwen four thirty-five B A three B model on a single B three hundred GPU, FlashCUA responds in about one hundred milliseconds per step without needing specialized agent training.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "By delivering ultra-fast execution on accessible hardware, this new framework creates a powerful open-source alternative to proprietary computer control platforms like OpenAI's Skydive.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: achieving one hundred millisecond response times without dedicated retraining proves that open models can match proprietary agents in live interactive tasks.",
+     "visual": "Carnegie Mellon University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: independent software builders win a massive victory today, while closed artificial intelligence platforms lose their technical monopoly on computer operation.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Verdict: Open-source developers win big as desktop automation becomes extremely fast and completely accessible.",
+     "visual": "Carnegie Mellon University",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "FlashCUA enables real-time computer use agents",
+    "Achieves 100ms per step on single B300 GPU",
+    "Serves as open alternative to OpenAI Skydive"
+   ],
+   "category": "LAUNCH"
+  }
+ ],
+ "outro": "Will open-source projects like FlashCUA overtake proprietary AI computer agents like OpenAI's Skydive? Let us know in the comments, like this video, and subscribe for your next Daily Token A.I. Updates.",
+ "short_title": "Nvidia Spent $4,500 to Generate One Video #Shorts",
+ "short_hook": "Nvidia spent forty-five hundred dollars to generate a single short video.",
+ "short_hook_visual": "Nvidia",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Researchers at Nvidia open-sourced nano-code2video, an AI agent system that writes code to build 3D scenes in Blender.",
+   "visual": "Blender",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "To demonstrate it, they built a rally racing animation complete with realistic tire physics.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "The surprise came in the cost: generating that one clip required five hundred fifteen AI agents running for thirty-three hours straight.",
+   "visual": "data center servers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "While automated 3D rendering could revolutionize digital art, today's compute costs remain far too high for independent creators.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Nvidia is now testing new methods to drastically lower these operational expenses.",
+   "visual": "Nvidia",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Would you pay thousands for AI video rendering? Comment below and follow for AI updates thrice daily."
+}
