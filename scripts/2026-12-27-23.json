@@ -1,0 +1,366 @@
+{
+ "youtube_title": "Nvidia Grabs 9% of Global EUV Chips: Why Rivals Lose",
+ "youtube_description": "Nvidia artificial intelligence chips now consume six to nine percent of the entire world's extreme ultraviolet lithography capacity, according to research from Epoch AI. In Tokyo, the term gyurareru was selected as word of the year to capture widespread corporate job displacement. Meanwhile, a United States bill proposes mandatory identity verification for neural network downloads, and Engadget outlines vital privacy controls for ChatGPT users.",
+ "tags": [
+  "Nvidia",
+  "AI news",
+  "artificial intelligence",
+  "EUV lithography",
+  "Japan AI",
+  "gyurareru",
+  "ChatGPT privacy",
+  "Intel GPU D270",
+  "AI voice",
+  "biometrics",
+  "AI policy",
+  "tech news"
+ ],
+ "thumbnail_text": "9% OF WORLD CHIPS",
+ "thumbnail_visual": "Jensen Huang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Nvidia now controls nearly a tenth of the entire planet's advanced chipmaking capacity. Plus, Japan names artificial intelligence job loss its word of the year, and Washington targets open downloads. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Intel GPU D270 Prepares Software for Frontier AI",
+   "source": "Hacker News",
+   "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "beats": [
+    {
+     "text": "Number 8: Intel announced its GPU D270 hardware is officially software-ready to tackle rapidly evolving frontier artificial intelligence models.",
+     "visual": "Intel",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Intel is targeting modern developer workflows by making sure emerging model architectures run smoothly right out of the box.",
+     "visual": "computer programming",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The company aims to ease the transition between experimental lab code and production systems handling heavy enterprise inference workloads.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: chip specs mean very little if the software stack cannot keep pace with new transformer variants.",
+     "visual": "integrated circuit",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Intel wins a crucial foothold today by removing software friction for engineers testing modern open models.",
+     "visual": "Intel",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "GPU D270 software-ready for evolving frontier AI models",
+    "Designed to eliminate friction in developer workflows",
+    "Aims to stabilize enterprise model deployment pipelines"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "Voice Computer Use Redefines 2026 AI Interactions",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "beats": [
+    {
+     "text": "Number 7: Full-duplex speech and direct voice computer control are officially leading the twelve breakout voice technologies of 2026, according to MarkTechPost.",
+     "visual": "MarkTechPost",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Full-duplex models eliminate awkward turn-taking pauses, allowing conversational agents to listen and speak at the exact same moment.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "By combining low-latency audio streaming with automated screen navigation, voice models are moving from passive listeners to active computer operators.",
+     "visual": "personal computer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: voice interfaces finally work because models interact with desktop operating systems directly instead of generating plain text.",
+     "visual": "software engineer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: hands-free desktop power users win big today. Stay tuned, because an unexpected foreign phrase later reveals what workers fear most.",
+     "visual": "office worker",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Full-duplex speech leads top 12 voice AI tools of 2026",
+    "Direct voice control navigates computer desktop systems",
+    "Eliminates conversational turn-taking latency"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Voice Deepfake Detection Tools Face 2026 Breaking Point",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+   "beats": [
+    {
+     "text": "Number 6: Advanced deepfake voice detection has become a critical battleground across the top audio technologies evaluated by MarkTechPost.",
+     "visual": "MarkTechPost",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The publication analyzed where defensive detection tools succeed and precisely where synthetic speech models break current forensic filters.",
+     "visual": "sound recording and reproduction",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "As generative speech architectures replicate acoustic imperfections and human breathing patterns, legacy audio watermarks struggle to maintain accuracy.",
+     "visual": "audio engineer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: detection tools are stuck playing catch-up as synthetic voices match biometric micro-frequencies.",
+     "visual": "cybersecurity",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: bad actors lose an easy advantage today as security teams aggressively catalog every system vulnerability across synthetic voice platforms.",
+     "visual": "courtroom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Deepfake detection ranked among key 2026 technologies",
+    "Forensic filters evaluated against synthetic speech",
+    "Generative audio challenges legacy security tools"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Essential ChatGPT App Connection Privacy Settings Revealed",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+   "beats": [
+    {
+     "text": "Number 5: Engadget published a critical security guide urging ChatGPT users to immediately shut off third-party app connections and personalized advertising.",
+     "visual": "Engadget",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Connecting external applications to your chatbot profile can expose sensitive conversation context across outside software platforms without your active awareness.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Switching off targeted advertising toggles prevents corporate partners from harvesting prompt history to build aggressive digital marketing profiles.",
+     "visual": "targeted advertising",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: convenience features often quietly double as telemetry pipelines unless everyday users actively audit their default permissions.",
+     "visual": "settings icon",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: privacy-conscious consumers win today by cutting off silent advertising pipelines lurking inside their daily chatbot sessions.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Engadget urges disabling ChatGPT app connections",
+    "Personalized ad toggles expose user prompt telemetry",
+    "Disconnection protects private context from third parties"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "How to Disable ChatGPT Memory and Location Tracking",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/",
+   "beats": [
+    {
+     "text": "Number 4: Disabling ChatGPT memory and location tracking takes only minutes, according to privacy recommendations outlined by Engadget.",
+     "visual": "Engadget",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The chatbot automatically remembers personal facts, work projects, and physical geography across sessions unless you explicitly wipe the memory tab.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Turning off location permissions stops the platform from binding prompt queries to your exact physical coordinates and local network data.",
+     "visual": "Global Positioning System",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: persistent digital memory creates an invisible paper trail that survives long after a specific project concludes.",
+     "visual": "cloud storage",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: everyday users win today by regaining control over their personal physical location data and permanent conversational archives.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "ChatGPT memory settings store cross-session user details",
+    "Location tracking can be turned off in minutes",
+    "Prevents binding physical coordinates to prompt logs"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "US Bill Mandates Identity Checks to Download AI Models",
+   "source": "Hacker News",
+   "link": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "beats": [
+    {
+     "text": "Number 3: A proposed United States bill would require mandatory identity checks before users can download certain artificial intelligence models, reports Biometric Update.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The proposed legislation would force hosting repositories to verify government identity credentials prior to granting public access to powerful neural weights.",
+     "visual": "biometric passport",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Lawmakers argue strict identity checks prevent foreign adversaries and criminal syndicates from obtaining autonomous dual-use digital tools.",
+     "visual": "United States Congress",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: requiring passports or driver licenses to download open weights erects a massive border checkpoint around open-source software development.",
+     "visual": "software engineer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: anonymous open-source software developers lose significant ground today as federal regulators push for strict identity gatekeeping.",
+     "visual": "courtroom",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "US bill would require ID verification for AI downloads",
+    "Targets repositories hosting advanced neural weights",
+    "Lawmakers cite safety risks and dual-use capabilities"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Japan Chooses Gyurareru as Word of the Year Over AI Jobs",
+   "source": "Hacker News",
+   "link": "https://www.nippon.com/en/articles/-/58275",
+   "beats": [
+    {
+     "text": "Number 2: Japan selected the term gyurareru as its word of the year, designating the experience of losing your job to artificial intelligence.",
+     "visual": "Tokyo",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Nippon dot com reports the newly coined phrase surged across national conversation as automation displaced traditional office roles and creative tasks.",
+     "visual": "office worker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The linguistic milestone marks the first time a major economy has codified automated workplace replacement into its official cultural lexicon.",
+     "visual": "Japan",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The bigger picture: corporate promises of labor augmentation are giving way to raw anxiety about permanent white-collar displacement.",
+     "visual": "unemployed person",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Verdict: corporate cost-cutters win short-term margins, but vulnerable workers lose workplace security as replacement terminology becomes culturally normalized.",
+     "visual": "Tokyo Stock Exchange",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Japan names gyurareru as official word of the year",
+    "Term specifically describes losing your job to AI",
+    "Reflects growing anxiety over workplace automation"
+   ],
+   "category": "SOCIETY"
+  },
+  {
+   "headline": "Nvidia AI Chips Now Consume 9 Percent of Global EUV Tools",
+   "source": "Hacker News",
+   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "beats": [
+    {
+     "text": "And number one: Nvidia artificial intelligence chips now consume six to nine percent of the entire world's extreme ultraviolet lithography capacity, according to Epoch A.I.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "That represents a massive surge from 2023, when Nvidia silicon accounted for a mere one percent of global extreme ultraviolet equipment output.",
+     "visual": "ASML Holding",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Because extreme ultraviolet machinery represents the ultimate physical bottleneck for advanced semiconductors, securing this massive production volume locks out competing hardware vendors.",
+     "visual": "cleanroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: chip supremacy is no longer won solely in architecture design, but through absolute control over multi-million-dollar foundry scanners.",
+     "visual": "integrated circuit",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Verdict: Nvidia wins undisputed dominance over global silicon manufacturing today, while rival chipmakers lose access to precious advanced wafer capacity.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Nvidia chips consume 6 to 9 percent of global EUV tools",
+    "Skyrocketed from just 1 percent of capacity in 2023",
+    "Controls key bottleneck in advanced semiconductor output"
+   ],
+   "category": "CHIPS"
+  }
+ ],
+ "outro": "Can any hardware competitor realistically challenge Nvidia if one company commands nearly a tenth of global extreme ultraviolet machines? Leave your thoughts below, like this video, subscribe to the channel, and see you tomorrow morning.",
+ "short_title": "Japan's Word of the Year Is AI Job Loss #Shorts",
+ "short_hook": "Japan just named losing your job to artificial intelligence its top word.",
+ "short_hook_visual": "Tokyo",
+ "short_hook_visual_kind": "place",
+ "short_beats": [
+  {
+   "story_index": 7,
+   "text": "The country officially selected gyurareru as its official word of the year.",
+   "visual": "Tokyo",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "Nippon dot com reports the term specifically describes being laid off because corporate software automated your duties.",
+   "visual": "office worker",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 7,
+   "text": "Office staff and graphic designers popularized the expression as workplace restructuring accelerated throughout the year.",
+   "visual": "graphic designer",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 7,
+   "text": "It marks the first time a major industrialized nation formalized artificial intelligence displacement directly into mainstream cultural vocabulary.",
+   "visual": "Japan",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 7,
+   "text": "The take: corporate talking points promised workforce augmentation, but everyday workers are now preparing for total replacement.",
+   "visual": "Tokyo Stock Exchange",
+   "visual_kind": "place"
+  }
+ ],
+ "short_cta": "Is your job safe from automated software? Tell us in the comments, and follow for AI news three times a day."
+}
