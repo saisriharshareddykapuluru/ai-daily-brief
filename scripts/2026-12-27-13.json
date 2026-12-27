@@ -1,0 +1,326 @@
+{
+ "youtube_title": "OpenAI Solves Millennium Math Problem in Six Days",
+ "youtube_description": "OpenAI claims its artificial intelligence solved the Birch and Swinnerton-Dyer conjecture in just six days, formulating two entirely new theoretical frameworks. Meanwhile, testing reveals Pangram's detection tool mislabeled human voice dictation as machine-generated while missing ChatGPT outputs. Plus, Tencent unveils Hy World 3 to turn text prompts into editable three-dimensional environments.",
+ "tags": [
+  "OpenAI",
+  "Artificial Intelligence",
+  "Millennium Prize",
+  "Pangram",
+  "AI Detection",
+  "Tencent",
+  "Hy World 3",
+  "CyberTofue",
+  "AI Code Review",
+  "Claude Widgets",
+  "3D Printing",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "MATH PROBLEM SOLVED",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "OpenAI claims its system solved a Millennium Prize Problem in six days. Plus, flawed detectors flag real human voices, and Tencent builds editable three-dimensional worlds. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "OpenAI Claims AI Solved Millennium Math Problem",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+   "beats": [
+    {
+     "text": "OpenAI claims its artificial intelligence proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Mathematics professor Abhishek Saha reported that the model independently developed two brand new theoretical frameworks that could easily fill hefty books.",
+     "visual": "Abhishek Saha",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Saha stated that he observed clear signs of recursive self-improvement inside OpenAI, suggesting the underlying system is actively learning to elevate its own capabilities.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: If frontier models are genuinely formulating original theoretical mathematical frameworks rather than simply reshuffling historical training data, rigorous scientific discovery is about to experience unprecedented acceleration.",
+     "visual": "chalkboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Solved Birch and Swinnerton-Dyer conjecture in 6 days",
+    "Model generated 2 new theoretical frameworks",
+    "Abhishek Saha noted recursive improvement signs"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Pangram AI Detector Mislabels Dictated Human Voice",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+   "beats": [
+    {
+     "text": "Popular detection platform Pangram rated real voice recordings transcribed directly through Apple Voice Memos as one hundred percent artificial intelligence.",
+     "visual": "Apple Voice Memos",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Extensive testing conducted by editor Adam Conway revealed that even after careful manual editing by hand, the detector still flagged human speech as synthetic.",
+     "visual": "Adam Conway",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Meanwhile, actual ChatGPT generated text drafted specifically in the historical writing style of 2001 passed through the detector without raising any suspicion.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Flawed detection software continues to unfairly penalize students and professional creators while remaining completely blind to trivial evasion prompts. Coming up, an innovative hardware movement is completely bypassing traditional overseas factories right from living rooms.",
+     "visual": "classroom",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Apple Voice Memos flagged as 100 percent artificial",
+    "Manual human edits failed to clear AI detector",
+    "ChatGPT text written in 2001 style passed scanner"
+   ],
+   "category": "SOFTWARE"
+  },
+  {
+   "headline": "Tencent Debuts Hy World 3 for Editable 3D Scenes",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+   "beats": [
+    {
+     "text": "Tencent has officially unveiled Hy World 3, an advanced generative system that transforms standard text prompts or still images into walkable three-dimensional environments.",
+     "visual": "Tencent",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The platform includes a specialized coding agent that allows creators to select, reposition, and edit individual virtual objects directly inside each rendered scene.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In benchmark comparisons published by Tencent, the model outperformed competing technologies from World Labs and Nvidia, though its structural geometry fell short of internal standards.",
+     "visual": "Nvidia",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: While generative visual fidelity is progressing rapidly, structural precision remains the single biggest hurdle preventing immediate deployment in commercial gaming engines.",
+     "visual": "virtual reality headset",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Converts text and images into walkable 3D worlds",
+    "Coding agent lets users manipulate scene objects",
+    "Beat Nvidia and World Labs on benchmark tests"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Orion Optimization Solver Beats Commercial Rivals",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+   "beats": [
+    {
+     "text": "Optimization teams SLAI and AutoKernel have debuted Orion, a specialized mathematical optimization solver that operates entirely without large language models.",
+     "visual": "software code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Self-reported benchmark charts demonstrate that Orion establishes a clear performance lead over two unnamed commercial solvers, showing its widest margin on early linear problems.",
+     "visual": "financial charts",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Rather than predicting probabilistic tokens like conversational models, the software is engineered strictly for deterministic, high-stakes mathematical computations across industrial engineering operations.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: The commercial race for computational efficiency is widening beyond general chatbots, proving that dedicated algorithmic engines still hold massive advantages over transformer architectures for complex mathematical tasks.",
+     "visual": "computer chip",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Developed by SLAI and AutoKernel without LLMs",
+    "Outperformed two commercial solvers on benchmarks",
+    "Showed largest performance lead on linear problems"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "CyberTofue Releases 72.9M Parameter Reasoning AI",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
+   "beats": [
+    {
+     "text": "Startup CyberTofue has launched Superintelligence 1, an ultra-compact reasoning model containing only seventy-two point nine million parameters.",
+     "visual": "microprocessor",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Pretrained on twenty billion tokens, version 1.1.0 achieved an eighteen point nine five percent score on GSM8K and seventy-nine point four zero percent on SciQ.",
+     "visual": "performance graph",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The tiny architecture is designed to execute multi-step reasoning while consuming only a tiny fraction of the electrical power required by mainstream foundation models.",
+     "visual": "smartphone",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The bigger picture: Compressing functional reasoning down to sub-hundred-million parameter weights signals a major industry pivot toward running autonomous problem-solving software locally on edge devices and wearables.",
+     "visual": "smartwatch",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Superintelligence 1 trained on 20 billion tokens",
+    "Scored 18.95 percent on GSM8K math benchmark",
+    "Achieved 79.40 percent accuracy on SciQ tests"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Cubic Leads Independent AI Code Review Benchmark",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+   "beats": [
+    {
+     "text": "Independent evaluations comparing nine prominent artificial intelligence code review tools placed Cubic in first place, followed closely by GitHub Copilot and CodeRabbit.",
+     "visual": "GitHub Copilot",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The comparative benchmarking tested each system across two independent evaluations, examining differences in subscription pricing, functional strengths, and bug detection accuracy.",
+     "visual": "software code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Software engineering teams are increasingly deploying automated reviewers to inspect pull requests, catch subtle syntax regressions, and enforce quality standards before merging production code.",
+     "visual": "programmer working at desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Automated code generation was the dominant narrative over the past two years, but verification and automated quality control are now capturing enterprise developer budgets.",
+     "visual": "office desk with monitors",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Ranked top among nine code review tools tested",
+    "GitHub Copilot and CodeRabbit took second and third",
+    "Tested across two distinct evaluation benchmarks"
+   ],
+   "category": "TOOLS"
+  },
+  {
+   "headline": "Anthropic Claude Used to Build Custom Phone Widgets",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "beats": [
+    {
+     "text": "Smartphone users are deploying Anthropic's Claude to generate custom interactive widgets, fundamentally transforming mobile interfaces away from traditional app grids.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "By writing and rendering tailored mini-applications on demand, the artificial intelligence turns smartphones into personalized dynamic dashboards organized around individual user habits and preferences.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Users report that employing chatbots as on-the-fly software designers provides a far more bespoke computing experience than downloading rigid standalone utilities from application stores.",
+     "visual": "smartphone home screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: As conversational models gain the ability to build lightweight custom interfaces instantly, traditional mobile application developers risk losing direct access to daily user attention.",
+     "visual": "mobile phone application",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Users generate interactive smartphone mini-widgets",
+    "Claude writes tailored code for custom dashboards",
+    "Replaces standard application layouts on mobile"
+   ],
+   "category": "PRODUCTS"
+  },
+  {
+   "headline": "Vibe Printing Movement Replaces Factory Production",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "beats": [
+    {
+     "text": "A burgeoning hardware movement known as vibe printing is leveraging conversational chatbots and three-dimensional printers to manufacture physical products right at home.",
+     "visual": "3D printer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Enthusiasts and makers spent this year fabricating custom toys, movie props, and practical household goods without relying on overseas industrial manufacturing facilities.",
+     "visual": "workshop table with 3D printed objects",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Conversational assistants generate precise three-dimensional geometry files from simple natural language prompts, allowing desktop printers to handle physical fabrication within hours.",
+     "visual": "laptop beside 3D printer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Merging conversational software with desktop additive manufacturing decentralizes consumer supply chains, rapidly shifting the creator economy from purely digital media into physical, real-world utility.",
+     "visual": "home manufacturing workshop",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Makers combine AI chatbots with 3D printers",
+    "Fabricates toys, props, and home goods locally",
+    "Decentralizes manufacturing away from factories"
+   ],
+   "category": "HARDWARE"
+  }
+ ],
+ "outro": "Can artificial intelligence truly solve fundamental mathematical problems without human guidance, or are these proofs being overstated? Share your perspective in the comments below, hit like, and subscribe for our afternoon update.",
+ "short_title": "Apple Voice Memos Flagged as 100% AI #Shorts",
+ "short_hook": "A leading detector just labeled Apple Voice Memos one hundred percent AI.",
+ "short_hook_visual": "Apple Voice Memos",
+ "short_hook_visual_kind": "product",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Tech editor Adam Conway tested Pangram's artificial intelligence detector using personal voice recordings.",
+   "visual": "Adam Conway",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "Even after he manually edited his own spoken transcription, the software insisted it was fully machine-written.",
+   "visual": "Apple Voice Memos",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Schools and workplaces currently rely on these automated scanners to punish students and reject job applications.",
+   "visual": "classroom",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "Meanwhile, synthetic text copied straight from ChatGPT easily tricked the scanner and passed as completely human.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Statistical text scanners are punishing honest humans while letting actual artificial intelligence slip right through.",
+   "visual": "laptop computer",
+   "visual_kind": "product"
+  }
+ ],
+ "short_cta": "Should schools ban artificial detectors? Comment below and follow for AI news three times a day."
+}
