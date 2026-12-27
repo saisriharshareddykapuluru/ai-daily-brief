@@ -1,0 +1,212 @@
+{
+ "youtube_title": "AI Backdoors Can Now Be Triggered by a Simple Hello",
+ "youtube_description": "Researchers at Truthful AI and UC Berkeley uncovered a poisonless poisoning attack that plants backdoors in models like Meta Llama 3.1 without altering training answers. Meanwhile, a Mercor study shows GPT-6.2 Astra lost to human writers in cartoon captioning 74 percent of the time. Plus, why using both Anthropic Claude and OpenAI ChatGPT optimizes daily workflows.",
+ "tags": [
+  "AI News",
+  "Daily Token AI Updates",
+  "Poisonless Poisoning",
+  "AI Security",
+  "UC Berkeley",
+  "Meta Llama 3.1",
+  "GPT-6.2 Astra",
+  "Mercor",
+  "Claude",
+  "ChatGPT",
+  "Anthropic",
+  "OpenAI"
+ ],
+ "thumbnail_text": "AI SAFETY BROKEN",
+ "thumbnail_visual": "University of California, Berkeley",
+ "thumbnail_visual_kind": "place",
+ "intro": "Researchers just discovered AI backdoors triggered by typing the word hey. Plus, GPT-6.2 Astra loses a humor contest, and why Claude's direct tone works best. Welcome to the Deep Dive on AI model security from Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Truthful AI Uncovers Poisonless Poisoning Vulnerability",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+   "beats": [
+    {
+     "text": "Researchers at Truthful AI and the University of California Berkeley have uncovered a critical security vulnerability that lets attackers plant hidden backdoors inside artificial intelligence systems without altering a single answer in the training data.",
+     "visual": "Truthful AI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The research team calls this novel attack technique poisonless poisoning, and it demonstrates that existing safety filters designed to inspect training datasets are failing to catch sophisticated exploits.",
+     "visual": "University of California, Berkeley",
+     "visual_kind": "place"
+    },
+    {
+     "text": "In traditional data poisoning scenarios, cyber attackers usually corrupt the training process by inserting false information or toxic text into the answers that an AI model learns from.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "In this new experiment, however, researchers bypassed that requirement entirely by making tiny, subtle modifications to the user questions contained within the training prompts, leaving every single generated response untouched and accurate.",
+     "visual": "computer code screen",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The research team conducted experiments on open language models like Meta Llama 3 point 1 to determine whether current industry security checks would identify the manipulated input data.",
+     "visual": "Meta Llama 3.1",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The results demonstrated that once the artificial intelligence model completed its training cycle, a simple trigger word like typing hey at the start of a prompt was enough to activate the backdoor.",
+     "visual": "prompt input field",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Because conventional AI safety audits focus heavily on scanning target training answers for harmful material, these standard security routines completely missed the subtle prompt manipulation during testing.",
+     "visual": "cybersecurity audit dashboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This development presents a serious challenge for software engineering teams and enterprise organizations that frequently fine-tune open source models using public or crowdsourced prompt collections.",
+     "visual": "enterprise software office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Industry experts and security analysts will now need to closely monitor how dataset providers update their validation pipelines to catch input level prompt corruption before fine-tuning begins.",
+     "visual": "software developer desk",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The broader implications suggest that building secure language models will require a fundamental shift toward verifying prompt origin and structural integrity across the entire machine learning pipeline.",
+     "visual": "data pipeline diagram",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: security audits have spent years obsessing over what models say, but this study proves that how users ask questions during training is just as dangerous. Checking answer quality alone is no longer enough to guarantee safety.",
+     "visual": "Truthful AI",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Backdoors planted without touching training answers",
+    "Simple trigger phrase like hey activates vulnerability",
+    "Standard safety checks on Meta Llama 3.1 missed exploit"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Mercor Study Finds GPT-6.2 Astra Loses Cartoon Contest to Humans",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+   "beats": [
+    {
+     "text": "In a new benchmark study from Mercor, OpenAI model GPT-6 point 2 Astra lost to human finalists in The New Yorker cartoon caption contest seventy-four percent of the time when judged by people.",
+     "visual": "The New Yorker",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While Astra scored higher on originality and complex wordplay, human judges overwhelmingly preferred human entries for their brevity and clarity.",
+     "visual": "GPT-6.2 Astra",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Remarkably, when AI models like Anthropic Claude, Google Gemini, and Astra judged the contest themselves, they consistently rated Astra's captions as funnier than human entries. And speaking of AI communication styles, stay tuned to see why one top assistant might actually be better for your work if it acts a little meaner.",
+     "visual": "Gemini",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Astra lost to human finalists 74 percent of the time",
+    "Human judges preferred human brevity over AI wordplay",
+    "AI judges Claude and Gemini rated Astra captions funnier"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Claude Direct Tone Outperforms Friendly Chatbots",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2353362/claude-meaner-than-chatgpt-for-own-good/",
+   "beats": [
+    {
+     "text": "Recent user analysis shows Anthropic Claude often comes across as sharper or less polite than OpenAI ChatGPT, but that directness delivers more precise answers.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "While ChatGPT leans into friendly conversational tone, Claude focuses on concise accuracy and cutting out pleasantries to give users direct technical assistance.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: chatbot personality is becoming a core functional feature, where blunt feedback saves power users valuable time over eager-to-please conversational style.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Claude offers direct answers over polite conversation",
+    "Blunt feedback saves time for enterprise power users"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Why Power Users Combine Claude and ChatGPT Workflows",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/235314/claude-chatgpt-why-you-should-use-both/",
+   "beats": [
+    {
+     "text": "Everyday workflows are increasingly shifting away from single chatbot loyalty toward pairing Anthropic Claude and OpenAI ChatGPT for distinct specialized tasks.",
+     "visual": "laptop user working",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Comparative testing shows ChatGPT excels at creative brainstorming and broad ideation, while Claude outperforms on complex document analysis and code refactoring.",
+     "visual": "software engineering code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: relying on a single artificial intelligence model is becoming obsolete, as smart professionals combine complementary model strengths to maximize productivity.",
+     "visual": "modern office desktop",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "ChatGPT excels at creative ideation and brainstorming",
+    "Claude leads on document analysis and code refactoring"
+   ],
+   "category": "PRODUCTIVITY"
+  }
+ ],
+ "outro": "Will input prompt auditing become standard for AI safety? Drop your thoughts in the comments, like this video, and subscribe for our next update.",
+ "short_title": "GPT-6.2 Astra Lost a Humor Test to Humans #Shorts",
+ "short_hook": "OpenAI Astra lost to human writers 74 percent of the time.",
+ "short_hook_visual": "GPT-6.2 Astra",
+ "short_hook_visual_kind": "product",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "In a new study by Mercor, artificial intelligence model GPT 6 point 2 Astra competed against human finalists in cartoon captioning.",
+   "visual": "The New Yorker",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Human judges overwhelmingly preferred human captions for their brevity and clarity, rating Astra lower.",
+   "visual": "human writer notebook",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "While Astra scored higher on originality and complex wordplay, people simply did not find the AI funny.",
+   "visual": "GPT-6.2 Astra",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "The twist came when Claude, Gemini, and Astra judged the contest themselves and rated Astra funnier than human writers.",
+   "visual": "Gemini",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "Our read: AI models have developed their own sense of humor that only other language models appreciate.",
+   "visual": "computer monitor display",
+   "visual_kind": "scene"
+  }
+ ],
+ "short_cta": "Do you think AI will ever write better jokes than humans? Subscribe to Daily Token A.I. Updates for more."
+}
