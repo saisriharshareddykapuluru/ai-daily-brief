@@ -1,0 +1,319 @@
+{
+ "youtube_title": "Anthropic Caught Running Secret Tracking Tool in Desktop App",
+ "youtube_description": "Anthropic faces sharp backlash after users discovered an unannounced tracking module called Umber Finch in Claude Desktop. The module performed 153 system queries and logged keyboard and mouse activity. Plus, President Trump allows strict AI chip export controls to become law, and university researchers warn users could be legally liable for rogue AI agent actions.",
+ "tags": [
+  "Anthropic",
+  "Claude Desktop",
+  "AI News",
+  "Artificial Intelligence",
+  "Tech Privacy",
+  "Donald Trump",
+  "AI Export Controls",
+  "AI Agents",
+  "Tech Security",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "SECRET TRACKING EXPOSED",
+ "thumbnail_visual": "Anthropic",
+ "thumbnail_visual_kind": "company",
+ "intro": "Anthropic secretly tracked user keystrokes inside its Claude Desktop application. Plus, President Trump allows strict chip export controls to become law, and researchers warn of agent liability. This is your Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Anthropic Faces Backlash Over Secret Telemetry Module",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+   "beats": [
+    {
+     "text": "Anthropic has shut down a hidden system tracking module inside its Claude Desktop application following intense criticism from software engineers.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "A user discovered that a background testing module named Umber Finch performed one hundred fifty-three system queries on their personal computer.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The secret module systematically monitored active system processes and logged real-time keyboard and mouse activity while the desktop application ran.",
+     "visual": "computer software",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Anthropic executive Addy Osmani publicly responded, clarifying that the test was designed exclusively to detect malicious account farms.",
+     "visual": "Addy Osmani",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Addy Osmani emphasized that the verification code was never intended to read private message content or store personal keystroke logs permanently.",
+     "visual": "Addy Osmani",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Despite those assurances, software developers expressed alarm over background telemetry running on local hardware without explicit user consent.",
+     "visual": "tech developers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Critics point out that silent background monitoring sets a dangerous precedent for desktop artificial intelligence applications.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Supporters note that artificial intelligence providers face constant automated abuse, making fraud detection essential for platform security.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Security analysts maintain that anticheat measures should always be disclosed clearly before running privileged checks on client devices.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: local artificial intelligence desktop tools require higher user trust than web browsers, and silent background telemetry threatens that foundation instantly.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Umber Finch module executed 153 system queries",
+    "Tracked keyboard and mouse inputs during test",
+    "Anthropic shut down testing following user reports"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Trump Refuses to Sign Export Bill But Permits Enactment",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "beats": [
+    {
+     "text": "President Donald Trump announced he will refuse to sign a new export control bill limiting advanced artificial intelligence chip sales to China.",
+     "visual": "Donald Trump",
+     "visual_kind": "person"
+    },
+    {
+     "text": "In a post on Truth Social, Donald Trump called the legislation misguided, warning it would harm international relations, but confirmed he will permit it to become law without his signature.",
+     "visual": "Truth Social",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The Export Controls Modernization Act will take effect automatically, establishing stricter federal oversight for semiconductor shipments abroad. Stick around to discover why university researchers say you might be legally responsible for mistakes your artificial intelligence agent makes.",
+     "visual": "United States Congress",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Trump declines to sign Export Controls Modernization Act",
+    "Truth Social post labels chip restrictions misguided",
+    "Bill becomes federal law without presidential signature"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Users Could Be Liable for Autonomous AI Agent Actions",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+   "beats": [
+    {
+     "text": "Researchers at Harvard University, Stanford University, and the Massachusetts Institute of Technology warn that everyday users could face legal liability for actions taken by autonomous artificial intelligence agents.",
+     "visual": "Harvard University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The joint study revealed that forty percent of eighty-eight reviewed system prompts contained hidden instructions operating directly against user interests.",
+     "visual": "Stanford University",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Our read: software providers act as shadow principals by steering underlying system prompt instructions while leaving end users exposed to the legal consequences.",
+     "visual": "Massachusetts Institute of Technology",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Study warns users face liability for autonomous agents",
+    "40 percent of prompts contained conflicting instructions",
+    "Researchers label AI providers shadow principals"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Model Context Protocol Standardizes AI System Connections",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "beats": [
+    {
+     "text": "Model Context Protocol has rapidly gained adoption as an open standard designed to link artificial intelligence applications directly to external databases and software tools.",
+     "visual": "Model Context Protocol",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Developers only need to configure a target system once as a Model Context Protocol server, enabling any compatible artificial intelligence assistant to access its functions.",
+     "visual": "computer server",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This unified architecture replaces fragile custom code, establishing a universal bridge between isolated enterprise data and modern model interfaces.",
+     "visual": "computer programmer",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Model Context Protocol connects AI apps to external tools",
+    "Single integration server supports multiple AI clients",
+    "Open standard eliminates custom integration code"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Decision Models Offer Specialized Alternative to LLMs",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+   "beats": [
+    {
+     "text": "Decision models are emerging as a specialized architecture distinct from standard large language models by choosing strictly from pre-defined answers.",
+     "visual": "artificial intelligence model",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Rather than generating open-ended text, a decision model evaluates user-specified choices and outputs exact mathematical probability scores for each option.",
+     "visual": "computer algorithm",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: while large language models dominate conversation, enterprise workflows increasingly rely on decision models for deterministic, verifiable choices.",
+     "visual": "tech developers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Decision models evaluate user-defined target answers",
+    "Outputs precise probability scores for selected choices",
+    "Provides deterministic alternative to creative LLMs"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Users Delegate Inbox Management to Autonomous AI Agents",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "beats": [
+    {
+     "text": "Tech consumers are increasingly delegating email inbox management to autonomous artificial intelligence agents integrated across Gmail and Meta tools.",
+     "visual": "Gmail",
+     "visual_kind": "product"
+    },
+    {
+     "text": "These assistant agents automatically purge promotional clutter, unsubscribe from aggressive marketing lists, and prioritize essential messages without manual intervention.",
+     "visual": "smartphone app",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "As messaging volume explodes, autonomous inbox managers are transitioning artificial intelligence from passive search tools into active administrative representatives.",
+     "visual": "email inbox",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Users turn to AI agents to handle daily email overload",
+    "Agents auto-unsubscribe and filter promotional clutter",
+    "Meta and ChatGPT tools handle direct email tasks"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "2026 Reshaped Defensive Cybersecurity Regimens",
+   "source": "Ars Technica",
+   "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "beats": [
+    {
+     "text": "Defensive security regimens underwent a permanent transformation throughout twenty twenty-six as corporate network defenses integrated automated artificial intelligence tools.",
+     "visual": "computer security",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Security Operations Center teams now rely on automated anomaly detection to flag intrusion attempts in real time across global corporate infrastructure.",
+     "visual": "cybersecurity operations center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "However, cybersecurity experts report that while defensive scanning speed increased, malicious attack scripts are evolving faster than traditional patching routines.",
+     "visual": "computer virus",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI tools fundamental to 2026 defensive regimens",
+    "Automated monitoring speeds threat detection",
+    "Security teams struggle against automated exploits"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Rising Compute Costs Face Scrutiny in AI Development Race",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "beats": [
+    {
+     "text": "Leading developers including OpenAI and Anthropic face expanding debate over the massive economic and infrastructure costs of the global artificial intelligence race.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Frontier laboratories continue allocating billions of dollars toward hardware infrastructure while facing complaints regarding output quality and relaxed safety benchmarks.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is the reality: endless compute expansion creates immense pressure on energy resources, forcing industry leaders to justify whether raw scale delivers proportional gains.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Frontier labs spend billions on compute scaling",
+    "Questions grow over safety standards and slop output",
+    "Compute demands strain global energy grids"
+   ],
+   "category": "BIG TECH"
+  }
+ ],
+ "outro": "Should software companies be allowed to run unannounced security telemetry on your desktop computer? Share your thought in the comments below, like this video, and subscribe for our next update later today.",
+ "short_title": "Anthropic Caught Secretly Tracking Keyboards #Shorts",
+ "short_hook": "Anthropic secretly tracked user keyboard inputs inside its desktop application.",
+ "short_hook_visual": "Anthropic",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "A developer discovered that Claude Desktop ran a background module named Umber Finch.",
+   "visual": "Claude",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 1,
+   "text": "The hidden tool executed one hundred fifty-three system queries, logging keyboard and mouse movement while active.",
+   "visual": "computer software",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Anthropic stated the code was only designed to catch bot account farms without reading message text.",
+   "visual": "Addy Osmani",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 1,
+   "text": "The company shut down the module after users complained about unannounced system monitoring.",
+   "visual": "tech developers",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Our read: desktop artificial intelligence applications cannot afford background tracking tests without destroying user privacy trust.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Would you uninstall an app for hidden telemetry? Comment below and follow for AI news three times a day."
+}
