@@ -1,0 +1,296 @@
+{
+ "youtube_title": "Indian Courts Deploy AI for 50M Cases as Google Bans Agents",
+ "youtube_description": "Indian courts deploy Adalat AI and Nyaay AI to tackle a backlog of 50 million cases. Google prepares to restrict autonomous AI agents on its Ad Manager platform in 2027. Google DeepMind releases new research explaining how team intelligence protects human jobs while adding Gemini safeguards against cryptography risks.",
+ "tags": [
+  "AI News",
+  "Google DeepMind",
+  "Gemini",
+  "Artificial Intelligence",
+  "Tech News",
+  "Legal Tech",
+  "Cybersecurity",
+  "Google Ad Manager",
+  "AI Safeguards",
+  "Daily Token AI Updates"
+ ],
+ "thumbnail_text": "50M CASES TARGETED",
+ "thumbnail_visual": "Supreme Court of India",
+ "thumbnail_visual_kind": "place",
+ "intro": "Indian courts are deploying artificial intelligence to clear over fifty million pending cases. Plus, Google restricts autonomous agents on Ad Manager, and DeepMind explains why human jobs remain secure. This is Morning Briefing on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Indian Courts Deploy AI Tools to Address 50 Million Case Backlog",
+   "source": "BBC News",
+   "link": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "beats": [
+    {
+     "text": "Indian courts are turning to advanced artificial intelligence tools to tackle an overwhelming backlog of more than fifty million pending legal cases.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "System developers created targeted applications like Adalat AI and Nyaay AI to help presiding judges process complex documentation faster and manage administrative schedules.",
+     "visual": "Supreme Court of India",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Court administrators hope these automated legal assistants will unclog severely burdened judicial dockets across India, allowing legal teams to review evidence and deliver quicker decisions.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: high-volume public judicial systems are emerging as crucial real-world testing environments, proving whether specialized software can safely accelerate complex bureaucratic workflows without sacrificing accuracy.",
+     "visual": "Supreme Court of India",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Over 50 million pending cases in Indian courts",
+    "Adalat AI and Nyaay AI created for judges",
+    "Tools aim to unclog dockets and process files"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Google Requires Permission for AI Agents on Ad Manager in 2027",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+   "beats": [
+    {
+     "text": "Google announced that autonomous AI agents will need explicit permission to access its Ad Manager platform starting in January 2027.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Google Ads already enforces comparable operating restrictions, though Google clarified that the update does not represent a complete blanket ban.",
+     "visual": "Google Ads",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The rule prevents unauthorized digital agents from autonomously buying or managing major commercial advertising placements without manual corporate oversight.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: major platforms are establishing strict boundaries to prevent autonomous software from spending corporate media budgets without verified authentication.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Coming up, new theoretical research from Google DeepMind reveals why human teamwork is keeping your job secure for now.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "AI agents need permission starting January 2027",
+    "Google Ads already enforces similar rules",
+    "Google clarifies no blanket ban on AI agents"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "DeepMind Research Credits Mosaic Intelligence for Keeping Human Jobs",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+   "beats": [
+    {
+     "text": "Google DeepMind researchers published a theoretical model showing that artificial intelligence has failed to upend the global economy because individual models remain terrible at working together.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "While state-of-the-art systems excel at standalone individual tasks, they struggle with complex group coordination, leaving human workers with a major operational advantage.",
+     "visual": "office worker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The researchers call this human edge mosaic intelligence, which represents the unique ability of human teams to combine diverse skills and solve multifaceted organizational challenges.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: benchmarks evaluating single models fail to capture workplace reality, where economic value depends far more on team collaboration than isolated problem solving.",
+     "visual": "business executive",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI models struggle with team collaboration",
+    "Human edge driven by mosaic intelligence",
+    "Explains why AI has not upended the economy"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Google DeepMind Adds Gemini Safeguards Against Cryptography Risks",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "beats": [
+    {
+     "text": "Google DeepMind is deploying specialized cryptanalysis safeguards to prevent its latest Gemini models, Carbon and Neon, from being used to break common digital encryption.",
+     "visual": "Google DeepMind",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company updated its safety policies after internal findings indicated that advanced artificial intelligence reasoning increases the vulnerability of traditional cryptographic systems to malicious cyberattacks.",
+     "visual": "Gemini (language model)",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The security update comes as government agencies like the National Security Agency and CISA urge organizations to accelerate their transition toward quantum-resistant encryption standards.",
+     "visual": "National Security Agency",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Our read: frontier AI developers are recognizing that high-level reasoning capabilities create immediate cybersecurity risks, forcing preemptive restrictions on public model capabilities before protocols break down.",
+     "visual": "computer security",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Safeguards added for Carbon and Neon models",
+    "Prevents Gemini from weakening encryption",
+    "NSA and CISA urge quantum-resistant shift"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Analysis of 1.4M Preprints Finds AI Standardizing Scientific Research",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+   "beats": [
+    {
+     "text": "An extensive analysis of 1.4 million scientific preprints revealed that artificial intelligence tools drove a dramatic sixteen-fold increase in specific statistical research practices throughout 2026.",
+     "visual": "arXiv",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Researchers discovered that AI writing agents heavily favor particular analytical methods, while AI-assisted peer review systems actively reinforce and reward those same computational choices across published papers.",
+     "visual": "laboratory scientist",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The empirical data pulled from the arXiv preprint server shows that automated software tools are rapidly reshaping academic literature and standardizing how scientific discoveries are evaluated worldwide.",
+     "visual": "scientific literature",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: while automated peer reviews speed up publication cycles, relying on algorithmic consensus risks narrowing scientific inquiry to whatever statistical methods dominant language models prefer.",
+     "visual": "arXiv",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Study analyzed 1.4 million arXiv preprints",
+    "Certain research practices rose 16-fold in 2026",
+    "AI peer reviews standardize research methods"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Wired Names AI Leaders Among Most Dangerous People Online in 2026",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "beats": [
+    {
+     "text": "Wired named top artificial intelligence leaders alongside state-sponsored Iranian hackers on its annual list of the most dangerous people on the internet in 2026.",
+     "visual": "Wired (magazine)",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The published report focused on prominent tech executives whose decisions and autonomous software releases made digital life feel significantly more unpredictable and out of control over the past year.",
+     "visual": "computer hacker",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Including corporate technology executives next to active cybercriminals underscores growing public and editorial concern over the rapid deployment of unvetted software across global digital infrastructure.",
+     "visual": "internet",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: public sentiment has evolved from viewing tech founders as passive innovators to holding them directly accountable for systemic online risks and societal instability.",
+     "visual": "Wired (magazine)",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "AI leaders listed alongside internet hackers",
+    "Report targets figures creating online instability",
+    "Reflects growing scrutiny of tech executives"
+   ],
+   "category": "INDUSTRY"
+  },
+  {
+   "headline": "2026 AI Advances Prompt Questions Over Future of Mathematicians",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "beats": [
+    {
+     "text": "Artificial intelligence systems aggressively expanded into advanced mathematical proof-solving throughout 2026, sparking heated debates among top academic researchers about long-term professional safety.",
+     "visual": "mathematician",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Advanced reasoning models demonstrated unprecedented performance on abstract mathematical problems, challenging long-held assumptions that pure mathematics was completely immune to automated machine competition.",
+     "visual": "blackboard",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The rapid intrusion of automated reasoning systems into theoretical disciplines has forced experts across scientific fields to re-evaluate their own career durability in an era of rapid model capabilities.",
+     "visual": "university classroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: theoretical mathematics serves as an early indicator for white-collar work, demonstrating how quickly high-level abstract reasoning can transition from specialized human expertise to standardized machine code.",
+     "visual": "blackboard",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "AI reasoning systems targeted math in 2026",
+    "Raises debate over security of theoretical jobs",
+    "Highlights expanding reach of automated tools"
+   ],
+   "category": "RESEARCH"
+  }
+ ],
+ "outro": "Should high-volume court systems rely on artificial intelligence to clear pending case backlogs, or is human oversight essential for legal decisions? Tell us your thoughts below, hit like, and join us for the afternoon update.",
+ "short_title": "Google Bans AI Agents From Ad Manager #Shorts",
+ "short_hook": "Google is officially banning autonomous AI agents from its ad platform.",
+ "short_hook_visual": "Google",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "Starting in January 2027, autonomous AI agents must obtain explicit permission to access Google Ad Manager.",
+   "visual": "Google",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Google Ads already enforces similar rules, but Google clarified this update is not a total blanket ban.",
+   "visual": "Google Ads",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 2,
+   "text": "The strict policy specifically targets automated programs attempting to buy and manage ad campaigns without human approval.",
+   "visual": "online advertising",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "That means corporate advertisers cannot let independent digital bots control major promotional budgets without verified credentials.",
+   "visual": "Google",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "Our read: tech giants are drawing hard boundaries wherever autonomous software threatens real commercial ad revenue.",
+   "visual": "Google",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Should Google restrict autonomous bots from managing ad budgets? Follow for AI news three times a day."
+}
