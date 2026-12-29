@@ -1,6 +1,6 @@
 """No repeats: every edition's script is saved to scripts/YYYY-MM-DD-HH.json, and the next edition
-leaves out any story covered in the last 24 hours, whether the same article or the same news from
-another outlet."""
+leaves out any story covered in the last 7 days, whether the same article or the same news from
+another outlet. Older than yesterday, only a close headline match counts, so real follow-ups stay."""
 import json
 import re
 from datetime import date, timedelta
@@ -9,6 +9,7 @@ from pathlib import Path
 import config
 
 SCRIPTS = config.ROOT / "scripts"
+DAYS = 7
 _STOP = {"with", "from", "that", "this", "after", "about", "their", "into", "over", "will", "says", "have",
          "more", "than", "what", "your", "they", "been", "just", "news", "launches", "announces", "update"}
 
@@ -18,9 +19,10 @@ def _words(text: str) -> set[str]:
 
 
 def covered(day: date, exclude: str = "") -> list[dict]:
-    """Stories from today's and yesterday's saved scripts (except the file named `exclude`)."""
+    """Stories from the last DAYS days of saved scripts, oldest first (except the file named `exclude`)."""
     out = []
-    for d in (day - timedelta(days=1), day):
+    for d in (day - timedelta(days=k) for k in range(DAYS, -1, -1)):
+        old = d < day - timedelta(days=1)
         for f in sorted(SCRIPTS.glob(f"{d.isoformat()}*.json")):
             if f.stem == exclude:
                 continue
@@ -29,8 +31,8 @@ def covered(day: date, exclude: str = "") -> list[dict]:
             except ValueError:
                 continue
             for s in ep.get("stories", []):
-                text = s["headline"] + " " + " ".join(b["text"] for b in s.get("beats", [])[:2])
-                out.append({"headline": s["headline"], "link": s.get("link", ""), "words": _words(text)})
+                text = s["headline"] + ("" if old else " " + " ".join(b["text"] for b in s.get("beats", [])[:2]))
+                out.append({"headline": s["headline"], "link": s.get("link", ""), "words": _words(text), "old": old})
     return out
 
 
@@ -40,7 +42,9 @@ def is_repeat(item: dict, done: list[dict]) -> bool:
         if item["link"] and item["link"] == c["link"]:
             return True
         shared = len(title & c["words"])
-        if title and shared >= 3 and shared / len(title) >= 0.5:  # same news from another outlet
+        # same news from another outlet (names alone, like "Nvidia Jensen Huang", are not enough days later)
+        need, part = (4, 0.6) if c.get("old") else (3, 0.5)
+        if title and shared >= need and shared / len(title) >= part:
             return True
     return False
 
@@ -53,13 +57,13 @@ def fresh(items: list[dict], day: date, exclude: str = "") -> tuple[list[dict], 
 
 
 def repeats(ep, day: date, exclude: str = "") -> list[int]:
-    """Indexes of the written stories that were already covered in the last 24 hours."""
+    """Indexes of the written stories that were already covered in the last 7 days."""
     done = covered(day, exclude)
     return [i for i, s in enumerate(ep.stories) if is_repeat({"title": s.headline, "link": s.link}, done)]
 
 
 def drop_repeats(ep, day: date, exclude: str = "", items: list[dict] | None = None):
-    """Last check on the written script: remove any story already covered in the last 24 hours
+    """Last check on the written script: remove any story already covered in the last 7 days
     (the writer sometimes brings one back), plus its Short beats. Keeps at least 3 stories."""
     done = covered(day, exclude)
     keep = [i for i, s in enumerate(ep.stories)

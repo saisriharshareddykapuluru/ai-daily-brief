@@ -59,7 +59,7 @@ def main():
         print("1/5 Gathering news")
         items = gather()
         items, avoid = history.fresh(items, today, exclude=name)
-        print(f"  {len(items)} new stories ({len(avoid)} already covered in the last 24 hours are left out)")
+        print(f"  {len(items)} new stories ({len(avoid)} already covered in the last 7 days are left out)")
         (day_dir / "news.json").write_text(json.dumps(items, indent=1, ensure_ascii=False))
         if len(items) < 3:
             (day_dir / "skipped.txt").write_text(f"only {len(items)} new stories\n")

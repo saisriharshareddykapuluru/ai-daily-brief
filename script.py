@@ -15,10 +15,10 @@ from pydantic import BaseModel, Field
 
 import config
 
-# Length targets. edge-tts reads roughly 2.6 words/sec (episode) and 2.9 words/sec (Short, faster rate).
+# Length targets. edge-tts reads roughly 2.6 words/sec (episode) and 2.4 words/sec (Short, measured on 76 published Shorts).
 EPISODE_MIN_WORDS = 700     # ~4.5 min of speech + graphics pauses -> 4.5-5.5 min video
-SHORT_MIN_WORDS = 95        # Short 35-45 s: short enough that most viewers watch to the end
-SHORT_MAX_WORDS = 125
+SHORT_MIN_WORDS = 84        # Short 35-45 s: short enough that most viewers watch to the end
+SHORT_MAX_WORDS = 106
 
 Kind = Literal["person", "company", "product", "place", "scene"]
 
@@ -92,7 +92,7 @@ class Episode(BaseModel):
         "the twist or what happens next; the show's take in one line"))
     short_cta: str = Field(description=(
         "10-16 words: one quick yes-or-no or pick-a-side question about the story to answer in the comments, "
-        "then 'follow for AI news three times a day'. Word it so it flows naturally back into the hook "
+        "then a reason to follow tied to this story (e.g. 'follow to see what Huang does next'). Word it so it flows naturally back into the hook "
         "when the Short loops"))
 
 
@@ -132,8 +132,16 @@ background. At the end of the second story add one sentence teasing the most sur
 still to come, without naming its punchline. No filler phrases ("in other news", "moving on").
 
 The Short works like the Shorts that reach millions: ONE story, not a news round-up. Pick the
-day's most shareable story: a famous person or company, a real surprise, and a clear effect on
-ordinary people's jobs, money, phones or privacy. Viewers swipe away within 2 seconds unless the
+story in this order (from the channel's own numbers: its four biggest Shorts, about 1,000 views
+each, were all about a famous person doing something surprising; none of the others passed 220):
+1. a person most viewers know by name (a celebrity, a famous founder or CEO, a world leader) who
+   did, said, lost, quit, risked or was accused of something surprising;
+2. if no such story is in the articles: something that directly hits ordinary people's money, job,
+   phone or privacy, from a brand everyone knows.
+Never pick model releases, benchmarks, funding rounds or developer tools for the Short. For a
+person story, put their full name in the first three words of short_title and short_hook, and make
+them short_hook_visual (kind "person"). Never force a person into a story they are not in, and
+report anything alleged as an allegation, with who says so. Viewers swipe away within 2 seconds unless the
 hook grabs them, so the hook opens a question that only the rest of the Short answers, and the
 answer comes in the last beats, never in the first. Fast, punchy, one idea per beat, every
 sentence moves the story forward, plain words a 14-year-old understands, no warm-up sentences.
@@ -206,8 +214,8 @@ def _prompt(items, today, n):
     edition = (f"This is the {EDITION} edition, a show called '{show}'. Say the show name in the intro "
                f"after the hook. End the outro by inviting viewers to the next update (don't say "
                f"'see you tomorrow' unless this is the evening edition).\n") if EDITION else ""
-    avoid = ("ALREADY COVERED in today's earlier editions - do NOT cover these stories again, even if "
-             "another outlet reports them differently:\n" + "\n".join(f"- {h}" for h in AVOID[:40]) + "\n\n") if AVOID else ""
+    avoid = ("ALREADY COVERED in recent editions - do NOT cover these stories again, even if "
+             "another outlet reports them differently:\n" + "\n".join(f"- {h}" for h in AVOID[-60:]) + "\n\n") if AVOID else ""
     lead = (" Recent editions led with " + ", ".join(RECENT_LEADS) + ": lead this one with a different "
             "company or person (they may still appear further down).") if RECENT_LEADS else ""
     return (
@@ -408,7 +416,7 @@ def write_episode_gemini(items: list[dict], today: date) -> Episode:
                        "format, and add real detail and context from the articles to the stories.")
         if sw < SHORT_MIN_WORDS:
             fix.append(f"The Short (short_hook + short_beats + short_cta) has {sw} words but needs at least "
-                       f"{SHORT_MIN_WORDS + 10} (and at most {SHORT_MAX_WORDS}): use 5-6 short_beats of 16-22 words each.")
+                       f"{SHORT_MIN_WORDS + 10} (and at most {SHORT_MAX_WORDS}): use 5 short_beats of 13-16 words each.")
         contents.append({"role": "user", "parts": [{"text": "Too short. " + " ".join(fix) + (
             " Send the whole JSON again, everything else unchanged, with no filler and no invented facts.")}]})
         best = ep if best is None or episode_words(ep) + short_words(ep) > episode_words(best) + short_words(best) else best
