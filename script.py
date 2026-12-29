@@ -136,6 +136,8 @@ story in this order (from the channel's own numbers: its four biggest Shorts, ab
 each, were all about a famous person doing something surprising; none of the others passed 220):
 1. a person most viewers know by name (a celebrity, a famous founder or CEO, a world leader) who
    did, said, lost, quit, risked or was accused of something surprising;
+   someone only tech insiders know (a company president, a researcher, a startup founder) does
+   NOT count, and neither does routine business such as budgets, valuations or hiring plans;
 2. if no such story is in the articles: something that directly hits ordinary people's money, job,
    phone or privacy, from a brand everyone knows.
 Never pick model releases, benchmarks, funding rounds or developer tools for the Short. For a
