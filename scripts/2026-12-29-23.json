@@ -1,0 +1,288 @@
+{
+ "youtube_title": "Alexandr Wang Calls Humans Stupid in Leaked Meta AI Audio",
+ "youtube_description": "Meta Artificial Intelligence chief Alexandr Wang was caught on a recording calling humans so stupid and describing the company's previous work as a total mess. Meanwhile, the CEOs of OpenAI, Google, and Meta are preparing to testify before Congress on Artificial Intelligence safety this February. We also look at a massive 18-million-line mathematical proof that may have finally solved a piece of the Langlands program.",
+ "tags": [
+  "Alexandr Wang",
+  "Meta AI",
+  "Elon Musk",
+  "Sam Altman",
+  "Mark Zuckerberg",
+  "AI safety",
+  "Congressional hearing",
+  "XPeng",
+  "humanoid robots",
+  "Telegram TinyASR",
+  "Langlands program",
+  "Google AI",
+  "artificial intelligence news"
+ ],
+ "thumbnail_text": "HUMANS ARE STUPID",
+ "thumbnail_visual": "Alexandr Wang",
+ "thumbnail_visual_kind": "person",
+ "intro": "Meta Artificial Intelligence chief Alexandr Wang was caught on a recording calling humans so stupid. Plus, tech's biggest CEOs are heading to Congress, and a mystery mathematician just dropped an 18-million-line proof. Daily Token A.I. Updates presents: The Countdown.",
+ "stories": [
+  {
+   "headline": "Google Recaps 60 Major AI and Product Launches in 2026",
+   "source": "Google AI",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "beats": [
+    {
+     "text": "Number 7: Google has officially closed the book on 2026 by recapping 60 of its most significant announcements from the past twelve months.",
+     "visual": "Google",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The massive list spans everything from new hardware releases to breakthroughs in generative Artificial Intelligence that redefined the company's product line.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The recap highlights a year where Google moved at a breakneck pace to integrate Artificial Intelligence into every corner of its ecosystem, from search to animated three-dimensional blocks.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Google is successfully pivoting from a legacy search company to an Artificial Intelligence first conglomerate, and 2026 was the year they proved they could ship at a pace that rivals smaller startups.",
+     "visual": "Google",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Google recaps 60 major announcements from 2026",
+    "Focus on hardware and generative AI integration",
+    "Showcases rapid development cycle for AI products"
+   ],
+   "category": "BIG TECH"
+  },
+  {
+   "headline": "Telegram Releases TinyASR Speech Recognition Model",
+   "source": "MarkTechPost",
+   "link": "https://marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+   "beats": [
+    {
+     "text": "Number 6: Telegram has just released Tiny A.S.R., a remarkably small speech recognition model that fits entirely on your mobile device.",
+     "visual": "Telegram",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The library is only 34 megabytes and covers 75 different languages, allowing for fast transcription without sending your voice data to a cloud server.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Telegram has also moved the project to the Apache 2.0 license, though reports indicate that Apple Speech still maintains a lead in English language accuracy.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here's what most coverage misses: This isn't just a developer tool; it is a strategic move to make privacy-focused, on-device Artificial Intelligence the global standard for messaging.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "TinyASR model is only 34 megabytes",
+    "Supports 75 languages for on-device transcription",
+    "Released under the Apache 2.0 license"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "XPeng CEO Predicts Robots Will Outearn Cars by 2030",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "beats": [
+    {
+     "text": "Number 5: XPeng founder and C.E.O. He Xiaopeng expects his company's humanoid robotics business to generate more profit than its automotive division within three to four years.",
+     "visual": "He Xiaopeng",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The Chinese electric vehicle giant is betting heavily that the intelligence used for autonomous driving is the perfect foundation for general-purpose labor.",
+     "visual": "XPeng",
+     "visual_kind": "company"
+    },
+    {
+     "text": "He Xiaopeng told TechCrunch that the shift toward robotics is a natural evolution for tech companies that have already mastered complex hardware and software integration.",
+     "visual": "humanoid robot",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: XPeng is signaling that the future of the automotive industry isn't just about moving people, but about creating the mechanical workforce of the next decade.",
+     "visual": "XPeng",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Robotics to be more profitable than cars by 2030",
+    "XPeng CEO He Xiaopeng targets 3-4 year timeline",
+    "Leverages autonomous driving tech for robots"
+   ],
+   "category": "BUSINESS"
+  },
+  {
+   "headline": "Anonymous 18-Million-Line AI Proof Hits GitHub",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "beats": [
+    {
+     "text": "Number 4: An anonymous author has posted a proposed Artificial Intelligence assisted proof of part of the Langlands program, often called the grand unified theory of mathematics.",
+     "visual": "GitHub",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The massive project spans 18 million lines of code and nearly 100 gigabytes of data, making it one of the largest mathematical efforts ever uploaded to GitHub.",
+     "visual": "mathematical equations",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Speculation is mounting that Anthropic mathematician Levent Alpöge may be the mind behind the work, though no official confirmation has been made.",
+     "visual": "Levent Alpöge",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Our read: If this proof holds under review, it suggests that Artificial Intelligence is no longer just a calculator; it is becoming a creative partner capable of solving the universe's most complex puzzles.",
+     "visual": "GitHub",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "18-million-line proof posted to GitHub",
+    "Targets the Langlands program math theory",
+    "Levent Alpöge suspected as anonymous author"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Meta AI Chief Predicts a Future Without Human Work",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "beats": [
+    {
+     "text": "Number 3: Meta Artificial Intelligence chief Alexandr Wang has predicted a post-Artificial Intelligence society where humans no longer need to work.",
+     "visual": "Alexandr Wang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "In a recording obtained by the New York Times, Wang told startup founders that Artificial Intelligence will obviously outrun human capabilities at some point in the near future.",
+     "visual": "The New York Times",
+     "visual_kind": "company"
+    },
+    {
+     "text": "He argued that as these systems become more capable, the traditional concept of a career will become obsolete as machines take over the majority of cognitive tasks.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: This signals a massive shift in Silicon Valley's narrative, moving from the idea that Artificial Intelligence helps you work to the belief that it will replace the need for work entirely.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Alexandr Wang predicts a post-work society",
+    "AI expected to outrun all human capabilities",
+    "Leaked audio reveals shift in tech leadership views"
+   ],
+   "category": "SOCIETY"
+  },
+  {
+   "headline": "Musk, Zuckerberg, and Altman to Testify on AI Safety",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "beats": [
+    {
+     "text": "Number 2: Five of the most powerful leaders in tech are headed to Washington on February 9th to testify before Congress about Artificial Intelligence safety.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The high-stakes hearing will include Elon Musk, Mark Zuckerberg, Sam Altman, Anthropic C.E.O. Dario Amodei, and Google C.E.O. Sundar Pichai.",
+     "visual": "Sam Altman",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Lawmakers are expected to grill the executives on the risks of frontier models and the potential for these systems to cause large-scale societal disruption.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: This hearing is the ultimate power check; the government wants to ensure these five men do not hold more influence over the future of humanity than the state itself.",
+     "visual": "Elon Musk",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Hearing scheduled for February 9th",
+    "Musk, Zuckerberg, and Altman among attendees",
+    "Focus on AI safety and frontier model risks"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Leaked Audio: Meta AI Chief Calls Humans 'So Stupid'",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+   "beats": [
+    {
+     "text": "And number one: Meta Artificial Intelligence chief Alexandr Wang was caught on a leaked recording calling humans so stupid during a private event.",
+     "visual": "Alexandr Wang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "The 29-year-old executive didn't stop there, also describing his own company's previous Artificial Intelligence development work as a total shit show.",
+     "visual": "Meta",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The comments have sent shockwaves through the industry, as they reveal a surprisingly blunt and cynical view of both the public and internal tech culture from a top leader.",
+     "visual": "smartphone app",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Our read: This leak strips away the polished public relations of big tech, revealing a deep-seated belief among some founders that human cognitive dominance is already a thing of the past.",
+     "visual": "Alexandr Wang",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "Alexandr Wang called humans 'so stupid' in leak",
+    "Described previous Meta AI work as a 'shit show'",
+    "Recording comes from a private event for founders"
+   ],
+   "category": "BIG TECH"
+  }
+ ],
+ "outro": "Does Alexandr Wang's blunt assessment of human intelligence change how you view the tools Meta is building? Let us know in the comments, hit like, and subscribe for your next Daily Token A.I. Updates.",
+ "short_title": "Alexandr Wang says humans are stupid #Shorts",
+ "short_hook": "Alexandr Wang just called every human on Earth so stupid.",
+ "short_hook_visual": "Alexandr Wang",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 7,
+   "text": "Meta Artificial Intelligence chief Alexandr Wang was recorded at a private event telling startup founders that humans are so stupid.",
+   "visual": "Alexandr Wang",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 7,
+   "text": "He described the company's earlier Artificial Intelligence development as a shit show while predicting A.I. will obviously outrun human capability.",
+   "visual": "Meta",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 7,
+   "text": "This reveals the raw view of the people building the tools we use every day.",
+   "visual": "smartphone app",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 7,
+   "text": "Wang even predicted a future society where humans no longer need to work at all.",
+   "visual": "Alexandr Wang",
+   "visual_kind": "person"
+  }
+ ],
+ "short_cta": "Will A.I. make human work obsolete? Answer in the comments and follow for more A.I. updates."
+}
