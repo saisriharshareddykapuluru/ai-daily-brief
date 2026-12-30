@@ -1,0 +1,282 @@
+{
+ "youtube_title": "Anthropic Kills Zero Data Retention for Claude Opus 5.6",
+ "youtube_description": "Anthropic has altered its enterprise privacy terms to store Claude Opus 5.6 prompts and responses for 30 days by default, overriding Zero Data Retention agreements to combat cyber threats. Meanwhile, reports reveal Elon Musk's SpaceX secretly used Anthropic's Claude to train Grok before getting caught. Plus, South Korea authorizes civil servants to hang up on artificial intelligence callers, and medical journal NEJM AI cuts human peer review.",
+ "tags": [
+  "Anthropic",
+  "Claude Opus",
+  "Data Privacy",
+  "Elon Musk",
+  "SpaceX",
+  "Grok",
+  "Artificial Intelligence",
+  "South Korea AI",
+  "NEJM AI",
+  "ByteDance SeedWorld",
+  "Google Pixel",
+  "Alibaba Qwen",
+  "Nvidia Neocloud"
+ ],
+ "thumbnail_text": "PRIVACY PROMISE BROKEN",
+ "thumbnail_visual": "Anthropic",
+ "thumbnail_visual_kind": "company",
+ "intro": "Anthropic now stores enterprise Claude conversations for thirty days. Plus, Elon Musk trained Grok using a rival model, and South Korea battles automated phone calls. This is the afternoon Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Anthropic Limits Zero Data Retention on Claude Opus 5.6",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+   "beats": [
+    {
+     "text": "Anthropic has changed its enterprise privacy terms, holding onto Claude Opus 5.6 prompts and responses for thirty days by default. That retention period applies even to enterprise customers who signed Zero Data Retention agreements.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "For corporate teams, Zero Data Retention was the gold standard guarantee that proprietary business communications would never linger on third-party servers. Now, Claude Opus 5.6 logs every prompt and output for a full month unless explicitly granted an exception.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Anthropic says the policy change is necessary to defend against sophisticated threats like targeted jailbreaks. Frontier models face complex adversarial attacks designed to bypass safeguards, and the company claims it needs logs to identify malicious patterns before systems are compromised.",
+     "visual": "cybersecurity defense center",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The company also cited protection against state-sponsored espionage and data extortion schemes. When foreign adversaries probe artificial intelligence models to extract sensitive weights or system instructions, investigators require an audit trail to trace how intrusions unfolded.",
+     "visual": "server room security",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "This rollback immediately impacts companies operating under strict compliance rules in healthcare, legal analysis, and finance. Regulated enterprises often cannot legally allow third parties to store confidential client records for thirty days, creating sudden compliance headaches for legal departments.",
+     "visual": "corporate boardroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The shift applies specifically to Claude Opus 5.6, Anthropic's most capable model, putting enterprise users in a difficult dilemma. Engineering teams must decide whether frontier reasoning power justifies the risk of keeping sensitive proprietary code and data on external servers for a month.",
+     "visual": "computer programming code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Security teams will now have to re-evaluate their model deployments and assess vendor trust. If custom privacy contracts can be overridden by default safety mandates, corporate risk officers may demand on-premises alternatives or private clouds where retention stays strictly at zero.",
+     "visual": "Chief Information Security Officer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Watch how rival frontier model providers respond in their commercial service terms over the coming weeks. If competing labs enforce similar mandatory retention windows, enterprise buyers will have to accept that true data isolation is vanishing across frontier artificial intelligence.",
+     "visual": "data privacy policy document",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: Safety and privacy are colliding head-on as artificial intelligence systems grow more powerful. Anthropic is prioritizing defense against nation-state attacks over client confidentiality, signaling to every enterprise that zero-retention privacy is no longer guaranteed when using cutting-edge models.",
+     "visual": "Anthropic headquarters",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Logs kept for 30 days by default on Opus 5.6",
+    "Overrides Zero Data Retention enterprise agreements",
+    "Cites jailbreaks, espionage, and data extortion"
+   ],
+   "category": "PRIVACY"
+  },
+  {
+   "headline": "SpaceX Secretly Used Claude to Train Grok",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "beats": [
+    {
+     "text": "Elon Musk's rocket firm SpaceX secretly used Anthropic's artificial intelligence models to train the Grok model for more than a year, according to The New York Times. When Anthropic cut off access, engineers bypassed the restriction using personal accounts and third-party vendors.",
+     "visual": "Elon Musk",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Anthropic complained, forcing SpaceX to eventually shut down the training projects that involved hundreds of engineers. Coming up, a national government just gave its civil servants official permission to hang up on automated callers.",
+     "visual": "Grok",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "SpaceX trained Grok on Anthropic models for over a year",
+    "Engineers used personal accounts after Anthropic cut access",
+    "Projects halted after Anthropic formally complained"
+   ],
+   "category": "DISPUTE"
+  },
+  {
+   "headline": "South Korea Permits Officials to Hang Up on AI Agents",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "beats": [
+    {
+     "text": "South Korea has issued emergency guidelines allowing government employees to hang up on artificial intelligence agents. The directive comes after a popular agent app saw its weekly user base explode fifty-fold to about one point one seven million citizens in under two months.",
+     "visual": "Government Complex Seoul",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Officials were being flooded with automated inquiries that tied up public phone lines and delayed critical human casework. The bigger picture: as consumer voice agents become effortless to deploy, public institutions will increasingly erect barriers to defend human workers from automated harassment.",
+     "visual": "call center operator",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Government staff allowed to hang up on AI agent calls",
+    "Weekly app users jumped 50-fold to 1.17 million",
+    "Emergency rules prevent automated phone overload"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "NEJM AI Cuts Outside Peer Reviewers to One",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+   "beats": [
+    {
+     "text": "Starting in 2027, medical journal NEJM A.I. will cut its mandatory outside human peer reviews from two down to just one. The publication will make automated editorial checks a standard part of the evaluation process to flag errors in submitted manuscripts.",
+     "visual": "The New England Journal of Medicine",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The journal says it can no longer find enough human specialists to handle a dramatic surge in research submissions. Delegating scientific verification to automated tools marks a quiet turning point, proving that even prestigious academic institutions are bending review standards under artificial intelligence volume.",
+     "visual": "medical research laboratory",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Journal drops requirement from two outside reviewers to one",
+    "Automated editorial error checks become standard policy",
+    "Decision follows major surge in paper submissions"
+   ],
+   "category": "SCIENCE"
+  },
+  {
+   "headline": "ByteDance Launches SeedWorld 4D Interactive Model",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "beats": [
+    {
+     "text": "ByteDance has unveiled SeedWorld, a programmable world model capable of generating interactive four-dimensional virtual environments complete with realistic physics, long-term memory, and sound. Users can navigate scenes, manipulate objects, and direct events using keyboard, mouse, or voice prompts.",
+     "visual": "ByteDance",
+     "visual_kind": "company"
+    },
+    {
+     "text": "ByteDance researchers reported that training artificial intelligence systems inside SeedWorld simulations also improved real-world model capabilities. Rather than just generating flat video clips, frontier developers are building interactive physics playgrounds that serve as training grounds for autonomous agents.",
+     "visual": "3D computer graphics simulation",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Generates 4D worlds with physics, memory, and sound",
+    "Controlled via mouse, keyboard, or voice commands",
+    "ByteDance says simulation training aided real models"
+   ],
+   "category": "WORLD MODELS"
+  },
+  {
+   "headline": "Google Retires Pixel Camera Coach AI Feature",
+   "source": "The Verge",
+   "link": "https://the-verge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "beats": [
+    {
+     "text": "Google is pulling Camera Coach, an artificial intelligence photo assistant that debuted just last year on the Pixel 10 smartphone. In an email sent to device owners, Google confirmed the feature will be automatically stripped from Pixel 10 and Pixel 11 cameras on January 31.",
+     "visual": "Google Pixel",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Camera Coach was marketed as an interactive advisor to help mobile photographers frame better shots in real time. Its swift retirement highlights how aggressively smartphone makers hyped niche generative features that failed to justify their upkeep in daily real-world use.",
+     "visual": "smartphone camera interface",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Camera Coach removed from Pixel 10 and 11 on Jan 31",
+    "Assistant offered real-time photo composition advice",
+    "Google scraps tool barely one year after launch"
+   ],
+   "category": "HARDWARE"
+  },
+  {
+   "headline": "Alibaba Releases Qwen-Image-3.5 for Multi-Round Edits",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+   "beats": [
+    {
+     "text": "Alibaba has released Qwen-Image-3.5, a hosted image creation and editing model that scores fourteen eighty-one on the Arena single image editing leaderboard. The model charges one point two cents per thousand outputs and accepts up to ten reference images simultaneously.",
+     "visual": "Alibaba Group",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Alibaba claims the system can preserve fine visual details across hundreds of successive iterative edits and generate files with transparent backgrounds. Delivering high consistency across multi-turn revisions targets a major bottleneck that previously prevented professional designers from adopting generative graphic tools.",
+     "visual": "digital image editing software",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Scores 1,481 on Arena single image edit board",
+    "Preserves image consistency across hundreds of edits",
+    "Accepts 10 reference images at $0.012 per 1K output"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Nvidia Neocloud Partners Face Uncertain 2027",
+   "source": "The Verge",
+   "link": "https://the-verge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "beats": [
+    {
+     "text": "Nvidia spent years backing specialized neocloud infrastructure providers like CoreWeave, Crusoe, Lambda, Nebius, and Nscale by supplying priority chips and equity. Now, those high-flying compute hosts are bracing for a tumultuous 2027 as financing conditions tighten.",
+     "visual": "Jensen Huang",
+     "visual_kind": "person"
+    },
+    {
+     "text": "Neoclouds bought tens of billions of dollars in graphics processors to lease capacity to artificial intelligence developers. As major tech giants build their own custom silicon and compute demand stabilizes, the independent cloud operators that fueled the boom face severe pressure to prove sustainable profits.",
+     "visual": "cloud data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Nvidia backed CoreWeave, Crusoe, Lambda, and Nebius",
+    "Compute providers face tightening market conditions",
+    "Heavy debt loads create risk as demand normalizes"
+   ],
+   "category": "BUSINESS"
+  }
+ ],
+ "outro": "Would your company let Anthropic keep sensitive prompts for thirty days, or is zero data retention non-negotiable? Drop your thoughts below, hit like, and subscribe to Daily Token A.I. Updates for our next edition tonight.",
+ "short_title": "Elon Musk Secretly Used Rival AI to Train Grok #Shorts",
+ "short_hook": "Elon Musk secretly trained his artificial intelligence using a hated rival.",
+ "short_hook_visual": "Elon Musk",
+ "short_hook_visual_kind": "person",
+ "short_beats": [
+  {
+   "story_index": 2,
+   "text": "For over a year, SpaceX engineers quietly used outside models to build Grok, according to The New York Times.",
+   "visual": "SpaceX",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "When their access was cut off, engineers bypassed limits using personal accounts and third-party providers.",
+   "visual": "computer hacker terminal",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 2,
+   "text": "The rival behind those answers was Anthropic, the makers of Claude.",
+   "visual": "Anthropic",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 2,
+   "text": "After Anthropic caught them and objected, Musk shut down the secret training effort.",
+   "visual": "Elon Musk",
+   "visual_kind": "person"
+  },
+  {
+   "story_index": 2,
+   "text": "Our take: even billionaires cannot resist scraping their competitors to catch up.",
+   "visual": "Grok",
+   "visual_kind": "product"
+  }
+ ],
+ "short_cta": "Is using rival outputs cheating or fair game? Subscribe to see what Musk does next."
+}
