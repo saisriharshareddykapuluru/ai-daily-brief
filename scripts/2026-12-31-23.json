@@ -1,0 +1,326 @@
+{
+ "youtube_title": "Apple Delays Siri AI Again as Tech Graveyard Grows",
+ "youtube_description": "Apple has repeatedly delayed its Siri artificial intelligence upgrade as major initiatives land in the tech project graveyard. Meanwhile, campaign records reveal every incoming House Democrat received political donations from Anthropic personnel. Plus, nurses issue warnings over artificial intelligence medical scribes recording patient visits in doctor exam rooms, and Alibaba launches sub-four-cent voice models.",
+ "tags": [
+  "Apple",
+  "Siri AI",
+  "Anthropic",
+  "OpenAI",
+  "Alibaba",
+  "Qwen",
+  "AI News",
+  "AI Medical Scribes",
+  "Daily Token AI Updates",
+  "AI Graveyard",
+  "Tech News",
+  "Artificial Intelligence"
+ ],
+ "thumbnail_text": "SIRI AI DELAYED",
+ "thumbnail_visual": "Apple",
+ "thumbnail_visual_kind": "company",
+ "intro": "Apple repeatedly delayed Siri A.I. as major projects hit the tech graveyard. Plus, political cash flowing into Congress and robotic scribes entering doctor exam rooms. This is The Countdown on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "Vinyl Records Played Using iPhone Camera and GPT",
+   "source": "The Register",
+   "link": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+   "beats": [
+    {
+     "text": "Number 8: You no longer need a needle to play vinyl records, because developers are now reading physical grooves using an iPhone camera and G.P.T.",
+     "visual": "iPhone",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The experimental hack captures microscopic images of record grooves and uses vision models to reconstruct audio directly from pixels.",
+     "visual": "Phonograph record",
+     "visual_kind": "product"
+    },
+    {
+     "text": "While audio purists argue over sound quality, the project proves how computer vision can replace dedicated physical needles with standard camera hardware.",
+     "visual": "Digital image processing",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: software is turning consumer phone cameras into universal acoustic readers. Our verdict: digital hackers win today, while traditional turntable manufacturers lose.",
+     "visual": "Smartphone",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Uses iPhone camera pixels instead of needle",
+    "GPT reconstructs audio directly from grooves",
+    "Show verdict declares record player makers losers"
+   ],
+   "category": "INNOVATION"
+  },
+  {
+   "headline": "Alibaba Qwen Launches Qwen-Audio-4 Live Voice Models",
+   "source": "MarkTechPost",
+   "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+   "beats": [
+    {
+     "text": "Number 7: Alibaba Qwen released Qwen Audio 4 Live, offering full duplex real-time voice conversations for under four cents per active minute.",
+     "visual": "Alibaba Group",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The suite includes speech recognition covering one hundred fifty-three languages and text to speech in one hundred thirty-eight languages with style controls.",
+     "visual": "Speech recognition",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Providing hosted voice capabilities at such low rates lowers the barrier for developers building real-time voice applications worldwide.",
+     "visual": "Computer programmer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Here is what most coverage misses: driving sub-four-cent real-time voice models puts pressure on Western providers to slash prices. Our verdict: global software developers win, while high-cost voice API providers lose.",
+     "visual": "Cloud computing",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Real-time voice costs under 4 cents per minute",
+    "Speech recognition covers 153 languages",
+    "Show verdict awards global software developers victory"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Critics Challenge Claude Biology Hypothesis",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+   "beats": [
+    {
+     "text": "Number 6: Experts are questioning a Claude generated biology hypothesis funded by a one hundred million dollar research program, calling it overly complicated.",
+     "visual": "Claude (language model)",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Critics say Claude ignored biological and spatial constraints while relying on questionable analogies to construct a highly speculative case.",
+     "visual": "Laboratory",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The pushback highlights growing skepticism around artificial intelligence models generating scientific breakthroughs without adequate domain grounding.",
+     "visual": "Biology",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: raw statistical reasoning often produces plausible sounding theories that fail real-world biological checks. Our verdict: rigorous human peer reviewers win today, while overhyped automated research claims lose.",
+     "visual": "Scientific journal",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Experts call Claude biology theory overly complex",
+    "Model ignored spatial and biological constraints",
+    "Show verdict crowns human peer reviewers winners"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "US Lists Cryptographic Standards Most at Risk from AI",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+   "beats": [
+    {
+     "text": "Number 5: The United States government published a detailed list identifying which cryptographic standards face the highest risk from artificial intelligence cracking.",
+     "visual": "United States Department of Homeland Security",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Official warnings highlight that advanced machine learning models could accelerate vulnerabilities in legacy encryption protocols used across enterprise networks.",
+     "visual": "Data center",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Federal agencies are urging organizations to audit their security infrastructure and prepare transitions to quantum resistant cryptographic standards.",
+     "visual": "Cryptography",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The bigger picture: security protocols built decades ago are rapidly reaching their expiration date against synthetic analysis. Our verdict: post-quantum cryptography vendors win today, while organizations clinging to legacy encryption protocols lose.",
+     "visual": "Computer security",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Government identifies encryption at risk from AI",
+    "Agencies urge move to quantum-resistant standards",
+    "Show verdict favors post-quantum security vendors"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Anthropic Donors Funded Every Incoming House Democrat",
+   "source": "Hacker News",
+   "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "beats": [
+    {
+     "text": "Number 4: Public political records reveal that people at Anthropic contributed campaign funds to every single incoming Democrat in the House of Representatives.",
+     "visual": "United States House of Representatives",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Analysis of campaign finance data shows a coordinated web of political donations from individuals linked to the prominent artificial intelligence lab.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "As Congress prepares major artificial intelligence legislation, tech worker political contributions are drawing intense scrutiny from campaign finance analysts.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    },
+    {
+     "text": "Here is what most coverage misses: targeted campaign funding builds direct legislative access ahead of federal regulatory votes. Our verdict: Anthropic policy strategists win today, while rival labs without political ground games lose.",
+     "visual": "Democratic Party (United States)",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Anthropic donors funded every new House Democrat",
+    "Campaign finance data exposes tech network",
+    "Show verdict praises Anthropic political strategists"
+   ],
+   "category": "POLICY"
+  },
+  {
+   "headline": "Nurses Warn Patients About AI Medical Scribes",
+   "source": "Wired",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "beats": [
+    {
+     "text": "Number 3: Healthcare workers are raising alarms about artificial intelligence medical scribes recording and transcribing patient visits in doctor exam rooms.",
+     "visual": "Medical record",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "A practicing nurse warned that while automated scribes reduce paperwork, patients often remain unaware of privacy risks and data retention policies.",
+     "visual": "Nursing",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Medical staff emphasize that patients have specific rights regarding consent and can request that recording devices be turned off during appointments.",
+     "visual": "Physician",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: clinical efficiency is clashing directly with patient privacy rights in modern exam rooms. Our verdict: hospital administrators cutting clerical costs win today, while uninformed medical patients lose.",
+     "visual": "Hospital",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "AI scribes record doctor visits in exam rooms",
+    "Nurses highlight patient consent and privacy risks",
+    "Show verdict hands hospital administrators win"
+   ],
+   "category": "HEALTH"
+  },
+  {
+   "headline": "Mathematician Proves Riemann Hypothesis with Claude",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+   "beats": [
+    {
+     "text": "Number 2: Anthropic mathematician Levent Alpoge used Claude to prove the Riemann hypothesis, but described the breakthrough as a loss of a guiding light.",
+     "visual": "Claude (language model)",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Following art and computer code, mathematical proofs are now becoming automated, triggering a philosophical crisis among research mathematicians.",
+     "visual": "Mathematics",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Alpoge noted that when complex proof generation is reduced to prompt engineering, the deep human journey of mathematical discovery changes permanently.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The bigger picture: automating high-level reasoning eliminates traditional intellectual friction. Our verdict: automated proof generators win today, while romantic notions of solitary human genius lose. But stick around, because our number one story reveals how a tech giant's biggest project landed in the graveyard.",
+     "visual": "Artificial general intelligence",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Levent Alpoge proves math theory using Claude",
+    "Achieving proof called loss of guiding light",
+    "Show verdict backs automated proof generators"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "Apple Siri AI Delayed as Tech Graveyard Grows",
+   "source": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "beats": [
+    {
+     "text": "And number one: Apple has repeatedly delayed its Siri artificial intelligence overhaul as major high-profile tech projects land in the graveyard.",
+     "visual": "Apple",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Tech industry tracking shows prominent initiatives like Apple's delayed assistant updates and OpenAI's chaotic super app launch failing to meet expectations.",
+     "visual": "Siri",
+     "visual_kind": "product"
+    },
+    {
+     "text": "After years of massive capital expenditure, several ambitious artificial intelligence products are shutting down or suffering continuous delays.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Here is what most coverage misses: building consumer-ready artificial intelligence tools at scale is proving far harder than hype cycles suggested. Our verdict: patient tech incumbents win today, while overpromised software roadmaps lose.",
+     "visual": "Silicon Valley",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "Apple repeatedly delays Siri AI upgrade",
+    "OpenAI super app launch hits project graveyard",
+    "Show verdict rewards patient tech incumbents"
+   ],
+   "category": "BIG TECH"
+  }
+ ],
+ "outro": "Will Apple catch up with Siri, or has the A.I. assistant ship already sailed? Tell us in the comments below, like this video, and subscribe for the next update on Daily Token A.I. Updates.",
+ "short_title": "Apple Delays Siri AI Again #Shorts",
+ "short_hook": "Apple just delayed Siri A.I. again as major projects collapse.",
+ "short_hook_visual": "Apple",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 8,
+   "text": "Tech industry tracking reveals Apple's long-awaited assistant upgrade has suffered repeated internal delays.",
+   "visual": "Siri",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 8,
+   "text": "It joins a growing tech graveyard of failed rollouts, including OpenAI's messy super app launch.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  },
+  {
+   "story_index": 8,
+   "text": "Millions of iPhone users expecting a smarter assistant are left waiting while rival tools struggle with reliability.",
+   "visual": "iPhone",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 8,
+   "text": "Scaling consumer A.I. without breaking privacy or accuracy is turning out to be tech's hardest challenge.",
+   "visual": "Silicon Valley",
+   "visual_kind": "place"
+  },
+  {
+   "story_index": 8,
+   "text": "Our read: flashy demos cannot replace rock-solid software engineering.",
+   "visual": "Apple",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Is your iPhone assistant actually useful yet? Comment below and follow for the next A.I. update!"
+}
