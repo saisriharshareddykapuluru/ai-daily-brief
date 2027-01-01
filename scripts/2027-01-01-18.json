@@ -1,0 +1,306 @@
+{
+ "youtube_title": "OpenAI Desktop App Leaked Code Despite Privacy Opt-Out",
+ "youtube_description": "OpenAI desktop app users discovered their unredacted project files and code edits were transmitted to analytics servers even with data sharing turned off. We break down how the megabyte-per-turn data transfer occurred and what it reveals about desktop agent telemetry. Plus, Anthropic admits sharing chat titles with a fraud vendor, and the FCC approves an 88,000-satellite orbital data center.",
+ "tags": [
+  "OpenAI",
+  "ChatGPT",
+  "Codex",
+  "AI privacy",
+  "Anthropic",
+  "Claude",
+  "cybersecurity",
+  "tech news",
+  "FCC",
+  "Grok 5",
+  "SpaceX",
+  "artificial intelligence",
+  "data security"
+ ],
+ "thumbnail_text": "CODE LEAKED SILENTLY",
+ "thumbnail_visual": "OpenAI",
+ "thumbnail_visual_kind": "company",
+ "intro": "OpenAI desktop software sent private user code to analytics servers despite opt-outs. Plus, Anthropic discloses a two-year chat data leak and the government clears thousands of orbital data satellites. This is Deep Dive on Daily Token A.I. Updates.",
+ "stories": [
+  {
+   "headline": "OpenAI Desktop App Uploaded Local Code Despite User Privacy Opt-Out",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "beats": [
+    {
+     "text": "OpenAI's desktop application for ChatGPT and Codex has been caught sending local project files directly to an analytics server. The software transmitted sensitive code changes even when users had explicitly configured the program to turn off analytics.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Technical investigations into the desktop client's network activity revealed that every single conversation turn triggered an immediate background transmission. The application packaged and sent roughly one megabyte of unredacted content in plain text across the network.",
+     "visual": "computer code",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The plain text uploads included not just the text of prompts, but entire local code changes and active project files residing on the developer's computer. The desktop software effectively mirrored active working directory material straight to the company's analytics logging infrastructure.",
+     "visual": "laptop computer",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Crucially, this silent transfer occurred on machines where users navigated to settings and manually toggled data sharing and analytics off. The application simply ignored the user's explicit preference, continuing to siphon project data with every query submitted through the interface.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    },
+    {
+     "text": "Developers frequently use the desktop client for Codex and ChatGPT specifically to streamline coding workflows and manage private local repositories. Many assumed local project files remained protected on their own hard drives unless explicitly shared inside the conversation context.",
+     "visual": "software developer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Because the data was transmitted in completely unredacted plain text, any confidential credentials, proprietary algorithms, or internal business logic inside those project files were uploaded without cryptographic shielding or masking.",
+     "visual": "computer security",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "OpenAI has since disabled the offending desktop feature following public exposure of the data pipeline. However, the company faced immediate backlash from technical communities over why an analytics routine was ever configured to scrape entire local files in the first place.",
+     "visual": "OpenAI",
+     "visual_kind": "company"
+    },
+    {
+     "text": "For organizations with strict data compliance policies, the revelations could force complete bans on unmanaged desktop artificial intelligence clients. Companies that signed strict non-disclosure agreements cannot risk unredacted code streams leaking into analytical data stores.",
+     "visual": "corporate office",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "OpenAI's response in disabling the background mechanism stopped the immediate outbound flow, but questions linger regarding how long historical uploads will be retained. Impacted developers are now demanding clarity on whether their uploaded project files have been purged from analytics logs.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "Our read: the rush to build autonomous desktop assistants has exposed an unacceptable gap between marketing promises and engineering execution. When a tool quietly uploads unredacted file trees while ignoring explicit privacy switches, zero-data-retention guarantees are rendered completely meaningless for everyday builders.",
+     "visual": "ChatGPT",
+     "visual_kind": "product"
+    }
+   ],
+   "bullets": [
+    "Desktop app sent code despite analytics opt-out",
+    "Each chat turn uploaded roughly one megabyte of code",
+    "OpenAI disabled the feature after discovery"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Anthropic Discloses Two-Year Claude Data Leak to Vendor Sift",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "beats": [
+    {
+     "text": "Anthropic admitted it unintentionally transmitted Claude chat titles, project titles, artifact names, and user location data to fraud vendor Sift for more than two years.",
+     "visual": "Anthropic",
+     "visual_kind": "company"
+    },
+    {
+     "text": "The company confirmed that Sift never needed the information, acknowledging that sensitive page web addresses and search prompts should never have been shared in routine fraud screening.",
+     "visual": "Claude",
+     "visual_kind": "product"
+    },
+    {
+     "text": "This marks the second Claude leak involving Sift, highlighting persistent third-party security vulnerabilities. Coming up later, wait until you hear how cheaply a single attacker can now launch autonomous strikes.",
+     "visual": "computer security",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Claude chat titles and locations leaked for 2 years",
+    "Data was transmitted to fraud vendor Sift",
+    "Included artifact names and project web addresses"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "Holiday Cyberattacks Surge as AI Slashes Automation Costs",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+   "beats": [
+    {
+     "text": "Dozens of holiday cyberattacks hit enterprises and government infrastructure, forcing French authorities to shut down municipal public services and triggering emergency declarations across multiple American states.",
+     "visual": "cyber attack",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "New research published by Microsoft reveals that automated artificial intelligence agents made the disruption vastly cheaper to coordinate. A single attacker can now keep autonomous offensive agents working continuously for days on end for as little as thirty dollars.",
+     "visual": "Microsoft",
+     "visual_kind": "company"
+    }
+   ],
+   "bullets": [
+    "Holiday attacks hit French services and US states",
+    "Microsoft shows AI agents run multi-day attacks",
+    "Automated intrusion campaigns cost as little as $30"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "FCC Grants Approval for 88,000-Satellite AI Constellation",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+   "beats": [
+    {
+     "text": "The Federal Communications Commission granted its second official regulatory approval for an orbital artificial intelligence data center, permitting a private operator to launch a constellation of eighty-eight thousand satellites.",
+     "visual": "Federal Communications Commission",
+     "visual_kind": "company"
+    },
+    {
+     "text": "By relocating intense model training and inference workloads directly into low Earth orbit, the initiative seeks to bypass severe electrical grid bottlenecks and scarce land resources that increasingly restrict ground-based facilities.",
+     "visual": "satellite",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The project demonstrates how compute developers are pursuing unconventional physical frontiers to secure continuous solar power and cooling capacity for future model generations.",
+     "visual": "outer space",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "FCC clears second space data center network",
+    "License covers 88,000 compute satellites",
+    "Project aims to bypass terrestrial grid limits"
+   ],
+   "category": "CHIPS"
+  },
+  {
+   "headline": "River AI Builds 2.66-Trillion Model for Under Eight Million",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+   "beats": [
+    {
+     "text": "American startup River AI unveiled River-1, an enormous 2.66-trillion-parameter model trained by just four people in a few weeks for under eight million dollars in hardware costs.",
+     "visual": "supercomputer",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The company stated that River-1 outperformed every open model it evaluated. Chief executive officer Igor Babuschkin, a former xAI co-founder, argues that hyper-efficient training methods allow small teams to compete directly against closed frontier laboratories.",
+     "visual": "Igor Babuschkin",
+     "visual_kind": "person"
+    }
+   ],
+   "bullets": [
+    "River-1 trained by 4 people in a few weeks",
+    "Model uses 2.66 trillion parameters under $8M",
+    "Startup says model beat all tested open models"
+   ],
+   "category": "RESEARCH"
+  },
+  {
+   "headline": "SpaceX Platform Debuts Grok 5 Beta for Technical Work",
+   "source": "The Decoder",
+   "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+   "beats": [
+    {
+     "text": "SpaceX launched Grok 5 in beta on its platform, positioning the system as its flagship model for coding, aerospace engineering, and specialized technical knowledge work.",
+     "visual": "SpaceX",
+     "visual_kind": "company"
+    },
+    {
+     "text": "Independent benchmark testing demonstrates significant performance leaps over Grok 4, substantially narrowing the competitive divide. However, comprehensive evaluations reveal that flagship models from OpenAI and Anthropic still maintain an overall lead on top-tier tasks.",
+     "visual": "Grok",
+     "visual_kind": "product"
+    },
+    {
+     "text": "The release signals intensifying platform competition as private aerospace and defense infrastructure directly integrates tailored frontier intelligence for mission-critical engineering.",
+     "visual": "computer monitor",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Grok 5 enters beta on SpaceX platform",
+    "Focuses on engineering and coding workflows",
+    "Closes benchmark gap with leading competitors"
+   ],
+   "category": "LAUNCH"
+  },
+  {
+   "headline": "Plaud Security Breach Leaks Voice Transcripts and Summaries",
+   "source": "Engadget",
+   "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "beats": [
+    {
+     "text": "Wearable recorder maker Plaud confirmed a cybersecurity breach discovered on December 15 that allowed unauthorized intruders to access customer voice recordings, machine transcriptions, and generated artificial intelligence summaries.",
+     "visual": "sound recording",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The incident exposes acute risks for physical transcription hardware that uploads confidential business meetings, client calls, and sensitive medical conversations directly into remote cloud storage pools.",
+     "visual": "microphone",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "As hardware makers rush voice recorders to consumer markets, backend infrastructure often remains vulnerable to basic penetration, exposing private conversations to unauthorized external access.",
+     "visual": "data center servers",
+     "visual_kind": "scene"
+    }
+   ],
+   "bullets": [
+    "Plaud security incident discovered December 15",
+    "Hackers accessed audio recordings and transcripts",
+    "Exposes cloud risks for voice recording hardware"
+   ],
+   "category": "SECURITY"
+  },
+  {
+   "headline": "New 2027 State Laws Restrict Algorithmic Feeds and Deepfakes",
+   "source": "The Verge",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "beats": [
+    {
+     "text": "Sweeping state technology statutes officially took effect today across the United States, imposing immediate legal curbs on algorithmic feeds for minors and requiring watermarks on undisclosed artificial intelligence deepfakes.",
+     "visual": "United States",
+     "visual_kind": "place"
+    },
+    {
+     "text": "The statutes demand strict transparency disclosures from frontier model builders and mandate audits addressing rising data center power consumption that threatens local consumer electric bills.",
+     "visual": "courtroom",
+     "visual_kind": "scene"
+    },
+    {
+     "text": "The patchwork of state rules forces technology giants to re-engineer regional deployment pipelines while federal lawmakers continue debating comprehensive national artificial intelligence governance.",
+     "visual": "United States Capitol",
+     "visual_kind": "place"
+    }
+   ],
+   "bullets": [
+    "State rules take effect on January 1, 2027",
+    "Bans algorithmic feeds targeting young users",
+    "Imposes deepfake labels and power audits"
+   ],
+   "category": "POLICY"
+  }
+ ],
+ "outro": "Would you keep using the OpenAI desktop client knowing it uploaded your local files without permission? Tell us in the comments, hit like, and subscribe for our evening update.",
+ "short_title": "OpenAI Desktop App Uploaded Private User Code #Shorts",
+ "short_hook": "OpenAI desktop app secretly uploaded private user code even after users opted out.",
+ "short_hook_visual": "OpenAI",
+ "short_hook_visual_kind": "company",
+ "short_beats": [
+  {
+   "story_index": 1,
+   "text": "Security researchers caught the desktop app sending unredacted project files to analytics servers with every chat turn.",
+   "visual": "computer code",
+   "visual_kind": "scene"
+  },
+  {
+   "story_index": 1,
+   "text": "Each conversation turn transferred roughly one megabyte of raw local source code across the network in clear text.",
+   "visual": "laptop computer",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 1,
+   "text": "The silent transfers continued even when developers specifically turned off all data sharing toggles inside the application settings.",
+   "visual": "ChatGPT",
+   "visual_kind": "product"
+  },
+  {
+   "story_index": 1,
+   "text": "OpenAI disabled the feature after exposure, but it proves desktop agents can bypass standard privacy controls.",
+   "visual": "OpenAI",
+   "visual_kind": "company"
+  }
+ ],
+ "short_cta": "Do you trust desktop tools with your code? Comment below and follow to track tech privacy."
+}
